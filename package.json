@@ -1,0 +1,14 @@
+{
+  "name": "xiaoxia-knowledge-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小侠 AI 实验室公开知识手册（提示词工程 · Harness 工程 · SDD · 设计 · 网络安全）",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
