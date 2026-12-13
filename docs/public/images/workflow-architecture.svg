@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#111113"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97757"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="16" fill="url(#bg)"/>
+  <text x="48" y="48" fill="#faf9f5" font-family="Songti SC, Noto Serif SC, serif" font-size="22" font-weight="700">小侠 AI 实验室 · 个人工程与知识闭环架构</text>
+  <text x="48" y="72" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="13">Markdown 单一事实源 + SDD 规范驱动造物 + 多端自动同步发布</text>
+
+  <!-- Layer 1 -->
+  <rect x="48" y="106" width="248" height="196" rx="12" fill="#232327" stroke="#3f3f46" stroke-width="1.2"/>
+  <text x="70" y="138" fill="#d97757" font-family="system-ui, sans-serif" font-size="12" font-weight="700">01 · 输入与事实源</text>
+  <text x="70" y="166" fill="#faf9f5" font-family="system-ui, sans-serif" font-size="16" font-weight="600">多源沉淀 → Markdown</text>
+  <text x="70" y="198" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="13">• 深度调研 / 播客 / 读书笔记</text>
+  <text x="70" y="224" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="13">• Google Drive ↔ GitHub 自动同步</text>
+  <text x="70" y="250" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="13">• 统一规范：SPEC.md &amp; 知识索引</text>
+  <text x="70" y="276" fill="#a1a1aa" font-family="monospace" font-size="12">Single Source of Truth</text>
+
+  <!-- Arrow 1 -->
+  <line x1="296" y1="204" x2="352" y2="204" stroke="#d97757" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 2 -->
+  <rect x="356" y="106" width="248" height="196" rx="12" fill="#232327" stroke="#d97757" stroke-width="1.5"/>
+  <text x="378" y="138" fill="#d97757" font-family="system-ui, sans-serif" font-size="12" font-weight="700">02 · Agent 工程化加工</text>
+  <text x="378" y="166" fill="#faf9f5" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Prompt · Harness · SDD</text>
+  <text x="378" y="198" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="13">• SADR 专家级任务重构协议</text>
+  <text x="378" y="224" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="13">• 独立盲测 + E2E 真实验证</text>
+  <text x="378" y="250" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="13">• Skills / MCP 渐进式披露</text>
+  <text x="378" y="276" fill="#a1a1aa" font-family="monospace" font-size="12">Antigravity · Claude Code · Codex</text>
+
+  <!-- Arrow 2 -->
+  <line x1="604" y1="204" x2="660" y2="204" stroke="#d97757" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 3 -->
+  <rect x="664" y="106" width="248" height="196" rx="12" fill="#232327" stroke="#3f3f46" stroke-width="1.2"/>
+  <text x="686" y="138" fill="#d97757" font-family="system-ui, sans-serif" font-size="12" font-weight="700">03 · 高密度消费与产品</text>
+  <text x="686" y="166" fill="#faf9f5" font-family="system-ui, sans-serif" font-size="16" font-weight="600">原生 App &amp; 公开实验室</text>
+  <text x="686" y="198" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="13">• RuiToolbox 原生 iOS 工具矩阵</text>
+  <text x="686" y="224" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="13">• 交互式可视化 HTML 实验室</text>
+  <text x="686" y="250" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="13">• 公开工程手册（xiaoxia-ai-lab）</text>
+  <text x="686" y="276" fill="#a1a1aa" font-family="monospace" font-size="12">Build → Verify → Share</text>
+</svg>

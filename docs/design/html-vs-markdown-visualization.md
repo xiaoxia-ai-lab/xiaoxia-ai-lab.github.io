@@ -1,5 +1,7 @@
 # HTML vs Markdown：信息密度与视觉化范式
 
+![小侠 AI 实验室个人工程与知识闭环架构图](/images/workflow-architecture.svg)
+
 围绕 Anthropic Claude Code 团队工程负责人 Thariq Shihipar 的文章《Using Claude Code: The Unreasonable Effectiveness of HTML》，拆解 **Markdown 与 HTML 在 AI 时代的适用边界**。
 
 ## 一、核心论点与前提
@@ -21,7 +23,7 @@
 
 ## 三、组合最佳实践
 
-最务实的工作流不是二选一，而是**“Markdown 做单一事实源 + HTML 做高密度消费层”**：
+最务实的工作流不是二选一，而是 **“Markdown 做单一事实源 + HTML 做高密度消费层”**：
 
 - **底稿与长期沉淀**：坚持用干净的 Markdown 存入 Git 仓库（易于检索、Diff、被所有 AI 工具读取）。
 - **深度理解与对外展示**：针对复杂架构、算法原理或定量对比，让 AI 基于 Markdown 生成单文件离线交互式 HTML 实验室，或通过 VitePress / Astro 静态站渲染发布。
