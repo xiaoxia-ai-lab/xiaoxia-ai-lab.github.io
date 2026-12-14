@@ -995,16 +995,21 @@
     }
 
     function buildAiDeconstructPrompt(item) {
-      return `你是一位资深全栈产品架构师。请帮我彻底拆解这个英文 GitHub 项目：
-项目名称：${item.name}
-仓库地址：${item.url}
-项目简介：${item.desc}
+      const readmeParts = [];
+      if (item.desc) readmeParts.push(`项目简介：${item.desc}`);
+      if (item.lead && item.lead !== item.desc) readmeParts.push(`README 导语：${item.lead}`);
+      if (item.bullets && item.bullets.length) {
+        readmeParts.push(`README 核心片段：\n${item.bullets.map((b) => `- ${b}`).join('\n')}`);
+      }
+      const contextBlock = readmeParts.length
+        ? `\n\n【项目与 README 参考片段】\n${readmeParts.join('\n')}`
+        : '';
 
-请按以下 4 个部分用通俗、具体的中文为我讲透：
-1. 【大白话定位】用两句话向非技术背景的人解释它是干嘛的，解决什么具体痛点，谁在什么场景下会用它。
-2. 【核心工作流】拆解它的"输入 → 处理 → 输出"链路，点出最巧妙的 1-2 个技术或产品设计。
-3. 【黑话翻译】挑出该项目介绍或文档中最容易让人犯迷糊的 3-5 个英文专业术语或架构概念，结合上下文解释。
-4. 【魔改借鉴建议】如果我只有周末半天时间，想结合个人效率或内容创作场景做一个极简平替或二创，最小可行版本（MVP）应该怎么切入？`;
+      return `你是一位资深全栈产品架构师。请帮我彻底拆解这个英文 GitHub 项目：${item.url}
+1. 大白话定位：用两句话向完全不懂技术的人解释它是干嘛的，解决什么具体痛点。
+2. 核心工作流：画出它的输入 → 处理 → 输出链路，点出最巧妙的 1-2 个技术或产品设计。
+3. 黑话翻译：挑出项目介绍里最容易让人犯迷糊的 3-5 个英文术语或架构概念，结合上下文解释。
+4. 魔改借鉴建议：如果我只有周末半天时间，想结合个人效率/内容创作场景做一个极简平替或二创，最小可行版本（MVP）应该怎么切？${contextBlock}`;
     }
 
     async function copyText(text, okMsg) {
@@ -1330,8 +1335,9 @@ ${myNote}
           <span>· ${formatSize(item.size_kb)}</span>
         </div>
         <div class="action-grid" style="margin-top:0;margin-bottom:12px;">
-          <button class="btn btn-primary" id="sheetAiBtn" type="button">✨ 复制 AI 拆解指令</button>
-          <button class="btn btn-amber" id="sheetExportOneBtn" type="button">📝 复制单卡 Markdown</button>
+          <button class="btn btn-primary" id="sheetAiBtn" type="button">✨ 复制 AI 拆解</button>
+          <a class="btn btn-secondary" href="https://gemini.google.com/app" target="_blank" rel="noopener">🚀 打开 Gemini</a>
+          <button class="btn btn-amber btn-full" id="sheetExportOneBtn" type="button">📝 复制单卡 Obsidian Markdown</button>
         </div>
         ${segHtml}
         ${mainContentHtml}
@@ -1349,7 +1355,7 @@ ${myNote}
       `;
 
       document.getElementById('closeSheetBtn').onclick = closeDetail;
-      document.getElementById('sheetAiBtn').onclick = () => copyText(buildAiDeconstructPrompt(item), '已复制深度拆解指令，打开 AI 粘贴即可开始');
+      document.getElementById('sheetAiBtn').onclick = () => copyText(buildAiDeconstructPrompt(item), '已复制拆解指令（含 README），去 Gemini 粘贴开聊');
       document.getElementById('sheetExportOneBtn').onclick = () => copyText(buildObsidianMarkdown([item]), '已复制 Obsidian 知识卡片 Markdown');
 
       const seg = document.getElementById('langSeg');
@@ -1466,7 +1472,7 @@ ${myNote}
         if (!item) return;
         const act = actBtn.dataset.act;
         if (act === 'ai') {
-          copyText(buildAiDeconstructPrompt(item), '已复制深度拆解指令，打开 AI 粘贴即可开始');
+          copyText(buildAiDeconstructPrompt(item), '已复制拆解指令（含 README），去 Gemini 粘贴开聊');
           return;
         }
         if (act === 'skip') {
