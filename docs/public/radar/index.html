@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="灵感雷达" />
+  <meta name="theme-color" content="#F7F6F2" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>灵感雷达 · GitHub 项目卡片库</title>
+  <link rel="manifest" href="/radar/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/radar/icon-192.png" />
+  <style>
+    :root {
+      --bg: #F7F6F2;
+      --surface: #FFFFFF;
+      --surface-muted: #EFECE6;
+      --text: #1B1C1E;
+      --text-secondary: #5C5F66;
+      --text-tertiary: #8B8E95;
+      --border: rgba(27, 28, 30, 0.08);
+      --accent: #2F5BEA;
+      --accent-soft: rgba(47, 91, 234, 0.10);
+      --amber: #C97A10;
+      --amber-soft: rgba(201, 122, 16, 0.12);
+      --rose: #E04868;
+      --shadow: 0 2px 10px rgba(20, 22, 26, 0.04);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121316;
+        --surface: #1C1E24;
+        --surface-muted: #262932;
+        --text: #F2F3F5;
+        --text-secondary: #A6AAB4;
+        --text-tertiary: #757985;
+        --border: rgba(255, 255, 255, 0.08);
+        --accent: #6A8FFF;
+        --accent-soft: rgba(106, 143, 255, 0.16);
+        --amber: #F5B041;
+        --amber-soft: rgba(245, 176, 65, 0.15);
+        --rose: #FF6B8B;
+        --shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
+      }
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app {
+      max-width: 680px;
+      margin: 0 auto;
+      padding-bottom: calc(84px + env(safe-area-inset-bottom));
+    }
+
+    /* Sticky Top Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      padding: calc(12px + env(safe-area-inset-top)) 16px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand .count-pill {
+      font-size: 12px;
+      color: var(--text-secondary);
+      background: var(--surface-muted);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+
+    .random-btn {
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .random-btn:active { transform: scale(0.95); opacity: 0.9; }
+
+    .search-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .search-box {
+      flex: 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 15px;
+      padding: 9px 32px 9px 34px;
+      border-radius: 12px;
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--accent); }
+    .search-icon {
+      position: absolute;
+      left: 11px;
+      color: var(--text-tertiary);
+      font-size: 14px;
+      pointer-events: none;
+    }
+    .clear-btn {
+      position: absolute;
+      right: 8px;
+      border: none;
+      background: var(--surface-muted);
+      color: var(--text-secondary);
+      width: 20px; height: 20px;
+      border-radius: 50%;
+      font-size: 12px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .clear-btn.show { display: inline-flex; }
+
+    .sort-select {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      padding: 0 10px;
+      border-radius: 12px;
+      outline: none;
+    }
+
+    /* Category Pills */
+    .cats {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+    .cats::-webkit-scrollbar { display: none; }
+
+    .cat-pill {
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .cat-pill.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: transparent;
+    }
+
+    /* Banner for Shuffle Mode */
+    .shuffle-banner {
+      margin: 12px 16px 0;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 500;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .shuffle-banner.show { display: flex; }
+    .shuffle-banner button {
+      border: none;
+      background: transparent;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    /* Card List */
+    .list {
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .card:active { transform: scale(0.985); }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .repo-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      word-break: break-word;
+      line-height: 1.3;
+    }
+
+    .fav-btn {
+      flex: 0 0 auto;
+      border: none;
+      background: transparent;
+      font-size: 19px;
+      line-height: 1;
+      padding: 2px 4px;
+      cursor: pointer;
+      color: var(--text-tertiary);
+    }
+    .fav-btn.active { color: var(--rose); }
+
+    .repo-desc {
+      margin: 0 0 10px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .note-preview {
+      margin: 0 0 10px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+    }
+
+    .tag {
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--surface-muted);
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+    .tag.idea {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .tag.star {
+      background: var(--amber-soft);
+      color: var(--amber);
+      font-weight: 600;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--text-tertiary);
+      font-size: 14px;
+    }
+
+    /* Bottom Sheet Modal */
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      z-index: 40;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .sheet-backdrop.open { opacity: 1; pointer-events: auto; }
+
+    .sheet {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      max-width: 680px;
+      margin: 0 auto;
+      max-height: 86vh;
+      background: var(--surface);
+      border-radius: 22px 22px 0 0;
+      z-index: 50;
+      transform: translateY(105%);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .sheet.open { transform: translateY(0); }
+
+    .sheet-handle {
+      width: 38px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--surface-muted);
+      margin: 10px auto 6px;
+      flex: 0 0 auto;
+    }
+
+    .sheet-body {
+      padding: 8px 20px 22px;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .sheet-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .sheet-title {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 700;
+      word-break: break-word;
+    }
+    .close-btn {
+      border: none;
+      background: var(--surface-muted);
+      color: var(--text-secondary);
+      width: 30px; height: 30px;
+      border-radius: 50%;
+      font-size: 16px;
+      cursor: pointer;
+      flex: 0 0 auto;
+    }
+
+    .sheet-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-tertiary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 16px 0 8px;
+    }
+
+    .sheet-desc {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text);
+    }
+
+    .bullet-list {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .idea-textarea {
+      width: 100%;
+      min-height: 76px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-family: inherit;
+      resize: vertical;
+      outline: none;
+    }
+    .idea-textarea:focus { border-color: var(--accent); }
+
+    .action-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      text-align: center;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+    .btn-secondary {
+      background: var(--surface-muted);
+      color: var(--text);
+    }
+    .btn-full { grid-column: 1 / -1; }
+
+    /* Bottom Bar */
+    .bottom-bar {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      max-width: 680px;
+      margin: 0 auto;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border);
+      padding: 8px 16px calc(8px + env(safe-area-inset-bottom));
+      display: flex;
+      justify-content: space-around;
+      z-index: 15;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      cursor: pointer;
+      padding: 4px 12px;
+    }
+    .tab-btn .icon { font-size: 18px; line-height: 1.1; }
+    .tab-btn.active { color: var(--accent); }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(82px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text);
+      color: var(--bg);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 60;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="title-row">
+        <div class="brand">
+          <h1>灵感雷达</h1>
+          <span class="count-pill" id="countPill">加载中...</span>
+        </div>
+        <button class="random-btn" id="shuffleBtn" type="button">🎲 随机刷 5 个</button>
+      </div>
+      <div class="search-row">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜项目名、功能、关键词..." autocomplete="off" />
+          <button id="clearSearch" class="clear-btn" type="button" aria-label="清除">✕</button>
+        </div>
+        <select id="sortSelect" class="sort-select" aria-label="排序方式">
+          <option value="stars">按 Star</option>
+          <option value="updated">按更新</option>
+          <option value="size">按轻量</option>
+        </select>
+      </div>
+      <div class="cats" id="catsBar"></div>
+    </header>
+
+    <div class="shuffle-banner" id="shuffleBanner">
+      <span>🎲 灵感随机模式：已为你抽取 5 个项目</span>
+      <button id="exitShuffleBtn" type="button">返回全部</button>
+    </div>
+
+    <main class="list" id="repoList"></main>
+  </div>
+
+  <nav class="bottom-bar">
+    <button class="tab-btn active" id="tabAll" type="button">
+      <span class="icon">🧭</span>
+      <span>项目库</span>
+    </button>
+    <button class="tab-btn" id="tabFav" type="button">
+      <span class="icon">★</span>
+      <span id="favTabLabel">灵感收藏</span>
+    </button>
+    <button class="tab-btn" id="tabExport" type="button">
+      <span class="icon">📋</span>
+      <span>导出笔记</span>
+    </button>
+  </nav>
+
+  <div class="sheet-backdrop" id="backdrop"></div>
+  <section class="sheet" id="detailSheet" aria-hidden="true">
+    <div class="sheet-handle"></div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const CATS = ['全部', 'AI Skills', '阅读与学习', '设计与建站', '视频与播客', '效率与工具'];
+    const STORAGE_FAV = 'repo_radar_favs_v1';
+    const STORAGE_NOTES = 'repo_radar_notes_v1';
+
+    let allItems = [];
+    let currentCat = '全部';
+    let currentMode = 'all'; // 'all' | 'fav'
+    let shuffleItems = null;
+    let activeRepo = null;
+
+    const favs = new Set(JSON.parse(localStorage.getItem(STORAGE_FAV) || '[]'));
+    const notes = JSON.parse(localStorage.getItem(STORAGE_NOTES) || '{}');
+
+    const elList = document.getElementById('repoList');
+    const elCats = document.getElementById('catsBar');
+    const elCount = document.getElementById('countPill');
+    const elSearch = document.getElementById('searchInput');
+    const elClear = document.getElementById('clearSearch');
+    const elSort = document.getElementById('sortSelect');
+    const elShuffleBanner = document.getElementById('shuffleBanner');
+    const elBackdrop = document.getElementById('backdrop');
+    const elSheet = document.getElementById('detailSheet');
+    const elSheetBody = document.getElementById('sheetBody');
+    const elToast = document.getElementById('toast');
+
+    function showToast(msg) {
+      elToast.textContent = msg;
+      elToast.classList.add('show');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => elToast.classList.remove('show'), 1800);
+    }
+
+    function saveFavs() {
+      localStorage.setItem(STORAGE_FAV, JSON.stringify([...favs]));
+      document.getElementById('favTabLabel').textContent = favs.size ? `收藏 (${favs.size})` : '灵感收藏';
+    }
+
+    function saveNotes() {
+      localStorage.setItem(STORAGE_NOTES, JSON.stringify(notes));
+    }
+
+    function formatSize(kb) {
+      if (!kb) return '空仓';
+      if (kb >= 1024) return (kb / 1024).toFixed(1) + ' MB';
+      return kb + ' KB';
+    }
+
+    function escapeHtml(str) {
+      return (str || '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    function renderCats() {
+      elCats.innerHTML = CATS.map((c) => {
+        const active = c === currentCat ? 'active' : '';
+        return `<button class="cat-pill ${active}" data-cat="${c}" type="button">${c}</button>`;
+      }).join('');
+    }
+
+    function getFilteredItems() {
+      if (shuffleItems) return shuffleItems;
+      const q = elSearch.value.trim().toLowerCase();
+      let list = allItems.filter((item) => {
+        if (currentMode === 'fav' && !favs.has(item.name)) return false;
+        if (currentCat !== '全部' && item.cat !== currentCat) return false;
+        if (q) {
+          const hay = (item.name + ' ' + item.desc + ' ' + item.cat + ' ' + item.lang + ' ' + (item.bullets || []).join(' ') + ' ' + (notes[item.name] || '')).toLowerCase();
+          return hay.includes(q);
+        }
+        return true;
+      });
+      const sortBy = elSort.value;
+      list = [...list].sort((a, b) => {
+        if (sortBy === 'updated') return (b.updated || '').localeCompare(a.updated || '');
+        if (sortBy === 'size') return (a.size_kb || 999999) - (b.size_kb || 999999);
+        return (b.stars || 0) - (a.stars || 0);
+      });
+      return list;
+    }
+
+    function renderList() {
+      const items = getFilteredItems();
+      elCount.textContent = `${items.length} / ${allItems.length}`;
+      elShuffleBanner.classList.toggle('show', Boolean(shuffleItems));
+
+      if (!items.length) {
+        elList.innerHTML = `<div class="empty-state">${currentMode === 'fav' ? '还没有收藏项目，点卡片右上角 ☆ 收藏灵感吧' : '没有匹配的项目，换个关键词试试'}</div>`;
+        return;
+      }
+
+      elList.innerHTML = items.map((item) => {
+        const isFav = favs.has(item.name);
+        const myNote = notes[item.name] ? `<div class="note-preview">💡 ${escapeHtml(notes[item.name])}</div>` : '';
+        const ideaHtml = (item.ideas || []).map((t) => `<span class="tag idea">${escapeHtml(t)}</span>`).join('');
+        return `
+          <article class="card" data-name="${escapeHtml(item.name)}">
+            <div class="card-top">
+              <div class="repo-name">${escapeHtml(item.name)}</div>
+              <button class="fav-btn ${isFav ? 'active' : ''}" data-fav="${escapeHtml(item.name)}" type="button" aria-label="收藏">${isFav ? '★' : '☆'}</button>
+            </div>
+            <p class="repo-desc">${escapeHtml(item.desc)}</p>
+            ${myNote}
+            <div class="tags-row">
+              <span class="tag star">⭐ ${item.stars}</span>
+              <span class="tag">${escapeHtml(item.cat)}</span>
+              ${ideaHtml}
+              <span class="tag">${escapeHtml(item.lang)}</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openDetail(name) {
+      const item = allItems.find((x) => x.name === name);
+      if (!item) return;
+      activeRepo = item;
+      const isFav = favs.has(item.name);
+      const bulletsHtml = item.bullets && item.bullets.length
+        ? `<div class="section-label">README 核心特性摘要</div><ul class="bullet-list">${item.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}</ul>`
+        : '';
+      const homepageBtn = item.homepage && item.homepage.startsWith('http')
+        ? `<a class="btn btn-secondary btn-full" href="${escapeHtml(item.homepage)}" target="_blank" rel="noopener">🌐 打开项目主页 / Demo</a>`
+        : '';
+
+      elSheetBody.innerHTML = `
+        <div class="sheet-header">
+          <h2 class="sheet-title">${escapeHtml(item.name)}</h2>
+          <button class="close-btn" id="closeSheetBtn" type="button" aria-label="关闭">✕</button>
+        </div>
+        <div class="sheet-meta">
+          <span>⭐ ${item.stars}</span>
+          <span>· ${escapeHtml(item.cat)}</span>
+          <span>· ${escapeHtml(item.lang)}</span>
+          <span>· ${formatSize(item.size_kb)}</span>
+          <span>· 更新于 ${escapeHtml(item.updated)}</span>
+        </div>
+        <div class="section-label">一句话功能</div>
+        <p class="sheet-desc">${escapeHtml(item.desc)}</p>
+        ${item.lead && item.lead !== item.desc ? `<div class="section-label">更多说明</div><p class="sheet-desc" style="font-size:14px;color:var(--text-secondary)">${escapeHtml(item.lead)}</p>` : ''}
+        ${bulletsHtml}
+        <div class="section-label">我的创意备注（存在手机本地）</div>
+        <textarea class="idea-textarea" id="ideaNoteInput" placeholder="记录这个项目给你的启发、想借鉴到自己 App 的点子...">${escapeHtml(notes[item.name] || '')}</textarea>
+        <div class="action-grid">
+          <a class="btn btn-primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开原仓库</a>
+          <a class="btn btn-secondary" href="${escapeHtml(item.mirror)}" target="_blank" rel="noopener">私有镜像仓</a>
+          ${homepageBtn}
+          <button class="btn btn-secondary btn-full" id="sheetFavBtn" type="button">${isFav ? '★ 已收藏（点击取消）' : '☆ 加入灵感收藏'}</button>
+        </div>
+      `;
+
+      document.getElementById('closeSheetBtn').onclick = closeDetail;
+      const noteInput = document.getElementById('ideaNoteInput');
+      noteInput.addEventListener('input', () => {
+        const val = noteInput.value.trim();
+        if (val) notes[item.name] = val;
+        else delete notes[item.name];
+        saveNotes();
+        renderList();
+      });
+      document.getElementById('sheetFavBtn').onclick = () => {
+        toggleFav(item.name);
+        openDetail(item.name);
+      };
+
+      elBackdrop.classList.add('open');
+      elSheet.classList.add('open');
+      elSheet.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeDetail() {
+      elBackdrop.classList.remove('open');
+      elSheet.classList.remove('open');
+      elSheet.setAttribute('aria-hidden', 'true');
+      activeRepo = null;
+    }
+
+    function toggleFav(name) {
+      if (favs.has(name)) {
+        favs.delete(name);
+        showToast('已取消收藏');
+      } else {
+        favs.add(name);
+        showToast('已加入灵感收藏 ★');
+      }
+      saveFavs();
+      renderList();
+    }
+
+    // Event bindings
+    elCats.addEventListener('click', (e) => {
+      const btn = e.target.closest('.cat-pill');
+      if (!btn) return;
+      shuffleItems = null;
+      currentCat = btn.dataset.cat;
+      renderCats();
+      renderList();
+    });
+
+    elList.addEventListener('click', (e) => {
+      const favBtn = e.target.closest('.fav-btn');
+      if (favBtn) {
+        e.stopPropagation();
+        toggleFav(favBtn.dataset.fav);
+        return;
+      }
+      const card = e.target.closest('.card');
+      if (card) openDetail(card.dataset.name);
+    });
+
+    elSearch.addEventListener('input', () => {
+      shuffleItems = null;
+      elClear.classList.toggle('show', elSearch.value.length > 0);
+      renderList();
+    });
+
+    elClear.addEventListener('click', () => {
+      elSearch.value = '';
+      elClear.classList.remove('show');
+      renderList();
+    });
+
+    elSort.addEventListener('change', () => {
+      shuffleItems = null;
+      renderList();
+    });
+
+    document.getElementById('shuffleBtn').addEventListener('click', () => {
+      const pool = allItems.filter((x) => x.size_kb > 0);
+      const picked = [];
+      const copy = [...pool];
+      for (let i = 0; i < 5 && copy.length; i++) {
+        const idx = Math.floor(Math.random() * copy.length);
+        picked.push(copy.splice(idx, 1)[0]);
+      }
+      shuffleItems = picked;
+      renderList();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    document.getElementById('exitShuffleBtn').addEventListener('click', () => {
+      shuffleItems = null;
+      renderList();
+    });
+
+    document.getElementById('tabAll').addEventListener('click', () => {
+      currentMode = 'all';
+      shuffleItems = null;
+      document.getElementById('tabAll').classList.add('active');
+      document.getElementById('tabFav').classList.remove('active');
+      renderList();
+    });
+
+    document.getElementById('tabFav').addEventListener('click', () => {
+      currentMode = 'fav';
+      shuffleItems = null;
+      document.getElementById('tabFav').classList.add('active');
+      document.getElementById('tabAll').classList.remove('active');
+      renderList();
+    });
+
+    document.getElementById('tabExport').addEventListener('click', async () => {
+      const picked = allItems.filter((x) => favs.has(x.name) || notes[x.name]);
+      if (!picked.length) {
+        showToast('先收藏几个项目或写点备注再导出哦');
+        return;
+      }
+      const md = ['# GitHub 灵感雷达收藏笔记\n']
+        .concat(picked.map((x) => {
+          const noteLine = notes[x.name] ? `\n  - 💡 灵感备注：${notes[x.name]}` : '';
+          return `- **[${x.name}](${x.url})** (⭐${x.stars} · ${x.cat})\n  - 功能：${x.desc}${noteLine}`;
+        }))
+        .join('\n');
+      try {
+        await navigator.clipboard.writeText(md);
+        showToast(`已复制 ${picked.length} 条 Markdown 笔记`);
+      } catch {
+        prompt('复制以下 Markdown 笔记：', md);
+      }
+    });
+
+    elBackdrop.addEventListener('click', closeDetail);
+
+    // Register Service Worker for offline PWA use
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/radar/sw.js').catch(() => {});
+    }
+
+    // Boot
+    saveFavs();
+    renderCats();
+    fetch('/radar/data.json')
+      .then((r) => r.json())
+      .then((data) => {
+        allItems = data.items || [];
+        renderList();
+      })
+      .catch(() => {
+        elList.innerHTML = '<div class="empty-state">加载数据失败，请刷新重试</div>';
+      });
+  </script>
+</body>
+</html>
