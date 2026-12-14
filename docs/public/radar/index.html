@@ -18,14 +18,17 @@
       --surface: #FFFFFF;
       --surface-muted: #EFECE6;
       --text: #1B1C1E;
-      --text-secondary: #5C5F66;
+      --text-secondary: #585B62;
       --text-tertiary: #8B8E95;
       --border: rgba(27, 28, 30, 0.08);
       --accent: #2F5BEA;
       --accent-soft: rgba(47, 91, 234, 0.10);
-      --amber: #C97A10;
-      --amber-soft: rgba(201, 122, 16, 0.12);
-      --rose: #E04868;
+      --amber: #C4750D;
+      --amber-soft: rgba(196, 117, 13, 0.12);
+      --green: #1B8754;
+      --green-soft: rgba(27, 135, 84, 0.11);
+      --rose: #D94162;
+      --rose-soft: rgba(217, 65, 98, 0.11);
       --shadow: 0 2px 10px rgba(20, 22, 26, 0.04);
       --radius: 16px;
     }
@@ -43,7 +46,10 @@
         --accent-soft: rgba(106, 143, 255, 0.16);
         --amber: #F5B041;
         --amber-soft: rgba(245, 176, 65, 0.15);
+        --green: #3CD08B;
+        --green-soft: rgba(60, 208, 139, 0.15);
         --rose: #FF6B8B;
+        --rose-soft: rgba(255, 107, 139, 0.15);
         --shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
       }
     }
@@ -55,12 +61,13 @@
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", sans-serif;
       -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
 
     .app {
       max-width: 680px;
       margin: 0 auto;
-      padding-bottom: calc(84px + env(safe-area-inset-bottom));
+      padding-bottom: calc(88px + env(safe-area-inset-bottom));
     }
 
     /* Sticky Top Header */
@@ -68,10 +75,10 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      background: color-mix(in srgb, var(--bg) 90%, transparent);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      padding: calc(12px + env(safe-area-inset-top)) 16px 10px;
+      padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
       border-bottom: 1px solid var(--border);
     }
 
@@ -79,43 +86,58 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 10px;
+      gap: 8px;
+      margin-bottom: 9px;
     }
 
     .brand {
       display: flex;
-      align-items: baseline;
-      gap: 8px;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
     }
 
     .brand h1 {
       margin: 0;
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 700;
       letter-spacing: -0.02em;
+      white-space: nowrap;
     }
 
-    .brand .count-pill {
-      font-size: 12px;
+    .count-pill {
+      font-size: 11.5px;
       color: var(--text-secondary);
       background: var(--surface-muted);
-      padding: 2px 8px;
+      padding: 2px 7px;
       border-radius: 999px;
       font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .daily-pill {
+      font-size: 11.5px;
+      color: var(--green);
+      background: var(--green-soft);
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-weight: 600;
+      white-space: nowrap;
     }
 
     .top-actions {
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      flex: 0 0 auto;
     }
 
     .icon-btn {
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      width: 32px;
-      height: 32px;
+      width: 31px;
+      height: 31px;
       border-radius: 999px;
       font-size: 15px;
       font-weight: 600;
@@ -123,7 +145,6 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      transition: transform 0.15s ease;
     }
     .icon-btn:active { transform: scale(0.92); }
     .icon-btn.spinning { animation: spin 0.7s linear infinite; }
@@ -133,22 +154,52 @@
       border: none;
       background: var(--accent);
       color: #fff;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
-      padding: 7px 12px;
+      padding: 7px 11px;
       border-radius: 999px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      transition: transform 0.12s ease, opacity 0.15s ease;
+      white-space: nowrap;
     }
     .random-btn:active { transform: scale(0.95); opacity: 0.9; }
 
+    /* Creator Switcher Bar */
+    .scroll-row {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+    .scroll-row::-webkit-scrollbar { display: none; }
+
+    .creators { margin-bottom: 8px; }
+
+    .creator-pill {
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .creator-pill .sub { font-size: 11px; font-weight: 500; opacity: 0.65; }
+    .creator-pill.active { background: var(--accent); color: #fff; border-color: transparent; }
+    .creator-pill.active .sub { opacity: 0.88; }
+
     .search-row {
       display: flex;
-      gap: 8px;
-      margin-bottom: 10px;
+      gap: 7px;
+      margin-bottom: 8px;
     }
 
     .search-box {
@@ -163,32 +214,18 @@
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 15px;
-      padding: 9px 32px 9px 34px;
-      border-radius: 12px;
+      font-size: 14.5px;
+      padding: 8px 30px 8px 32px;
+      border-radius: 11px;
       outline: none;
     }
     .search-box input:focus { border-color: var(--accent); }
-    .search-icon {
-      position: absolute;
-      left: 11px;
-      color: var(--text-tertiary);
-      font-size: 14px;
-      pointer-events: none;
-    }
+    .search-icon { position: absolute; left: 10px; color: var(--text-tertiary); font-size: 13px; pointer-events: none; }
     .clear-btn {
-      position: absolute;
-      right: 8px;
-      border: none;
-      background: var(--surface-muted);
-      color: var(--text-secondary);
-      width: 20px; height: 20px;
-      border-radius: 50%;
-      font-size: 12px;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
+      position: absolute; right: 7px;
+      border: none; background: var(--surface-muted); color: var(--text-secondary);
+      width: 19px; height: 19px; border-radius: 50%; font-size: 11px;
+      display: none; align-items: center; justify-content: center; cursor: pointer;
     }
     .clear-btn.show { display: inline-flex; }
 
@@ -196,126 +233,140 @@
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 13px;
-      padding: 0 10px;
-      border-radius: 12px;
+      font-size: 12.5px;
+      padding: 0 8px;
+      border-radius: 11px;
       outline: none;
     }
-
-    /* Creator Switcher Bar */
-    .creators {
-      display: flex;
-      gap: 7px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      margin-bottom: 9px;
-      padding-bottom: 1px;
-    }
-    .creators::-webkit-scrollbar { display: none; }
-
-    .creator-pill {
-      flex: 0 0 auto;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 13px;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 10px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      transition: all 0.15s ease;
-    }
-    .creator-pill .sub {
-      font-size: 11px;
-      font-weight: 500;
-      opacity: 0.65;
-    }
-    .creator-pill.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: transparent;
-    }
-    .creator-pill.active .sub { opacity: 0.88; }
-
-    /* Category Pills */
-    .cats {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      padding-bottom: 2px;
-    }
-    .cats::-webkit-scrollbar { display: none; }
 
     .cat-pill {
       flex: 0 0 auto;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text-secondary);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 500;
-      padding: 6px 12px;
+      padding: 5px 11px;
       border-radius: 999px;
       cursor: pointer;
-      transition: all 0.15s ease;
     }
-    .cat-pill.active {
-      background: var(--text);
-      color: var(--bg);
-      border-color: transparent;
+    .cat-pill.active { background: var(--text); color: var(--bg); border-color: transparent; }
+
+    .intent-row { margin-top: 7px; }
+    .intent-pill {
+      flex: 0 0 auto;
+      border: 1px dashed var(--border);
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 4px 9px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .intent-pill.active {
+      border-style: solid;
+      border-color: var(--amber);
+      background: var(--amber-soft);
+      color: var(--amber);
+      font-weight: 600;
     }
 
-    /* Banner for Shuffle Mode */
+    /* Fav Sub-tabs */
+    .fav-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px 0;
+    }
+    .fav-bar.show { display: flex; }
+    .fav-tabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+    .fav-tab {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .fav-tab.active { background: var(--text); color: var(--bg); border-color: transparent; }
+    .skipped-link {
+      border: none;
+      background: transparent;
+      color: var(--text-tertiary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    /* Shuffle Banner */
     .shuffle-banner {
-      margin: 12px 16px 0;
-      padding: 10px 14px;
+      margin: 10px 14px 0;
+      padding: 10px 13px;
       border-radius: 12px;
       background: var(--accent-soft);
       color: var(--accent);
       font-size: 13px;
-      font-weight: 500;
+      font-weight: 600;
       display: none;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
     }
     .shuffle-banner.show { display: flex; }
+    .shuffle-banner.complete { background: var(--green-soft); color: var(--green); }
     .shuffle-banner button {
       border: none;
-      background: transparent;
-      color: var(--accent);
+      background: var(--surface);
+      color: inherit;
       font-weight: 700;
-      font-size: 13px;
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
       cursor: pointer;
+      white-space: nowrap;
     }
 
     /* Card List */
     .list {
-      padding: 12px 16px;
+      padding: 10px 14px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 15px 16px;
+      padding: 14px 15px 11px;
       box-shadow: var(--shadow);
       cursor: pointer;
-      transition: transform 0.12s ease;
+      transition: opacity 0.2s ease, transform 0.15s ease;
     }
-    .card:active { transform: scale(0.985); }
+    .card.state-actionable { border-color: color-mix(in srgb, var(--amber) 45%, transparent); }
+    .card.state-skipped { opacity: 0.55; }
+    .card:active { transform: scale(0.99); }
 
     .card-top {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
       margin-bottom: 6px;
+    }
+
+    .repo-title-wrap {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      min-width: 0;
     }
 
     .repo-name {
@@ -326,32 +377,60 @@
       line-height: 1.3;
     }
 
-    .fav-btn {
-      flex: 0 0 auto;
-      border: none;
-      background: transparent;
-      font-size: 19px;
-      line-height: 1;
-      padding: 2px 4px;
-      cursor: pointer;
-      color: var(--text-tertiary);
+    .en-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      letter-spacing: 0.03em;
     }
-    .fav-btn.active { color: var(--rose); }
+
+    .state-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 5px;
+    }
+    .state-badge.actionable { background: var(--amber-soft); color: var(--amber); }
+    .state-badge.saved { background: var(--rose-soft); color: var(--rose); }
 
     .repo-desc {
-      margin: 0 0 10px;
-      font-size: 14px;
+      margin: 0 0 8px;
+      font-size: 14.5px;
       line-height: 1.55;
+      color: var(--text);
+    }
+    .repo-desc.raw-en { color: var(--text-secondary); font-size: 13.5px; }
+
+    .highlights {
+      margin: 0 0 9px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .highlight-item {
+      font-size: 12.5px;
+      line-height: 1.48;
       color: var(--text-secondary);
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+      display: flex;
+      gap: 6px;
+    }
+    .highlight-item::before {
+      content: "✦";
+      color: var(--accent);
+      flex: 0 0 auto;
+      font-size: 11px;
+      margin-top: 1px;
     }
 
     .note-preview {
-      margin: 0 0 10px;
-      padding: 7px 10px;
+      margin: 0 0 9px;
+      padding: 6px 9px;
       border-radius: 8px;
       background: var(--amber-soft);
       color: var(--amber);
@@ -363,37 +442,58 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 6px;
-      font-size: 12px;
+      gap: 5px;
+      font-size: 11.5px;
+      margin-bottom: 10px;
     }
 
     .tag {
-      padding: 2px 8px;
+      padding: 2px 7px;
       border-radius: 6px;
       background: var(--surface-muted);
       color: var(--text-secondary);
       font-weight: 500;
     }
-    .tag.idea {
-      background: var(--accent-soft);
-      color: var(--accent);
+    .tag.author { color: var(--text); font-weight: 600; }
+    .tag.star { background: var(--amber-soft); color: var(--amber); font-weight: 600; }
+    .tag.glossary-hint { background: var(--green-soft); color: var(--green); font-weight: 600; }
+
+    /* Card 3-state footer bar */
+    .card-actions {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      padding-top: 9px;
+      border-top: 1px solid var(--border);
     }
-    .tag.author {
-      background: var(--surface-muted);
-      color: var(--text);
+
+    .act-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-secondary);
+      font-size: 12px;
       font-weight: 600;
+      padding: 6px 4px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      white-space: nowrap;
     }
-    .tag.star {
-      background: var(--amber-soft);
-      color: var(--amber);
-      font-weight: 600;
-    }
+    .act-btn:active { transform: scale(0.95); }
+    .act-btn.active-saved { background: var(--rose-soft); color: var(--rose); border-color: transparent; }
+    .act-btn.active-actionable { background: var(--amber-soft); color: var(--amber); border-color: transparent; }
+    .act-btn.active-skipped { background: var(--surface-muted); color: var(--text-tertiary); }
+    .act-btn.ai-btn { color: var(--accent); background: var(--accent-soft); border-color: transparent; }
 
     .empty-state {
       text-align: center;
-      padding: 60px 20px;
+      padding: 56px 20px;
       color: var(--text-tertiary);
       font-size: 14px;
+      line-height: 1.6;
     }
 
     /* Bottom Sheet Modal */
@@ -413,12 +513,12 @@
       left: 0; right: 0; bottom: 0;
       max-width: 680px;
       margin: 0 auto;
-      max-height: 86vh;
+      max-height: 88vh;
       background: var(--surface);
       border-radius: 22px 22px 0 0;
       z-index: 50;
       transform: translateY(105%);
-      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
       display: flex;
       flex-direction: column;
       padding-bottom: env(safe-area-inset-bottom);
@@ -435,7 +535,7 @@
     }
 
     .sheet-body {
-      padding: 8px 20px 22px;
+      padding: 6px 18px 24px;
       overflow-y: auto;
       -webkit-overflow-scrolling: touch;
     }
@@ -444,49 +544,92 @@
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
+      gap: 10px;
+      margin-bottom: 8px;
     }
-    .sheet-title {
-      margin: 0;
-      font-size: 19px;
-      font-weight: 700;
-      word-break: break-word;
-    }
+    .sheet-title { margin: 0; font-size: 19px; font-weight: 700; word-break: break-word; }
     .close-btn {
-      border: none;
-      background: var(--surface-muted);
-      color: var(--text-secondary);
-      width: 30px; height: 30px;
-      border-radius: 50%;
-      font-size: 16px;
-      cursor: pointer;
-      flex: 0 0 auto;
+      border: none; background: var(--surface-muted); color: var(--text-secondary);
+      width: 30px; height: 30px; border-radius: 50%; font-size: 16px; cursor: pointer; flex: 0 0 auto;
     }
 
     .sheet-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+      display: flex; flex-wrap: wrap; gap: 6px;
+      margin-bottom: 12px; font-size: 12px; color: var(--text-secondary);
+    }
+
+    /* Segmented Control for Bilingual Toggle */
+    .seg-control {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      background: var(--surface-muted);
+      padding: 3px;
+      border-radius: 11px;
       margin-bottom: 14px;
-      font-size: 12.5px;
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
       color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 6px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .seg-btn.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
     }
 
     .section-label {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       color: var(--text-tertiary);
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      margin: 16px 0 8px;
+      margin: 14px 0 7px;
     }
 
-    .sheet-desc {
-      margin: 0;
-      font-size: 15px;
-      line-height: 1.65;
-      color: var(--text);
+    .bilingual-box {
+      padding: 12px 13px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .zh-line { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text); font-weight: 500; }
+    .en-line { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--text-secondary); padding-top: 8px; border-top: 1px dashed var(--border); }
+
+    /* Glossary Cards */
+    .glossary-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .glossary-card {
+      padding: 9px 11px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .glossary-term {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .glossary-meaning {
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--text-secondary);
     }
 
     .bullet-list {
@@ -494,15 +637,15 @@
       padding-left: 18px;
       display: flex;
       flex-direction: column;
-      gap: 7px;
-      font-size: 14px;
+      gap: 6px;
+      font-size: 13.5px;
       line-height: 1.55;
       color: var(--text-secondary);
     }
 
     .idea-textarea {
       width: 100%;
-      min-height: 76px;
+      min-height: 74px;
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
@@ -518,34 +661,62 @@
     .action-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 16px;
+      gap: 8px;
+      margin-top: 14px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 11px 12px;
-      border-radius: 12px;
-      font-size: 14px;
+      gap: 5px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      font-size: 13.5px;
       font-weight: 600;
       text-decoration: none;
       border: 1px solid var(--border);
       cursor: pointer;
       text-align: center;
     }
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-      border-color: transparent;
-    }
-    .btn-secondary {
-      background: var(--surface-muted);
-      color: var(--text);
-    }
+    .btn-primary { background: var(--accent); color: #fff; border-color: transparent; }
+    .btn-secondary { background: var(--surface-muted); color: var(--text); }
+    .btn-amber { background: var(--amber-soft); color: var(--amber); border-color: transparent; }
     .btn-full { grid-column: 1 / -1; }
+
+    /* Export Panel */
+    .export-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin: 12px 14px;
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .export-card.show { display: flex; }
+    .export-preview {
+      width: 100%;
+      min-height: 180px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-secondary);
+      border-radius: 10px;
+      padding: 10px;
+      font-size: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      line-height: 1.5;
+    }
+    .webhook-input {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 13px;
+    }
 
     /* Bottom Bar */
     .bottom-bar {
@@ -557,7 +728,7 @@
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border-top: 1px solid var(--border);
-      padding: 8px 16px calc(8px + env(safe-area-inset-bottom));
+      padding: 7px 14px calc(7px + env(safe-area-inset-bottom));
       display: flex;
       justify-content: space-around;
       z-index: 15;
@@ -567,7 +738,7 @@
       border: none;
       background: transparent;
       color: var(--text-secondary);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       display: flex;
       flex-direction: column;
@@ -586,7 +757,7 @@
       transform: translateX(-50%) translateY(20px);
       background: var(--text);
       color: var(--bg);
-      padding: 8px 16px;
+      padding: 9px 16px;
       border-radius: 999px;
       font-size: 13px;
       font-weight: 500;
@@ -594,6 +765,8 @@
       pointer-events: none;
       transition: all 0.2s ease;
       z-index: 60;
+      max-width: 88vw;
+      text-align: center;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   </style>
@@ -605,17 +778,18 @@
         <div class="brand">
           <h1>灵感雷达</h1>
           <span class="count-pill" id="countPill">加载中...</span>
+          <span class="daily-pill" id="dailyPill">今日 0/5</span>
         </div>
         <div class="top-actions">
           <button class="icon-btn" id="refreshBtn" type="button" aria-label="刷新最新数据" title="刷新最新数据">↻</button>
-          <button class="random-btn" id="shuffleBtn" type="button">🎲 随机刷 5 个</button>
+          <button class="random-btn" id="shuffleBtn" type="button">🎲 刷 5 个</button>
         </div>
       </div>
-      <div class="creators" id="creatorsBar"></div>
+      <div class="scroll-row creators" id="creatorsBar"></div>
       <div class="search-row">
         <div class="search-box">
           <span class="search-icon">🔍</span>
-          <input id="searchInput" type="search" placeholder="搜项目名、功能、关键词..." autocomplete="off" />
+          <input id="searchInput" type="search" placeholder="搜项目名、人话功能、英文术语..." autocomplete="off" />
           <button id="clearSearch" class="clear-btn" type="button" aria-label="清除">✕</button>
         </div>
         <select id="sortSelect" class="sort-select" aria-label="排序方式">
@@ -624,13 +798,43 @@
           <option value="size">按轻量</option>
         </select>
       </div>
-      <div class="cats" id="catsBar"></div>
+      <div class="scroll-row" id="catsBar"></div>
+      <div class="scroll-row intent-row" id="intentBar"></div>
     </header>
 
-    <div class="shuffle-banner" id="shuffleBanner">
-      <span>🎲 灵感随机模式：已为你抽取 5 个项目</span>
-      <button id="exitShuffleBtn" type="button">返回全部</button>
+    <div class="fav-bar" id="favBar">
+      <div class="fav-tabs" id="favSubTabs">
+        <button class="fav-tab active" data-sub="all" type="button">全部已藏</button>
+        <button class="fav-tab" data-sub="saved" type="button">待拆解</button>
+        <button class="fav-tab" data-sub="actionable" type="button">可二创</button>
+      </div>
+      <button class="skipped-link" id="toggleSkippedBtn" type="button">已跳过 (0)</button>
     </div>
+
+    <div class="shuffle-banner" id="shuffleBanner">
+      <span id="shuffleBannerText">🎲 灵感随机模式：已为你抽取 5 个未读项目</span>
+      <button id="shuffleActionBtn" type="button">返回全部</button>
+    </div>
+
+    <section class="export-card" id="exportPanel">
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <strong style="font-size:16px;">Obsidian 知识卡片导出</strong>
+        <span class="count-pill" id="exportCountPill">0 条</span>
+      </div>
+      <div class="fav-tabs" id="exportScopeTabs">
+        <button class="fav-tab active" data-scope="actionable" type="button">仅导出「可二创」</button>
+        <button class="fav-tab" data-scope="all" type="button">导出「全部已藏」</button>
+      </div>
+      <textarea class="export-preview" id="exportPreview" readonly></textarea>
+      <div class="action-grid" style="margin-top:0;">
+        <button class="btn btn-primary" id="copyExportBtn" type="button">📋 一键复制 Markdown</button>
+        <button class="btn btn-secondary" id="downloadExportBtn" type="button">⬇️ 下载 .md 文件</button>
+      </div>
+      <div>
+        <div class="section-label" style="margin-top:4px;">Webhook URL（预留，选填）</div>
+        <input class="webhook-input" id="webhookInput" type="url" placeholder="https://your-vps-or-bot-webhook.example/hook" />
+      </div>
+    </section>
 
     <main class="list" id="repoList"></main>
   </div>
@@ -642,10 +846,10 @@
     </button>
     <button class="tab-btn" id="tabFav" type="button">
       <span class="icon">★</span>
-      <span id="favTabLabel">灵感收藏</span>
+      <span id="favTabLabel">收藏</span>
     </button>
     <button class="tab-btn" id="tabExport" type="button">
-      <span class="icon">📋</span>
+      <span class="icon">📝</span>
       <span>导出笔记</span>
     </button>
   </nav>
@@ -660,28 +864,114 @@
 
   <script>
     const CATS = ['全部', '搞钱灵感', 'REA 逆向', 'AI Skills', '阅读与学习', '设计与建站', '视频与播客', '效率与工具'];
-    const STORAGE_FAV = 'repo_radar_favs_v1';
+    const INTENTS = ['周末 2h 可复刻', '适合做内容拆解', '可接入现有工作流'];
+
+    const STORAGE_FAV_LEGACY = 'repo_radar_favs_v1';
     const STORAGE_NOTES = 'repo_radar_notes_v1';
+    const STORAGE_STATES = 'repo_radar_states_v2';
+    const STORAGE_DAILY = 'repo_radar_daily_v2';
+    const STORAGE_WEBHOOK = 'repo_radar_webhook_v1';
 
     let allItems = [];
     let allCreators = [];
     let currentAuthor = 'all';
     let currentCat = '全部';
-    let currentMode = 'all'; // 'all' | 'fav'
-    let shuffleItems = null;
+    let currentIntent = '';
+    let currentTab = 'all'; // 'all' | 'fav' | 'export'
+    let favSubTab = 'all'; // 'all' | 'saved' | 'actionable' | 'skipped'
+    let exportScope = 'actionable';
+    let shuffleBatchIds = null;
+    let detailLangMode = 'zh'; // 'zh' | 'bilingual' | 'en'
     let activeRepo = null;
 
-    const favs = new Set(JSON.parse(localStorage.getItem(STORAGE_FAV) || '[]'));
+    const itemStates = JSON.parse(localStorage.getItem(STORAGE_STATES) || '{}');
     const notes = JSON.parse(localStorage.getItem(STORAGE_NOTES) || '{}');
+    let dailyReview = JSON.parse(localStorage.getItem(STORAGE_DAILY) || 'null');
+
+    function todayStr() {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+
+    function ensureDaily() {
+      const t = todayStr();
+      if (!dailyReview || dailyReview.date !== t) {
+        dailyReview = { date: t, reviewed_ids: [], daily_goal: 5 };
+        localStorage.setItem(STORAGE_DAILY, JSON.stringify(dailyReview));
+      }
+    }
+
+    function itemKey(item) {
+      return (item.full_name || item.id || item.name).toLowerCase();
+    }
+
+    function migrateLegacyFavs(items) {
+      const legacy = JSON.parse(localStorage.getItem(STORAGE_FAV_LEGACY) || '[]');
+      if (!legacy.length) return;
+      let changed = false;
+      for (const oldKey of legacy) {
+        const lower = String(oldKey).toLowerCase();
+        const found = items.find((x) =>
+          itemKey(x) === lower ||
+          (x.id || '').toLowerCase() === lower ||
+          (x.name || '').toLowerCase() === lower
+        );
+        const k = found ? itemKey(found) : lower;
+        if (!itemStates[k]) {
+          itemStates[k] = 'saved';
+          changed = true;
+        }
+      }
+      if (changed) saveStates();
+    }
+
+    function getState(item) {
+      return itemStates[itemKey(item)] || 'unread';
+    }
+
+    function setState(item, nextState) {
+      const k = itemKey(item);
+      if (nextState === 'unread') delete itemStates[k];
+      else itemStates[k] = nextState;
+      saveStates();
+
+      if (nextState !== 'unread') {
+        ensureDaily();
+        if (!dailyReview.reviewed_ids.includes(k)) {
+          dailyReview.reviewed_ids.push(k);
+          localStorage.setItem(STORAGE_DAILY, JSON.stringify(dailyReview));
+        }
+      }
+      updateCounters();
+    }
+
+    function getItemNote(item) {
+      return notes[itemKey(item)] || notes[item.id] || notes[item.name] || '';
+    }
+
+    function saveStates() {
+      localStorage.setItem(STORAGE_STATES, JSON.stringify(itemStates));
+    }
+
+    function saveNotes() {
+      localStorage.setItem(STORAGE_NOTES, JSON.stringify(notes));
+    }
 
     const elList = document.getElementById('repoList');
     const elCreators = document.getElementById('creatorsBar');
     const elCats = document.getElementById('catsBar');
+    const elIntents = document.getElementById('intentBar');
     const elCount = document.getElementById('countPill');
+    const elDaily = document.getElementById('dailyPill');
     const elSearch = document.getElementById('searchInput');
     const elClear = document.getElementById('clearSearch');
     const elSort = document.getElementById('sortSelect');
+    const elFavBar = document.getElementById('favBar');
     const elShuffleBanner = document.getElementById('shuffleBanner');
+    const elShuffleText = document.getElementById('shuffleBannerText');
+    const elShuffleAction = document.getElementById('shuffleActionBtn');
+    const elExportPanel = document.getElementById('exportPanel');
+    const elExportPreview = document.getElementById('exportPreview');
     const elBackdrop = document.getElementById('backdrop');
     const elSheet = document.getElementById('detailSheet');
     const elSheetBody = document.getElementById('sheetBody');
@@ -691,16 +981,11 @@
       elToast.textContent = msg;
       elToast.classList.add('show');
       clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => elToast.classList.remove('show'), 1800);
+      showToast._t = setTimeout(() => elToast.classList.remove('show'), 2100);
     }
 
-    function saveFavs() {
-      localStorage.setItem(STORAGE_FAV, JSON.stringify([...favs]));
-      document.getElementById('favTabLabel').textContent = favs.size ? `收藏 (${favs.size})` : '灵感收藏';
-    }
-
-    function saveNotes() {
-      localStorage.setItem(STORAGE_NOTES, JSON.stringify(notes));
+    function escapeHtml(str) {
+      return (str || '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
     }
 
     function formatSize(kb) {
@@ -709,25 +994,92 @@
       return kb + ' KB';
     }
 
-    function escapeHtml(str) {
-      return (str || '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    function buildAiDeconstructPrompt(item) {
+      return `你是一位资深全栈产品架构师。请帮我彻底拆解这个英文 GitHub 项目：
+项目名称：${item.name}
+仓库地址：${item.url}
+项目简介：${item.desc}
+
+请按以下 4 个部分用通俗、具体的中文为我讲透：
+1. 【大白话定位】用两句话向非技术背景的人解释它是干嘛的，解决什么具体痛点，谁在什么场景下会用它。
+2. 【核心工作流】拆解它的"输入 → 处理 → 输出"链路，点出最巧妙的 1-2 个技术或产品设计。
+3. 【黑话翻译】挑出该项目介绍或文档中最容易让人犯迷糊的 3-5 个英文专业术语或架构概念，结合上下文解释。
+4. 【魔改借鉴建议】如果我只有周末半天时间，想结合个人效率或内容创作场景做一个极简平替或二创，最小可行版本（MVP）应该怎么切入？`;
     }
 
-    function itemKey(item) {
-      return item.id || item.name;
+    async function copyText(text, okMsg) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(okMsg);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(okMsg);
+      }
     }
 
-    function isItemFav(item) {
-      return favs.has(itemKey(item)) || favs.has(item.name);
+    function buildObsidianMarkdown(items) {
+      const today = todayStr();
+      return items.map((item) => {
+        const tags = [item.cat, ...(item.intent_tags || []), item.author_label || item.author].filter(Boolean);
+        const yamlTags = tags.map((t) => `  - "${String(t).replace(/"/g, '')}"`).join('\n');
+        const summary = item.ai_summary_zh || item.desc;
+        const highlights = (item.core_highlights && item.core_highlights.length)
+          ? item.core_highlights.map((h) => `- ${h}`).join('\n')
+          : ((item.bullets && item.bullets.length) ? item.bullets.slice(0, 2).map((b) => `- ${b}`).join('\n') : '- 待补充');
+        const glossary = (item.glossary && item.glossary.length)
+          ? item.glossary.map((g) => `- **${g.term}**：${g.meaning}`).join('\n')
+          : '- 无';
+        const myNote = getItemNote(item) || '（在这里记录你的二创与落地切入点）';
+        return `---
+tags:
+${yamlTags}
+source: "${item.url}"
+stars: ${item.stars || 0}
+created: ${today}
+---
+
+# ${item.name}
+
+- **仓库地址**：[${item.full_name || item.name}](${item.url})
+- **来源**：${item.author_label || item.author} · ⭐ ${item.stars || 0}
+
+## 一句话人话定位
+${summary}
+
+## 核心巧思
+${highlights}
+
+## 关键术语注释
+${glossary}
+
+## 我的二创与落地思路
+${myNote}
+`;
+      }).join('\n---\n\n');
     }
 
-    function getItemNote(item) {
-      return notes[itemKey(item)] || notes[item.name] || '';
+    function updateCounters() {
+      ensureDaily();
+      const reviewed = dailyReview.reviewed_ids.length;
+      elDaily.textContent = `今日 ${reviewed}/${dailyReview.daily_goal}`;
+
+      let savedTotal = 0, skippedTotal = 0;
+      for (const item of allItems) {
+        const st = getState(item);
+        if (st === 'saved' || st === 'actionable') savedTotal++;
+        if (st === 'skipped') skippedTotal++;
+      }
+      document.getElementById('favTabLabel').textContent = savedTotal ? `收藏 (${savedTotal})` : '收藏';
+      document.getElementById('toggleSkippedBtn').textContent = favSubTab === 'skipped' ? '返回收藏' : `已跳过 (${skippedTotal})`;
     }
 
     function renderCreators() {
-      const total = allItems.length;
-      const pills = [{ id: 'all', label: '全部博主', count: total }, ...allCreators];
+      const pills = [{ id: 'all', label: '全部', count: allItems.length }, ...allCreators];
       elCreators.innerHTML = pills.map((c) => {
         const active = c.id === currentAuthor ? 'active' : '';
         return `<button class="creator-pill ${active}" data-author="${escapeHtml(c.id)}" type="button">${escapeHtml(c.label)}<span class="sub">${c.count}</span></button>`;
@@ -741,19 +1093,53 @@
       }).join('');
     }
 
+    function renderIntents() {
+      elIntents.innerHTML = INTENTS.map((tag) => {
+        const active = tag === currentIntent ? 'active' : '';
+        return `<button class="intent-pill ${active}" data-intent="${tag}" type="button">⚡ ${tag}</button>`;
+      }).join('');
+    }
+
     function getFilteredItems() {
-      if (shuffleItems) return shuffleItems;
+      if (shuffleBatchIds) {
+        const map = new Map(allItems.map((x) => [itemKey(x), x]));
+        return shuffleBatchIds.map((k) => map.get(k)).filter(Boolean);
+      }
+
       const q = elSearch.value.trim().toLowerCase();
       let list = allItems.filter((item) => {
+        const st = getState(item);
+        if (currentTab === 'fav') {
+          if (favSubTab === 'skipped') {
+            if (st !== 'skipped') return false;
+          } else if (favSubTab === 'saved') {
+            if (st !== 'saved') return false;
+          } else if (favSubTab === 'actionable') {
+            if (st !== 'actionable') return false;
+          } else {
+            if (st !== 'saved' && st !== 'actionable') return false;
+          }
+        } else {
+          if (st === 'skipped') return false;
+        }
+
         if (currentAuthor !== 'all' && item.author !== currentAuthor) return false;
-        if (currentMode === 'fav' && !isItemFav(item)) return false;
         if (currentCat !== '全部' && item.cat !== currentCat) return false;
+        if (currentIntent && !(item.intent_tags || []).includes(currentIntent)) return false;
+
         if (q) {
-          const hay = (item.name + ' ' + (item.author_label || '') + ' ' + (item.author || '') + ' ' + item.desc + ' ' + item.cat + ' ' + item.lang + ' ' + (item.bullets || []).join(' ') + ' ' + getItemNote(item)).toLowerCase();
+          const glossStr = (item.glossary || []).map((g) => `${g.term} ${g.meaning}`).join(' ');
+          const hay = [
+            item.name, item.author_label, item.author, item.desc,
+            item.ai_summary_zh, (item.core_highlights || []).join(' '),
+            glossStr, item.cat, item.lang, (item.bullets || []).join(' '),
+            getItemNote(item)
+          ].join(' ').toLowerCase();
           return hay.includes(q);
         }
         return true;
       });
+
       const sortBy = elSort.value;
       list = [...list].sort((a, b) => {
         if (sortBy === 'updated') return (b.updated || '').localeCompare(a.updated || '');
@@ -763,40 +1149,103 @@
       return list;
     }
 
+    function renderExportPanel() {
+      const items = allItems.filter((item) => {
+        const st = getState(item);
+        if (exportScope === 'actionable') return st === 'actionable';
+        return st === 'saved' || st === 'actionable';
+      });
+      document.getElementById('exportCountPill').textContent = `${items.length} 条`;
+      elExportPreview.value = items.length
+        ? buildObsidianMarkdown(items)
+        : '当前筛选范围内还没有已标记的项目。\n\n请先在项目库中点击卡片底部的「收藏」或「可二创」按钮。';
+    }
+
     function renderList() {
+      const isExport = currentTab === 'export';
+      elExportPanel.classList.toggle('show', isExport);
+      elFavBar.classList.toggle('show', currentTab === 'fav');
+      elList.style.display = isExport ? 'flex' : 'flex';
+      if (isExport) {
+        elList.innerHTML = '';
+        elShuffleBanner.classList.remove('show');
+        renderExportPanel();
+        return;
+      }
+
       const items = getFilteredItems();
-      const authorTotal = currentAuthor === 'all' ? allItems.length : allItems.filter((x) => x.author === currentAuthor).length;
-      elCount.textContent = `${items.length} / ${authorTotal}`;
-      elShuffleBanner.classList.toggle('show', Boolean(shuffleItems));
+      elCount.textContent = `${items.length} / ${allItems.length}`;
+
+      if (shuffleBatchIds) {
+        const doneInBatch = items.filter((x) => getState(x) !== 'unread').length;
+        const allDone = items.length > 0 && doneInBatch === items.length;
+        elShuffleBanner.classList.add('show');
+        elShuffleBanner.classList.toggle('complete', allDone);
+        elShuffleText.textContent = allDone
+          ? '🎉 今日灵感扫描已完成！继续来一批？'
+          : `🎲 随机刷 5 个 · 本批进度 ${doneInBatch}/${items.length}`;
+        elShuffleAction.textContent = allDone ? '再来 5 个' : '返回全部';
+      } else {
+        elShuffleBanner.classList.remove('show');
+      }
 
       if (!items.length) {
-        elList.innerHTML = `<div class="empty-state">${currentMode === 'fav' ? '还没有收藏项目，点卡片右上角 ☆ 收藏灵感吧' : '没有匹配的项目，换个关键词或博主试试'}</div>`;
+        const msg = currentTab === 'fav'
+          ? (favSubTab === 'skipped' ? '暂无已跳过的项目' : '还没有收藏项目，去项目库点卡片底部的「收藏」或「可二创」吧')
+          : '没有匹配的项目，换个关键词或筛选条件试试';
+        elList.innerHTML = `<div class="empty-state">${msg}</div>`;
         return;
       }
 
       elList.innerHTML = items.map((item) => {
         const key = itemKey(item);
-        const isFav = isItemFav(item);
+        const st = getState(item);
+        const hasZh = Boolean(item.ai_summary_zh);
+        const displayDesc = hasZh ? item.ai_summary_zh : item.desc;
+        const descClass = (!hasZh && item.is_english) ? 'repo-desc raw-en' : 'repo-desc';
+        const enBadge = item.is_english ? `<span class="en-badge">EN</span>` : '';
+        const stBadge = st === 'actionable'
+          ? `<span class="state-badge actionable">🔥 可二创</span>`
+          : (st === 'saved' ? `<span class="state-badge saved">★ 已藏</span>` : '');
+
+        const hlHtml = (item.core_highlights && item.core_highlights.length)
+          ? `<div class="highlights">${item.core_highlights.slice(0, 2).map((h) => `<div class="highlight-item"><span>${escapeHtml(h)}</span></div>`).join('')}</div>`
+          : '';
+
         const noteText = getItemNote(item);
         const myNote = noteText ? `<div class="note-preview">💡 ${escapeHtml(noteText)}</div>` : '';
-        const ideaHtml = (item.ideas || []).map((t) => `<span class="tag idea">${escapeHtml(t)}</span>`).join('');
         const authorTag = currentAuthor === 'all' && item.author_label
           ? `<span class="tag author">${escapeHtml(item.author_label)}</span>`
           : '';
+        const glossTag = (item.glossary && item.glossary.length)
+          ? `<span class="tag glossary-hint">🔤 ${item.glossary.length}词注释</span>`
+          : '';
+
+        const skipLabel = st === 'skipped' ? '↩ 恢复' : '跳过';
         return `
-          <article class="card" data-key="${escapeHtml(key)}">
+          <article class="card state-${st}" data-key="${escapeHtml(key)}">
             <div class="card-top">
-              <div class="repo-name">${escapeHtml(item.name)}</div>
-              <button class="fav-btn ${isFav ? 'active' : ''}" data-fav="${escapeHtml(key)}" type="button" aria-label="收藏">${isFav ? '★' : '☆'}</button>
+              <div class="repo-title-wrap">
+                <span class="repo-name">${escapeHtml(item.name)}</span>
+                ${enBadge}
+                ${stBadge}
+              </div>
             </div>
-            <p class="repo-desc">${escapeHtml(item.desc)}</p>
+            <p class="${descClass}">${escapeHtml(displayDesc)}</p>
+            ${hlHtml}
             ${myNote}
             <div class="tags-row">
               ${authorTag}
               <span class="tag star">⭐ ${item.stars}</span>
               <span class="tag">${escapeHtml(item.cat)}</span>
-              ${ideaHtml}
+              ${glossTag}
               <span class="tag">${escapeHtml(item.lang)}</span>
+            </div>
+            <div class="card-actions">
+              <button class="act-btn ${st === 'skipped' ? 'active-skipped' : ''}" data-act="skip" data-key="${escapeHtml(key)}" type="button">${skipLabel}</button>
+              <button class="act-btn ${st === 'saved' ? 'active-saved' : ''}" data-act="save" data-key="${escapeHtml(key)}" type="button">${st === 'saved' ? '★ 已藏' : '☆ 收藏'}</button>
+              <button class="act-btn ${st === 'actionable' ? 'active-actionable' : ''}" data-act="action" data-key="${escapeHtml(key)}" type="button">${st === 'actionable' ? '🔥 二创' : '⚡ 可二创'}</button>
+              <button class="act-btn ai-btn" data-act="ai" data-key="${escapeHtml(key)}" type="button">✨ AI拆解</button>
             </div>
           </article>
         `;
@@ -807,18 +1256,66 @@
       const item = allItems.find((x) => itemKey(x) === key);
       if (!item) return;
       activeRepo = item;
-      const isFav = isItemFav(item);
+      const st = getState(item);
       const noteText = getItemNote(item);
-      const bulletsHtml = item.bullets && item.bullets.length
-        ? `<div class="section-label">README 核心特性摘要</div><ul class="bullet-list">${item.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}</ul>`
+      const hasBilingual = Boolean(item.ai_summary_zh) || Boolean(item.is_english);
+      if (!hasBilingual) detailLangMode = 'zh';
+
+      const segHtml = hasBilingual ? `
+        <div class="seg-control" id="langSeg">
+          <button class="seg-btn ${detailLangMode === 'zh' ? 'active' : ''}" data-mode="zh" type="button">中文人话</button>
+          <button class="seg-btn ${detailLangMode === 'bilingual' ? 'active' : ''}" data-mode="bilingual" type="button">中英对照</button>
+          <button class="seg-btn ${detailLangMode === 'en' ? 'active' : ''}" data-mode="en" type="button">纯英文原版</button>
+        </div>
+      ` : '';
+
+      let mainContentHtml = '';
+      if (detailLangMode === 'en') {
+        mainContentHtml = `
+          <div class="section-label">Original Description</div>
+          <div class="bilingual-box">
+            <p class="zh-line" style="font-size:14px;">${escapeHtml(item.desc)}</p>
+            ${item.lead && item.lead !== item.desc ? `<p class="en-line">${escapeHtml(item.lead)}</p>` : ''}
+          </div>
+        `;
+      } else if (detailLangMode === 'bilingual') {
+        mainContentHtml = `
+          <div class="section-label">中英对照定位</div>
+          <div class="bilingual-box">
+            <p class="zh-line">${escapeHtml(item.ai_summary_zh || item.desc)}</p>
+            <p class="en-line">${escapeHtml(item.desc)}</p>
+          </div>
+        `;
+      } else {
+        mainContentHtml = `
+          <div class="section-label">一句话人话</div>
+          <div class="bilingual-box">
+            <p class="zh-line">${escapeHtml(item.ai_summary_zh || item.desc)}</p>
+          </div>
+        `;
+      }
+
+      const highlightsHtml = (item.core_highlights && item.core_highlights.length && detailLangMode !== 'en')
+        ? `<div class="section-label">核心巧思（值得借鉴）</div><div class="highlights">${item.core_highlights.map((h) => `<div class="highlight-item"><span>${escapeHtml(h)}</span></div>`).join('')}</div>`
         : '';
+
+      const glossaryHtml = (item.glossary && item.glossary.length)
+        ? `<div class="section-label">核心行业英文词注释（${item.glossary.length} 词）</div>
+           <div class="glossary-grid">${item.glossary.map((g) => `<div class="glossary-card"><span class="glossary-term">${escapeHtml(g.term)}</span><span class="glossary-meaning">${escapeHtml(g.meaning)}</span></div>`).join('')}</div>`
+        : '';
+
+      const bulletsHtml = (item.bullets && item.bullets.length)
+        ? `<div class="section-label">README 精华摘录</div><ul class="bullet-list">${item.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}</ul>`
+        : '';
+
       const homepageBtn = item.homepage && item.homepage.startsWith('http')
         ? `<a class="btn btn-secondary btn-full" href="${escapeHtml(item.homepage)}" target="_blank" rel="noopener">🌐 打开项目主页 / Demo</a>`
         : '';
+
       const repoActions = item.mirror
-        ? `<a class="btn btn-primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开原仓库</a>
+        ? `<a class="btn btn-secondary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开原仓库</a>
            <a class="btn btn-secondary" href="${escapeHtml(item.mirror)}" target="_blank" rel="noopener">私有镜像仓</a>`
-        : `<a class="btn btn-primary btn-full" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开 GitHub 原仓库</a>`;
+        : `<a class="btn btn-secondary btn-full" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开 GitHub 原仓库</a>`;
 
       elSheetBody.innerHTML = `
         <div class="sheet-header">
@@ -831,35 +1328,61 @@
           <span>· ${escapeHtml(item.cat)}</span>
           <span>· ${escapeHtml(item.lang)}</span>
           <span>· ${formatSize(item.size_kb)}</span>
-          <span>· ${escapeHtml(item.updated)}</span>
         </div>
-        <div class="section-label">一句话功能</div>
-        <p class="sheet-desc">${escapeHtml(item.desc)}</p>
-        ${item.lead && item.lead !== item.desc ? `<div class="section-label">更多说明</div><p class="sheet-desc" style="font-size:14px;color:var(--text-secondary)">${escapeHtml(item.lead)}</p>` : ''}
+        <div class="action-grid" style="margin-top:0;margin-bottom:12px;">
+          <button class="btn btn-primary" id="sheetAiBtn" type="button">✨ 复制 AI 拆解指令</button>
+          <button class="btn btn-amber" id="sheetExportOneBtn" type="button">📝 复制单卡 Markdown</button>
+        </div>
+        ${segHtml}
+        ${mainContentHtml}
+        ${highlightsHtml}
+        ${glossaryHtml}
         ${bulletsHtml}
-        <div class="section-label">我的创意备注（存在手机本地）</div>
-        <textarea class="idea-textarea" id="ideaNoteInput" placeholder="记录这个项目给你的启发、想借鉴到自己 App 的点子...">${escapeHtml(noteText)}</textarea>
+        <div class="section-label">我的二创与灵感备注（存在手机本地）</div>
+        <textarea class="idea-textarea" id="ideaNoteInput" placeholder="写下想借鉴到自己产品的切入点...">${escapeHtml(noteText)}</textarea>
         <div class="action-grid">
+          <button class="btn ${st === 'saved' ? 'btn-primary' : 'btn-secondary'}" id="sheetSaveBtn" type="button">${st === 'saved' ? '★ 已收藏' : '☆ 收藏待拆解'}</button>
+          <button class="btn ${st === 'actionable' ? 'btn-amber' : 'btn-secondary'}" id="sheetActionBtn" type="button">${st === 'actionable' ? '🔥 已标可二创' : '⚡ 标记可二创'}</button>
           ${repoActions}
           ${homepageBtn}
-          <button class="btn btn-secondary btn-full" id="sheetFavBtn" type="button">${isFav ? '★ 已收藏（点击取消）' : '☆ 加入灵感收藏'}</button>
         </div>
       `;
 
       document.getElementById('closeSheetBtn').onclick = closeDetail;
+      document.getElementById('sheetAiBtn').onclick = () => copyText(buildAiDeconstructPrompt(item), '已复制深度拆解指令，打开 AI 粘贴即可开始');
+      document.getElementById('sheetExportOneBtn').onclick = () => copyText(buildObsidianMarkdown([item]), '已复制 Obsidian 知识卡片 Markdown');
+
+      const seg = document.getElementById('langSeg');
+      if (seg) {
+        seg.addEventListener('click', (e) => {
+          const b = e.target.closest('.seg-btn');
+          if (!b) return;
+          detailLangMode = b.dataset.mode;
+          openDetail(key);
+        });
+      }
+
+      document.getElementById('sheetSaveBtn').onclick = () => {
+        setState(item, getState(item) === 'saved' ? 'unread' : 'saved');
+        openDetail(key);
+        renderList();
+      };
+      document.getElementById('sheetActionBtn').onclick = () => {
+        setState(item, getState(item) === 'actionable' ? 'unread' : 'actionable');
+        openDetail(key);
+        renderList();
+      };
+
       const noteInput = document.getElementById('ideaNoteInput');
       noteInput.addEventListener('input', () => {
         const val = noteInput.value.trim();
         delete notes[item.name];
+        delete notes[item.id];
         if (val) notes[key] = val;
         else delete notes[key];
         saveNotes();
         renderList();
       });
-      document.getElementById('sheetFavBtn').onclick = () => {
-        toggleFav(key, item.name);
-        openDetail(key);
-      };
 
       elBackdrop.classList.add('open');
       elSheet.classList.add('open');
@@ -873,17 +1396,36 @@
       activeRepo = null;
     }
 
-    function toggleFav(key, legacyName) {
-      const has = favs.has(key) || (legacyName && favs.has(legacyName));
-      if (has) {
-        favs.delete(key);
-        if (legacyName) favs.delete(legacyName);
-        showToast('已取消收藏');
-      } else {
-        favs.add(key);
-        showToast('已加入灵感收藏 ★');
+    function triggerShuffle() {
+      const pool = allItems.filter((x) =>
+        x.size_kb > 0 &&
+        getState(x) === 'unread' &&
+        (currentAuthor === 'all' || x.author === currentAuthor) &&
+        (currentCat === '全部' || x.cat === currentCat) &&
+        (!currentIntent || (x.intent_tags || []).includes(currentIntent))
+      );
+      if (!pool.length) {
+        showToast('当前筛选下没有更多未读项目啦');
+        return;
       }
-      saveFavs();
+      const copy = [...pool];
+      const picked = [];
+      for (let i = 0; i < 5 && copy.length; i++) {
+        const idx = Math.floor(Math.random() * copy.length);
+        picked.push(itemKey(copy.splice(idx, 1)[0]));
+      }
+      switchTab('all');
+      shuffleBatchIds = picked;
+      renderList();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      shuffleBatchIds = null;
+      document.getElementById('tabAll').classList.toggle('active', tab === 'all');
+      document.getElementById('tabFav').classList.toggle('active', tab === 'fav');
+      document.getElementById('tabExport').classList.toggle('active', tab === 'export');
       renderList();
     }
 
@@ -891,7 +1433,7 @@
     elCreators.addEventListener('click', (e) => {
       const btn = e.target.closest('.creator-pill');
       if (!btn) return;
-      shuffleItems = null;
+      shuffleBatchIds = null;
       currentAuthor = btn.dataset.author;
       renderCreators();
       renderList();
@@ -900,27 +1442,58 @@
     elCats.addEventListener('click', (e) => {
       const btn = e.target.closest('.cat-pill');
       if (!btn) return;
-      shuffleItems = null;
+      shuffleBatchIds = null;
       currentCat = btn.dataset.cat;
       renderCats();
       renderList();
     });
 
+    elIntents.addEventListener('click', (e) => {
+      const btn = e.target.closest('.intent-pill');
+      if (!btn) return;
+      shuffleBatchIds = null;
+      currentIntent = currentIntent === btn.dataset.intent ? '' : btn.dataset.intent;
+      renderIntents();
+      renderList();
+    });
+
     elList.addEventListener('click', (e) => {
-      const favBtn = e.target.closest('.fav-btn');
-      if (favBtn) {
+      const actBtn = e.target.closest('.act-btn');
+      if (actBtn) {
         e.stopPropagation();
-        const k = favBtn.dataset.fav;
-        const found = allItems.find((x) => itemKey(x) === k);
-        toggleFav(k, found ? found.name : '');
+        const k = actBtn.dataset.key;
+        const item = allItems.find((x) => itemKey(x) === k);
+        if (!item) return;
+        const act = actBtn.dataset.act;
+        if (act === 'ai') {
+          copyText(buildAiDeconstructPrompt(item), '已复制深度拆解指令，打开 AI 粘贴即可开始');
+          return;
+        }
+        if (act === 'skip') {
+          const next = getState(item) === 'skipped' ? 'unread' : 'skipped';
+          setState(item, next);
+          showToast(next === 'skipped' ? '已跳过，不再进入随机池' : '已恢复到未读');
+        } else if (act === 'save') {
+          const next = getState(item) === 'saved' ? 'unread' : 'saved';
+          setState(item, next);
+          showToast(next === 'saved' ? '已加入收藏 ★' : '已取消收藏');
+        } else if (act === 'action') {
+          const next = getState(item) === 'actionable' ? 'unread' : 'actionable';
+          setState(item, next);
+          showToast(next === 'actionable' ? '已标记为「可二创」🔥' : '已取消可二创标记');
+        }
+        renderList();
         return;
       }
       const card = e.target.closest('.card');
-      if (card) openDetail(card.dataset.key);
+      if (card) {
+        detailLangMode = 'bilingual';
+        openDetail(card.dataset.key);
+      }
     });
 
     elSearch.addEventListener('input', () => {
-      shuffleItems = null;
+      shuffleBatchIds = null;
       elClear.classList.toggle('show', elSearch.value.length > 0);
       renderList();
     });
@@ -932,82 +1505,89 @@
     });
 
     elSort.addEventListener('change', () => {
-      shuffleItems = null;
+      shuffleBatchIds = null;
       renderList();
     });
 
-    document.getElementById('shuffleBtn').addEventListener('click', () => {
-      const pool = allItems.filter((x) => x.size_kb > 0 && (currentAuthor === 'all' || x.author === currentAuthor));
-      const picked = [];
-      const copy = [...pool];
-      for (let i = 0; i < 5 && copy.length; i++) {
-        const idx = Math.floor(Math.random() * copy.length);
-        picked.push(copy.splice(idx, 1)[0]);
-      }
-      shuffleItems = picked;
-      renderList();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    document.getElementById('exitShuffleBtn').addEventListener('click', () => {
-      shuffleItems = null;
-      renderList();
-    });
-
-    document.getElementById('tabAll').addEventListener('click', () => {
-      currentMode = 'all';
-      shuffleItems = null;
-      document.getElementById('tabAll').classList.add('active');
-      document.getElementById('tabFav').classList.remove('active');
-      renderList();
-    });
-
-    document.getElementById('tabFav').addEventListener('click', () => {
-      currentMode = 'fav';
-      shuffleItems = null;
-      document.getElementById('tabFav').classList.add('active');
-      document.getElementById('tabAll').classList.remove('active');
-      renderList();
-    });
-
-    document.getElementById('tabExport').addEventListener('click', async () => {
-      const picked = allItems.filter((x) => isItemFav(x) || getItemNote(x));
-      if (!picked.length) {
-        showToast('先收藏几个项目或写点备注再导出哦');
-        return;
-      }
-      const md = ['# GitHub 灵感雷达收藏笔记\n']
-        .concat(picked.map((x) => {
-          const nt = getItemNote(x);
-          const noteLine = nt ? `\n  - 💡 灵感备注：${nt}` : '';
-          return `- **[${x.name}](${x.url})** (${x.author_label} · ⭐${x.stars} · ${x.cat})\n  - 功能：${x.desc}${noteLine}`;
-        }))
-        .join('\n');
-      try {
-        await navigator.clipboard.writeText(md);
-        showToast(`已复制 ${picked.length} 条 Markdown 笔记`);
-      } catch {
-        prompt('复制以下 Markdown 笔记：', md);
+    document.getElementById('shuffleBtn').addEventListener('click', triggerShuffle);
+    elShuffleAction.addEventListener('click', () => {
+      if (elShuffleBanner.classList.contains('complete')) {
+        triggerShuffle();
+      } else {
+        shuffleBatchIds = null;
+        renderList();
       }
     });
 
+    document.getElementById('favSubTabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.fav-tab');
+      if (!btn) return;
+      favSubTab = btn.dataset.sub;
+      document.querySelectorAll('#favSubTabs .fav-tab').forEach((b) => b.classList.toggle('active', b === btn));
+      updateCounters();
+      renderList();
+    });
+
+    document.getElementById('toggleSkippedBtn').addEventListener('click', () => {
+      favSubTab = favSubTab === 'skipped' ? 'all' : 'skipped';
+      document.querySelectorAll('#favSubTabs .fav-tab').forEach((b) => b.classList.toggle('active', b.dataset.sub === favSubTab));
+      updateCounters();
+      renderList();
+    });
+
+    document.getElementById('exportScopeTabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.fav-tab');
+      if (!btn) return;
+      exportScope = btn.dataset.scope;
+      document.querySelectorAll('#exportScopeTabs .fav-tab').forEach((b) => b.classList.toggle('active', b === btn));
+      renderExportPanel();
+    });
+
+    document.getElementById('copyExportBtn').addEventListener('click', () => {
+      const txt = elExportPreview.value;
+      if (!txt || txt.startsWith('当前筛选')) return showToast('还没有可导出的笔记');
+      copyText(txt, '已复制 Obsidian Markdown 知识卡片');
+    });
+
+    document.getElementById('downloadExportBtn').addEventListener('click', () => {
+      const txt = elExportPreview.value;
+      if (!txt || txt.startsWith('当前筛选')) return showToast('还没有可导出的笔记');
+      const blob = new Blob([txt], { type: 'text/markdown;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `radar-notes-${todayStr()}.md`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast('已下载 .md 知识卡片');
+    });
+
+    const elWebhook = document.getElementById('webhookInput');
+    elWebhook.value = localStorage.getItem(STORAGE_WEBHOOK) || '';
+    elWebhook.addEventListener('change', () => {
+      localStorage.setItem(STORAGE_WEBHOOK, elWebhook.value.trim());
+      showToast('Webhook 地址已保存在本地');
+    });
+
+    document.getElementById('tabAll').addEventListener('click', () => switchTab('all'));
+    document.getElementById('tabFav').addEventListener('click', () => switchTab('fav'));
+    document.getElementById('tabExport').addEventListener('click', () => switchTab('export'));
     elBackdrop.addEventListener('click', closeDetail);
 
-    // Register Service Worker for offline PWA use & auto-update
+    // Service Worker + Manual Refresh
     let swReg = null;
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('/radar/sw.js').then((reg) => {
-        swReg = reg;
-      }).catch(() => {});
+      navigator.serviceWorker.register('/radar/sw.js').then((reg) => { swReg = reg; }).catch(() => {});
     }
 
     async function loadData(forceFresh = false) {
-      const url = forceFresh ? `/radar/data.json?t=${Date.now()}` : '/radar/data.json?v=3';
+      const url = forceFresh ? `/radar/data.json?t=${Date.now()}` : '/radar/data.json?v=6';
       const opts = forceFresh ? { cache: 'no-store' } : {};
       const r = await fetch(url, opts);
       const data = await r.json();
       allItems = data.items || [];
       allCreators = data.creators || [];
+      migrateLegacyFavs(allItems);
+      updateCounters();
       renderCreators();
       renderList();
       return allItems.length;
@@ -1035,8 +1615,9 @@
     });
 
     // Boot
-    saveFavs();
+    ensureDaily();
     renderCats();
+    renderIntents();
     loadData(false).catch(() => {
       elList.innerHTML = '<div class="empty-state">加载数据失败，请点右上角 ↻ 重试</div>';
     });

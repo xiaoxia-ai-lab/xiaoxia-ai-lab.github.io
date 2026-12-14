@@ -1,4 +1,4 @@
-const CACHE_NAME = 'repo-radar-v5';
+const CACHE_NAME = 'repo-radar-v6';
 const ASSETS = [
   '/radar/',
   '/radar/index.html',
