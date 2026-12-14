@@ -177,6 +177,44 @@
       outline: none;
     }
 
+    /* Creator Switcher Bar */
+    .creators {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-bottom: 9px;
+      padding-bottom: 1px;
+    }
+    .creators::-webkit-scrollbar { display: none; }
+
+    .creator-pill {
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s ease;
+    }
+    .creator-pill .sub {
+      font-size: 11px;
+      font-weight: 500;
+      opacity: 0.65;
+    }
+    .creator-pill.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+    .creator-pill.active .sub { opacity: 0.88; }
+
     /* Category Pills */
     .cats {
       display: flex;
@@ -314,6 +352,11 @@
     .tag.idea {
       background: var(--accent-soft);
       color: var(--accent);
+    }
+    .tag.author {
+      background: var(--surface-muted);
+      color: var(--text);
+      font-weight: 600;
     }
     .tag.star {
       background: var(--amber-soft);
@@ -540,6 +583,7 @@
         </div>
         <button class="random-btn" id="shuffleBtn" type="button">🎲 随机刷 5 个</button>
       </div>
+      <div class="creators" id="creatorsBar"></div>
       <div class="search-row">
         <div class="search-box">
           <span class="search-icon">🔍</span>
@@ -592,6 +636,8 @@
     const STORAGE_NOTES = 'repo_radar_notes_v1';
 
     let allItems = [];
+    let allCreators = [];
+    let currentAuthor = 'all';
     let currentCat = '全部';
     let currentMode = 'all'; // 'all' | 'fav'
     let shuffleItems = null;
@@ -601,6 +647,7 @@
     const notes = JSON.parse(localStorage.getItem(STORAGE_NOTES) || '{}');
 
     const elList = document.getElementById('repoList');
+    const elCreators = document.getElementById('creatorsBar');
     const elCats = document.getElementById('catsBar');
     const elCount = document.getElementById('countPill');
     const elSearch = document.getElementById('searchInput');
@@ -638,6 +685,27 @@
       return (str || '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
     }
 
+    function itemKey(item) {
+      return item.id || item.name;
+    }
+
+    function isItemFav(item) {
+      return favs.has(itemKey(item)) || favs.has(item.name);
+    }
+
+    function getItemNote(item) {
+      return notes[itemKey(item)] || notes[item.name] || '';
+    }
+
+    function renderCreators() {
+      const total = allItems.length;
+      const pills = [{ id: 'all', label: '全部博主', count: total }, ...allCreators];
+      elCreators.innerHTML = pills.map((c) => {
+        const active = c.id === currentAuthor ? 'active' : '';
+        return `<button class="creator-pill ${active}" data-author="${escapeHtml(c.id)}" type="button">${escapeHtml(c.label)}<span class="sub">${c.count}</span></button>`;
+      }).join('');
+    }
+
     function renderCats() {
       elCats.innerHTML = CATS.map((c) => {
         const active = c === currentCat ? 'active' : '';
@@ -649,10 +717,11 @@
       if (shuffleItems) return shuffleItems;
       const q = elSearch.value.trim().toLowerCase();
       let list = allItems.filter((item) => {
-        if (currentMode === 'fav' && !favs.has(item.name)) return false;
+        if (currentAuthor !== 'all' && item.author !== currentAuthor) return false;
+        if (currentMode === 'fav' && !isItemFav(item)) return false;
         if (currentCat !== '全部' && item.cat !== currentCat) return false;
         if (q) {
-          const hay = (item.name + ' ' + item.desc + ' ' + item.cat + ' ' + item.lang + ' ' + (item.bullets || []).join(' ') + ' ' + (notes[item.name] || '')).toLowerCase();
+          const hay = (item.name + ' ' + (item.author_label || '') + ' ' + (item.author || '') + ' ' + item.desc + ' ' + item.cat + ' ' + item.lang + ' ' + (item.bullets || []).join(' ') + ' ' + getItemNote(item)).toLowerCase();
           return hay.includes(q);
         }
         return true;
@@ -668,27 +737,34 @@
 
     function renderList() {
       const items = getFilteredItems();
-      elCount.textContent = `${items.length} / ${allItems.length}`;
+      const authorTotal = currentAuthor === 'all' ? allItems.length : allItems.filter((x) => x.author === currentAuthor).length;
+      elCount.textContent = `${items.length} / ${authorTotal}`;
       elShuffleBanner.classList.toggle('show', Boolean(shuffleItems));
 
       if (!items.length) {
-        elList.innerHTML = `<div class="empty-state">${currentMode === 'fav' ? '还没有收藏项目，点卡片右上角 ☆ 收藏灵感吧' : '没有匹配的项目，换个关键词试试'}</div>`;
+        elList.innerHTML = `<div class="empty-state">${currentMode === 'fav' ? '还没有收藏项目，点卡片右上角 ☆ 收藏灵感吧' : '没有匹配的项目，换个关键词或博主试试'}</div>`;
         return;
       }
 
       elList.innerHTML = items.map((item) => {
-        const isFav = favs.has(item.name);
-        const myNote = notes[item.name] ? `<div class="note-preview">💡 ${escapeHtml(notes[item.name])}</div>` : '';
+        const key = itemKey(item);
+        const isFav = isItemFav(item);
+        const noteText = getItemNote(item);
+        const myNote = noteText ? `<div class="note-preview">💡 ${escapeHtml(noteText)}</div>` : '';
         const ideaHtml = (item.ideas || []).map((t) => `<span class="tag idea">${escapeHtml(t)}</span>`).join('');
+        const authorTag = currentAuthor === 'all' && item.author_label
+          ? `<span class="tag author">${escapeHtml(item.author_label)}</span>`
+          : '';
         return `
-          <article class="card" data-name="${escapeHtml(item.name)}">
+          <article class="card" data-key="${escapeHtml(key)}">
             <div class="card-top">
               <div class="repo-name">${escapeHtml(item.name)}</div>
-              <button class="fav-btn ${isFav ? 'active' : ''}" data-fav="${escapeHtml(item.name)}" type="button" aria-label="收藏">${isFav ? '★' : '☆'}</button>
+              <button class="fav-btn ${isFav ? 'active' : ''}" data-fav="${escapeHtml(key)}" type="button" aria-label="收藏">${isFav ? '★' : '☆'}</button>
             </div>
             <p class="repo-desc">${escapeHtml(item.desc)}</p>
             ${myNote}
             <div class="tags-row">
+              ${authorTag}
               <span class="tag star">⭐ ${item.stars}</span>
               <span class="tag">${escapeHtml(item.cat)}</span>
               ${ideaHtml}
@@ -699,17 +775,22 @@
       }).join('');
     }
 
-    function openDetail(name) {
-      const item = allItems.find((x) => x.name === name);
+    function openDetail(key) {
+      const item = allItems.find((x) => itemKey(x) === key);
       if (!item) return;
       activeRepo = item;
-      const isFav = favs.has(item.name);
+      const isFav = isItemFav(item);
+      const noteText = getItemNote(item);
       const bulletsHtml = item.bullets && item.bullets.length
         ? `<div class="section-label">README 核心特性摘要</div><ul class="bullet-list">${item.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}</ul>`
         : '';
       const homepageBtn = item.homepage && item.homepage.startsWith('http')
         ? `<a class="btn btn-secondary btn-full" href="${escapeHtml(item.homepage)}" target="_blank" rel="noopener">🌐 打开项目主页 / Demo</a>`
         : '';
+      const repoActions = item.mirror
+        ? `<a class="btn btn-primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开原仓库</a>
+           <a class="btn btn-secondary" href="${escapeHtml(item.mirror)}" target="_blank" rel="noopener">私有镜像仓</a>`
+        : `<a class="btn btn-primary btn-full" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开 GitHub 原仓库</a>`;
 
       elSheetBody.innerHTML = `
         <div class="sheet-header">
@@ -717,21 +798,21 @@
           <button class="close-btn" id="closeSheetBtn" type="button" aria-label="关闭">✕</button>
         </div>
         <div class="sheet-meta">
-          <span>⭐ ${item.stars}</span>
+          <span>👤 ${escapeHtml(item.author_label || item.author || '')}</span>
+          <span>· ⭐ ${item.stars}</span>
           <span>· ${escapeHtml(item.cat)}</span>
           <span>· ${escapeHtml(item.lang)}</span>
           <span>· ${formatSize(item.size_kb)}</span>
-          <span>· 更新于 ${escapeHtml(item.updated)}</span>
+          <span>· ${escapeHtml(item.updated)}</span>
         </div>
         <div class="section-label">一句话功能</div>
         <p class="sheet-desc">${escapeHtml(item.desc)}</p>
         ${item.lead && item.lead !== item.desc ? `<div class="section-label">更多说明</div><p class="sheet-desc" style="font-size:14px;color:var(--text-secondary)">${escapeHtml(item.lead)}</p>` : ''}
         ${bulletsHtml}
         <div class="section-label">我的创意备注（存在手机本地）</div>
-        <textarea class="idea-textarea" id="ideaNoteInput" placeholder="记录这个项目给你的启发、想借鉴到自己 App 的点子...">${escapeHtml(notes[item.name] || '')}</textarea>
+        <textarea class="idea-textarea" id="ideaNoteInput" placeholder="记录这个项目给你的启发、想借鉴到自己 App 的点子...">${escapeHtml(noteText)}</textarea>
         <div class="action-grid">
-          <a class="btn btn-primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开原仓库</a>
-          <a class="btn btn-secondary" href="${escapeHtml(item.mirror)}" target="_blank" rel="noopener">私有镜像仓</a>
+          ${repoActions}
           ${homepageBtn}
           <button class="btn btn-secondary btn-full" id="sheetFavBtn" type="button">${isFav ? '★ 已收藏（点击取消）' : '☆ 加入灵感收藏'}</button>
         </div>
@@ -741,14 +822,15 @@
       const noteInput = document.getElementById('ideaNoteInput');
       noteInput.addEventListener('input', () => {
         const val = noteInput.value.trim();
-        if (val) notes[item.name] = val;
-        else delete notes[item.name];
+        delete notes[item.name];
+        if (val) notes[key] = val;
+        else delete notes[key];
         saveNotes();
         renderList();
       });
       document.getElementById('sheetFavBtn').onclick = () => {
-        toggleFav(item.name);
-        openDetail(item.name);
+        toggleFav(key, item.name);
+        openDetail(key);
       };
 
       elBackdrop.classList.add('open');
@@ -763,12 +845,14 @@
       activeRepo = null;
     }
 
-    function toggleFav(name) {
-      if (favs.has(name)) {
-        favs.delete(name);
+    function toggleFav(key, legacyName) {
+      const has = favs.has(key) || (legacyName && favs.has(legacyName));
+      if (has) {
+        favs.delete(key);
+        if (legacyName) favs.delete(legacyName);
         showToast('已取消收藏');
       } else {
-        favs.add(name);
+        favs.add(key);
         showToast('已加入灵感收藏 ★');
       }
       saveFavs();
@@ -776,6 +860,15 @@
     }
 
     // Event bindings
+    elCreators.addEventListener('click', (e) => {
+      const btn = e.target.closest('.creator-pill');
+      if (!btn) return;
+      shuffleItems = null;
+      currentAuthor = btn.dataset.author;
+      renderCreators();
+      renderList();
+    });
+
     elCats.addEventListener('click', (e) => {
       const btn = e.target.closest('.cat-pill');
       if (!btn) return;
@@ -789,11 +882,13 @@
       const favBtn = e.target.closest('.fav-btn');
       if (favBtn) {
         e.stopPropagation();
-        toggleFav(favBtn.dataset.fav);
+        const k = favBtn.dataset.fav;
+        const found = allItems.find((x) => itemKey(x) === k);
+        toggleFav(k, found ? found.name : '');
         return;
       }
       const card = e.target.closest('.card');
-      if (card) openDetail(card.dataset.name);
+      if (card) openDetail(card.dataset.key);
     });
 
     elSearch.addEventListener('input', () => {
@@ -814,7 +909,7 @@
     });
 
     document.getElementById('shuffleBtn').addEventListener('click', () => {
-      const pool = allItems.filter((x) => x.size_kb > 0);
+      const pool = allItems.filter((x) => x.size_kb > 0 && (currentAuthor === 'all' || x.author === currentAuthor));
       const picked = [];
       const copy = [...pool];
       for (let i = 0; i < 5 && copy.length; i++) {
@@ -848,15 +943,16 @@
     });
 
     document.getElementById('tabExport').addEventListener('click', async () => {
-      const picked = allItems.filter((x) => favs.has(x.name) || notes[x.name]);
+      const picked = allItems.filter((x) => isItemFav(x) || getItemNote(x));
       if (!picked.length) {
         showToast('先收藏几个项目或写点备注再导出哦');
         return;
       }
       const md = ['# GitHub 灵感雷达收藏笔记\n']
         .concat(picked.map((x) => {
-          const noteLine = notes[x.name] ? `\n  - 💡 灵感备注：${notes[x.name]}` : '';
-          return `- **[${x.name}](${x.url})** (⭐${x.stars} · ${x.cat})\n  - 功能：${x.desc}${noteLine}`;
+          const nt = getItemNote(x);
+          const noteLine = nt ? `\n  - 💡 灵感备注：${nt}` : '';
+          return `- **[${x.name}](${x.url})** (${x.author_label} · ⭐${x.stars} · ${x.cat})\n  - 功能：${x.desc}${noteLine}`;
         }))
         .join('\n');
       try {
@@ -877,10 +973,12 @@
     // Boot
     saveFavs();
     renderCats();
-    fetch('/radar/data.json')
+    fetch('/radar/data.json?v=2')
       .then((r) => r.json())
       .then((data) => {
         allItems = data.items || [];
+        allCreators = data.creators || [];
+        renderCreators();
         renderList();
       })
       .catch(() => {
