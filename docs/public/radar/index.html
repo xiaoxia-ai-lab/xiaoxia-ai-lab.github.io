@@ -104,6 +104,31 @@
       font-weight: 500;
     }
 
+    .top-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .icon-btn:active { transform: scale(0.92); }
+    .icon-btn.spinning { animation: spin 0.7s linear infinite; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
     .random-btn {
       border: none;
       background: var(--accent);
@@ -581,7 +606,10 @@
           <h1>灵感雷达</h1>
           <span class="count-pill" id="countPill">加载中...</span>
         </div>
-        <button class="random-btn" id="shuffleBtn" type="button">🎲 随机刷 5 个</button>
+        <div class="top-actions">
+          <button class="icon-btn" id="refreshBtn" type="button" aria-label="刷新最新数据" title="刷新最新数据">↻</button>
+          <button class="random-btn" id="shuffleBtn" type="button">🎲 随机刷 5 个</button>
+        </div>
       </div>
       <div class="creators" id="creatorsBar"></div>
       <div class="search-row">
@@ -965,25 +993,53 @@
 
     elBackdrop.addEventListener('click', closeDetail);
 
-    // Register Service Worker for offline PWA use
+    // Register Service Worker for offline PWA use & auto-update
+    let swReg = null;
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('/radar/sw.js').catch(() => {});
+      navigator.serviceWorker.register('/radar/sw.js').then((reg) => {
+        swReg = reg;
+      }).catch(() => {});
     }
+
+    async function loadData(forceFresh = false) {
+      const url = forceFresh ? `/radar/data.json?t=${Date.now()}` : '/radar/data.json?v=3';
+      const opts = forceFresh ? { cache: 'no-store' } : {};
+      const r = await fetch(url, opts);
+      const data = await r.json();
+      allItems = data.items || [];
+      allCreators = data.creators || [];
+      renderCreators();
+      renderList();
+      return allItems.length;
+    }
+
+    document.getElementById('refreshBtn').addEventListener('click', async () => {
+      const btn = document.getElementById('refreshBtn');
+      btn.classList.add('spinning');
+      try {
+        if (swReg) {
+          await swReg.update().catch(() => {});
+          if (swReg.waiting) {
+            swReg.waiting.postMessage({ type: 'SKIP_WAITING' });
+            window.location.reload();
+            return;
+          }
+        }
+        const total = await loadData(true);
+        showToast(`已刷新最新数据（共 ${total} 个项目）`);
+      } catch {
+        showToast('刷新失败，请检查网络连接');
+      } finally {
+        setTimeout(() => btn.classList.remove('spinning'), 350);
+      }
+    });
 
     // Boot
     saveFavs();
     renderCats();
-    fetch('/radar/data.json?v=2')
-      .then((r) => r.json())
-      .then((data) => {
-        allItems = data.items || [];
-        allCreators = data.creators || [];
-        renderCreators();
-        renderList();
-      })
-      .catch(() => {
-        elList.innerHTML = '<div class="empty-state">加载数据失败，请刷新重试</div>';
-      });
+    loadData(false).catch(() => {
+      elList.innerHTML = '<div class="empty-state">加载数据失败，请点右上角 ↻ 重试</div>';
+    });
   </script>
 </body>
 </html>

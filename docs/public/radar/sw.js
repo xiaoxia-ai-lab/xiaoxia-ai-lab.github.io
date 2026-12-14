@@ -1,4 +1,4 @@
-const CACHE_NAME = 'repo-radar-v2';
+const CACHE_NAME = 'repo-radar-v3';
 const ASSETS = [
   '/radar/',
   '/radar/index.html',
@@ -22,20 +22,33 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// Network-first for HTML & JSON so standalone iOS PWA always gets fresh updates when online,
+// falling back to cache seamlessly when offline.
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
-  event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const networkFetch = fetch(event.request)
+  const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin) return;
+
+  const isDynamic = url.pathname.endsWith('/radar/') ||
+    url.pathname.endsWith('.html') ||
+    url.pathname.endsWith('.json');
+
+  if (isDynamic) {
+    event.respondWith(
+      fetch(event.request, { cache: 'no-cache' })
         .then((resp) => {
-          if (resp && resp.status === 200 && event.request.url.startsWith(self.location.origin)) {
+          if (resp && resp.status === 200) {
             const clone = resp.clone();
             caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
           }
           return resp;
         })
-        .catch(() => cached);
-      return cached || networkFetch;
-    })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
+  event.respondWith(
+    caches.match(event.request).then((cached) => cached || fetch(event.request))
   );
 });
