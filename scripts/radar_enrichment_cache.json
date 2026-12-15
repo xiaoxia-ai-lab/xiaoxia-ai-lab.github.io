@@ -7,11 +7,23 @@
       "支持从上层界面行为一路追踪到底层代码，形成可复用的分析工作流"
     ],
     "glossary": [
-      {"term": "Native Binary", "meaning": "编译成机器码直接运行的底层程序文件"},
-      {"term": "MCP", "meaning": "让 AI 统一调用外部工具的开放接口协议"},
-      {"term": "Agent Skill", "meaning": "打包好的操作手册，教 AI 按标准步骤干活"}
+      {
+        "term": "Native Binary",
+        "meaning": "编译成机器码直接运行的底层程序文件"
+      },
+      {
+        "term": "MCP",
+        "meaning": "让 AI 统一调用外部工具的开放接口协议"
+      },
+      {
+        "term": "Agent Skill",
+        "meaning": "打包好的操作手册，教 AI 按标准步骤干活"
+      }
     ],
-    "intent_tags": ["适合做内容拆解", "可接入现有工作流"],
+    "intent_tags": [
+      "适合做内容拆解",
+      "可接入现有工作流"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "nationalsecurityagency/ghidra": {
@@ -22,11 +34,22 @@
       "支持多人协作标注同一个程序文件，适合团队长期分析复杂软件"
     ],
     "glossary": [
-      {"term": "Decompiler", "meaning": "反编译器，把机器码还原成人类可读的高级代码"},
-      {"term": "SRE Framework", "meaning": "软件逆向工程框架，用于分析程序结构"},
-      {"term": "Disassembly", "meaning": "反汇编，把二进制指令翻译成底层汇编文本"}
+      {
+        "term": "Decompiler",
+        "meaning": "反编译器，把机器码还原成人类可读的高级代码"
+      },
+      {
+        "term": "SRE Framework",
+        "meaning": "软件逆向工程框架，用于分析程序结构"
+      },
+      {
+        "term": "Disassembly",
+        "meaning": "反汇编，把二进制指令翻译成底层汇编文本"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "werwolv/imhex": {
@@ -37,11 +60,22 @@
       "集成熵值图、数据可视化与节点式解码画布，极大降低看底层文件的视觉疲劳"
     ],
     "glossary": [
-      {"term": "Hex Editor", "meaning": "十六进制编辑器，直接按字节查看和修改原始文件"},
-      {"term": "Pattern Language", "meaning": "用于描述二进制文件内部字段结构的规则语法"},
-      {"term": "Entropy", "meaning": "数据随机度，常用来判断文件是否被压缩或加密"}
+      {
+        "term": "Hex Editor",
+        "meaning": "十六进制编辑器，直接按字节查看和修改原始文件"
+      },
+      {
+        "term": "Pattern Language",
+        "meaning": "用于描述二进制文件内部字段结构的规则语法"
+      },
+      {
+        "term": "Entropy",
+        "meaning": "数据随机度，常用来判断文件是否被压缩或加密"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "x64dbg/x64dbg": {
@@ -52,11 +86,22 @@
       "插件生态成熟，可以把重复的排查动作写成自动化脚本"
     ],
     "glossary": [
-      {"term": "User-mode Debugger", "meaning": "用户态调试器，跟踪普通应用软件的运行过程"},
-      {"term": "Breakpoint", "meaning": "断点，让程序跑到指定位置暂停以便检查状态"},
-      {"term": "Malware Analysis", "meaning": "恶意软件分析，安全人员排查可疑程序行为"}
+      {
+        "term": "User-mode Debugger",
+        "meaning": "用户态调试器，跟踪普通应用软件的运行过程"
+      },
+      {
+        "term": "Breakpoint",
+        "meaning": "断点，让程序跑到指定位置暂停以便检查状态"
+      },
+      {
+        "term": "Malware Analysis",
+        "meaning": "恶意软件分析，安全人员排查可疑程序行为"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "jcodesmore/ai-website-cloner-template": {
@@ -67,11 +112,23 @@
       "输出干净的现代前端组件代码，方便二次修改成自己的品牌站"
     ],
     "glossary": [
-      {"term": "Coding Agent", "meaning": "能自己读文件、写代码并执行命令的 AI 编程助手"},
-      {"term": "Boilerplate", "meaning": "开箱即用的基础项目模板，省去从零搭建"},
-      {"term": "DOM Structure", "meaning": "网页元素的层级树状结构"}
+      {
+        "term": "Coding Agent",
+        "meaning": "能自己读文件、写代码并执行命令的 AI 编程助手"
+      },
+      {
+        "term": "Boilerplate",
+        "meaning": "开箱即用的基础项目模板，省去从零搭建"
+      },
+      {
+        "term": "DOM Structure",
+        "meaning": "网页元素的层级树状结构"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻", "可接入现有工作流"],
+    "intent_tags": [
+      "周末 2h 可复刻",
+      "可接入现有工作流"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "jimliu/baoyu-skills": {
@@ -82,11 +139,23 @@
       "支持通过 EXTEND.md 自定义个人风格和术语词典，越用越贴合自己口味"
     ],
     "glossary": [
-      {"term": "Skill", "meaning": "封装了流程、脚本与提示词的模块化 AI 能力包"},
-      {"term": "Workflow", "meaning": "多步骤串联起来的自动化工作流程"},
-      {"term": "Chrome CDP", "meaning": "Chrome 调试协议，允许脚本控制浏览器自动操作"}
+      {
+        "term": "Skill",
+        "meaning": "封装了流程、脚本与提示词的模块化 AI 能力包"
+      },
+      {
+        "term": "Workflow",
+        "meaning": "多步骤串联起来的自动化工作流程"
+      },
+      {
+        "term": "Chrome CDP",
+        "meaning": "Chrome 调试协议，允许脚本控制浏览器自动操作"
+      }
     ],
-    "intent_tags": ["可接入现有工作流", "适合做内容拆解"],
+    "intent_tags": [
+      "可接入现有工作流",
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "ibotpeaches/apktool": {
@@ -97,11 +166,22 @@
       "修改资源后支持重新打包，方便本地化适配与兼容性排查"
     ],
     "glossary": [
-      {"term": "APK", "meaning": "安卓应用程序的安装包格式"},
-      {"term": "Resource Decoding", "meaning": "把编译压缩过的界面和文字资源还原成可读文件"},
-      {"term": "Smali", "meaning": "安卓虚拟机字节码的人类可读文本格式"}
+      {
+        "term": "APK",
+        "meaning": "安卓应用程序的安装包格式"
+      },
+      {
+        "term": "Resource Decoding",
+        "meaning": "把编译压缩过的界面和文字资源还原成可读文件"
+      },
+      {
+        "term": "Smali",
+        "meaning": "安卓虚拟机字节码的人类可读文本格式"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "radareorg/radare2": {
@@ -112,11 +192,22 @@
       "跨架构支持极广，从手机芯片到嵌入式固件都能统一分析"
     ],
     "glossary": [
-      {"term": "CLI Toolset", "meaning": "在终端通过敲命令运行的工具集合"},
-      {"term": "Firmware", "meaning": "烧录在硬件设备芯片里的底层控制程序"},
-      {"term": "Static Analysis", "meaning": "不运行程序，直接通过读文件结构做分析"}
+      {
+        "term": "CLI Toolset",
+        "meaning": "在终端通过敲命令运行的工具集合"
+      },
+      {
+        "term": "Firmware",
+        "meaning": "烧录在硬件设备芯片里的底层控制程序"
+      },
+      {
+        "term": "Static Analysis",
+        "meaning": "不运行程序，直接通过读文件结构做分析"
+      }
     ],
-    "intent_tags": ["可接入现有工作流"],
+    "intent_tags": [
+      "可接入现有工作流"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "rizinorg/cutter": {
@@ -127,11 +218,22 @@
       "原生支持 Python 插件扩展，可以把自己的分析小脚本做成按钮"
     ],
     "glossary": [
-      {"term": "Control Flow Graph", "meaning": "控制流图，把代码分支跳转画成直观流程图"},
-      {"term": "Cross-platform", "meaning": "同时支持 macOS、Windows 和 Linux 多系统"},
-      {"term": "Plugin API", "meaning": "留给开发者写扩展功能用的标准接口"}
+      {
+        "term": "Control Flow Graph",
+        "meaning": "控制流图，把代码分支跳转画成直观流程图"
+      },
+      {
+        "term": "Cross-platform",
+        "meaning": "同时支持 macOS、Windows 和 Linux 多系统"
+      },
+      {
+        "term": "Plugin API",
+        "meaning": "留给开发者写扩展功能用的标准接口"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "juneyaooo/rea-video": {
@@ -142,11 +244,23 @@
       "直接输出可执行的复刻方案，特别适合学习高质感宣传片的剪辑语法"
     ],
     "glossary": [
-      {"term": "Shot by Shot", "meaning": "逐镜头拆解，按画面切换粒度精细分析视频"},
-      {"term": "Motion Graphics", "meaning": "动态图形，用代码或动画软件做的信息动效视频"},
-      {"term": "Storyboard", "meaning": "分镜脚本，用画面+文字提前规划每个镜头"}
+      {
+        "term": "Shot by Shot",
+        "meaning": "逐镜头拆解，按画面切换粒度精细分析视频"
+      },
+      {
+        "term": "Motion Graphics",
+        "meaning": "动态图形，用代码或动画软件做的信息动效视频"
+      },
+      {
+        "term": "Storyboard",
+        "meaning": "分镜脚本，用画面+文字提前规划每个镜头"
+      }
     ],
-    "intent_tags": ["适合做内容拆解", "可接入现有工作流"],
+    "intent_tags": [
+      "适合做内容拆解",
+      "可接入现有工作流"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "erkamyaman/rust-anything": {
@@ -157,11 +271,23 @@
       "用原程序作为活体对照基准，每改完一个模块立刻自动跑回归对比"
     ],
     "glossary": [
-      {"term": "Incremental Rewrite", "meaning": "渐进式重写，每次只替换一小块降低风险"},
-      {"term": "Equivalence Check", "meaning": "等价性验证，确保新旧代码输出完全一致"},
-      {"term": "Memory Safety", "meaning": "内存安全，Rust 最大的优势，减少崩溃和漏洞"}
+      {
+        "term": "Incremental Rewrite",
+        "meaning": "渐进式重写，每次只替换一小块降低风险"
+      },
+      {
+        "term": "Equivalence Check",
+        "meaning": "等价性验证，确保新旧代码输出完全一致"
+      },
+      {
+        "term": "Memory Safety",
+        "meaning": "内存安全，Rust 最大的优势，减少崩溃和漏洞"
+      }
     ],
-    "intent_tags": ["适合做内容拆解", "可接入现有工作流"],
+    "intent_tags": [
+      "适合做内容拆解",
+      "可接入现有工作流"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "wasp-lang/open-saas": {
@@ -172,11 +298,23 @@
       "前后端和数据库用同一套配置自动打通，省去 2 周重复搭架子时间"
     ],
     "glossary": [
-      {"term": "SaaS Boilerplate", "meaning": "订阅制软件启动模板，内置登录支付等通用功能"},
-      {"term": "Stripe Billing", "meaning": "海外最常用的信用卡与订阅制收款系统"},
-      {"term": "Full-stack", "meaning": "全栈，同时包含前端页面、后端接口和数据库"}
+      {
+        "term": "SaaS Boilerplate",
+        "meaning": "订阅制软件启动模板，内置登录支付等通用功能"
+      },
+      {
+        "term": "Stripe Billing",
+        "meaning": "海外最常用的信用卡与订阅制收款系统"
+      },
+      {
+        "term": "Full-stack",
+        "meaning": "全栈，同时包含前端页面、后端接口和数据库"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻", "可接入现有工作流"],
+    "intent_tags": [
+      "周末 2h 可复刻",
+      "可接入现有工作流"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "mytechnotalent/reverse-engineering": {
@@ -187,11 +325,22 @@
       "全程开源免费且持续维护，是入门系统底层原理的高口碑路线图"
     ],
     "glossary": [
-      {"term": "Assembly", "meaning": "汇编语言，最贴近 CPU 硬件指令的编程语言"},
-      {"term": "ARM64", "meaning": "手机和苹果 M 系列芯片使用的主流处理器架构"},
-      {"term": "Register", "meaning": "寄存器，CPU 内部用来暂存计算数据的超高速格子"}
+      {
+        "term": "Assembly",
+        "meaning": "汇编语言，最贴近 CPU 硬件指令的编程语言"
+      },
+      {
+        "term": "ARM64",
+        "meaning": "手机和苹果 M 系列芯片使用的主流处理器架构"
+      },
+      {
+        "term": "Register",
+        "meaning": "寄存器，CPU 内部用来暂存计算数据的超高速格子"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "mrexodia/ida-pro-mcp": {
@@ -202,11 +351,23 @@
       "把枯燥的手动重命名和跨函数追踪变成自然语言对话"
     ],
     "glossary": [
-      {"term": "MCP Bridge", "meaning": "连接本地专业软件与 AI 对话窗口的中间桥梁"},
-      {"term": "Function Renaming", "meaning": "根据逻辑推断给无名函数重新起个易懂的名字"},
-      {"term": "AI Copilot", "meaning": "嵌入在专业工具旁边实时辅助干活的 AI 副驾"}
+      {
+        "term": "MCP Bridge",
+        "meaning": "连接本地专业软件与 AI 对话窗口的中间桥梁"
+      },
+      {
+        "term": "Function Renaming",
+        "meaning": "根据逻辑推断给无名函数重新起个易懂的名字"
+      },
+      {
+        "term": "AI Copilot",
+        "meaning": "嵌入在专业工具旁边实时辅助干活的 AI 副驾"
+      }
     ],
-    "intent_tags": ["可接入现有工作流", "适合做内容拆解"],
+    "intent_tags": [
+      "可接入现有工作流",
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "owasp/mastg": {
@@ -217,11 +378,22 @@
       "每个风险点都给出正反代码示例，拿来做自己 App 的上线前体检非常实用"
     ],
     "glossary": [
-      {"term": "OWASP", "meaning": "全球最权威的开源软件安全标准公益组织"},
-      {"term": "Security Testing", "meaning": "安全测试，上线前主动排查数据泄露等隐患"},
-      {"term": "Keychain", "meaning": "iOS 系统专门用来安全存放密码和密钥的保险箱"}
+      {
+        "term": "OWASP",
+        "meaning": "全球最权威的开源软件安全标准公益组织"
+      },
+      {
+        "term": "Security Testing",
+        "meaning": "安全测试，上线前主动排查数据泄露等隐患"
+      },
+      {
+        "term": "Keychain",
+        "meaning": "iOS 系统专门用来安全存放密码和密钥的保险箱"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "jakeschincariol/replica-skill": {
@@ -232,11 +404,23 @@
       "自带“重建后自动找 Bug”验证环节，体现了高标准的工程自检意识"
     ],
     "glossary": [
-      {"term": "Multi-skill Pipeline", "meaning": "把大任务拆成多个专职 AI 技能接力完成"},
-      {"term": "Spec-driven", "meaning": "先写清规格文档再写代码，避免 AI 自由发挥跑偏"},
-      {"term": "Regression Test", "meaning": "回归测试，确保改新功能时没把老功能改坏"}
+      {
+        "term": "Multi-skill Pipeline",
+        "meaning": "把大任务拆成多个专职 AI 技能接力完成"
+      },
+      {
+        "term": "Spec-driven",
+        "meaning": "先写清规格文档再写代码，避免 AI 自由发挥跑偏"
+      },
+      {
+        "term": "Regression Test",
+        "meaning": "回归测试，确保改新功能时没把老功能改坏"
+      }
     ],
-    "intent_tags": ["可接入现有工作流", "适合做内容拆解"],
+    "intent_tags": [
+      "可接入现有工作流",
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "horsicq/detect-it-easy": {
@@ -247,11 +431,22 @@
       "特征库用脚本文本编写，极易扩展新框架的识别规则"
     ],
     "glossary": [
-      {"term": "Packer", "meaning": "加壳工具，给可执行文件压缩或套一层保护外壳"},
-      {"term": "Signature", "meaning": "文件特征码，类似判断程序出身的“指纹”"},
-      {"term": "Executable", "meaning": "双击可以直接运行的程序文件"}
+      {
+        "term": "Packer",
+        "meaning": "加壳工具，给可执行文件压缩或套一层保护外壳"
+      },
+      {
+        "term": "Signature",
+        "meaning": "文件特征码，类似判断程序出身的“指纹”"
+      },
+      {
+        "term": "Executable",
+        "meaning": "双击可以直接运行的程序文件"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "mezod/awesome-indie": {
@@ -262,11 +457,23 @@
       "汇总了大量海外真实月入几千美金的独立开发社区、播客和实战文章"
     ],
     "glossary": [
-      {"term": "Indie Hacker", "meaning": "独立开发者，不靠融资单打独斗做产品赚钱的人"},
-      {"term": "Bootstrapping", "meaning": "自举创业，不拿外部投资靠产品自身现金流滚大"},
-      {"term": "MRR", "meaning": "月度经常性收入，衡量订阅制产品赚钱的核心指标"}
+      {
+        "term": "Indie Hacker",
+        "meaning": "独立开发者，不靠融资单打独斗做产品赚钱的人"
+      },
+      {
+        "term": "Bootstrapping",
+        "meaning": "自举创业，不拿外部投资靠产品自身现金流滚大"
+      },
+      {
+        "term": "MRR",
+        "meaning": "月度经常性收入，衡量订阅制产品赚钱的核心指标"
+      }
     ],
-    "intent_tags": ["适合做内容拆解", "周末 2h 可复刻"],
+    "intent_tags": [
+      "适合做内容拆解",
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "loco-rs/loco": {
@@ -277,11 +484,22 @@
       "编译成极小的单文件，扔到几美元的便宜 VPS 上就能扛住极高并发"
     ],
     "glossary": [
-      {"term": "One-person Framework", "meaning": "专为单人全栈开发设计、把杂活全包圆的框架"},
-      {"term": "Background Worker", "meaning": "后台异步任务队列，处理耗时发邮件或抓数据"},
-      {"term": "ORM", "meaning": "用写代码对象的方式操作数据库，不用手拼 SQL"}
+      {
+        "term": "One-person Framework",
+        "meaning": "专为单人全栈开发设计、把杂活全包圆的框架"
+      },
+      {
+        "term": "Background Worker",
+        "meaning": "后台异步任务队列，处理耗时发邮件或抓数据"
+      },
+      {
+        "term": "ORM",
+        "meaning": "用写代码对象的方式操作数据库，不用手拼 SQL"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "alufers/mitmproxy2swagger": {
@@ -292,11 +510,23 @@
       "非常契合老系统接手、内部自建 App 联调等“文档缺失”的真实痛点"
     ],
     "glossary": [
-      {"term": "REST API", "meaning": "网站和 App 与服务器交换数据的标准网络接口"},
-      {"term": "OpenAPI / Swagger", "meaning": "行业通用的可视化接口说明书格式"},
-      {"term": "Traffic Capture", "meaning": "记录分析本机发出的网络请求与返回数据"}
+      {
+        "term": "REST API",
+        "meaning": "网站和 App 与服务器交换数据的标准网络接口"
+      },
+      {
+        "term": "OpenAPI / Swagger",
+        "meaning": "行业通用的可视化接口说明书格式"
+      },
+      {
+        "term": "Traffic Capture",
+        "meaning": "记录分析本机发出的网络请求与返回数据"
+      }
     ],
-    "intent_tags": ["可接入现有工作流", "周末 2h 可复刻"],
+    "intent_tags": [
+      "可接入现有工作流",
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "ixartz/saas-boilerplate": {
@@ -307,11 +537,22 @@
       "内置团队协作、多语言国际化、SEO 优化和自动化测试，省去大量基础配置"
     ],
     "glossary": [
-      {"term": "Multi-tenancy", "meaning": "多租户，一套网站同时服务多个互不干扰的客户团队"},
-      {"term": "i18n", "meaning": "国际化多语言支持，方便产品同时做中文和出海市场"},
-      {"term": "Shadcn UI", "meaning": "高颜值、可直接复制代码定制的现代前端组件库"}
+      {
+        "term": "Multi-tenancy",
+        "meaning": "多租户，一套网站同时服务多个互不干扰的客户团队"
+      },
+      {
+        "term": "i18n",
+        "meaning": "国际化多语言支持，方便产品同时做中文和出海市场"
+      },
+      {
+        "term": "Shadcn UI",
+        "meaning": "高颜值、可直接复制代码定制的现代前端组件库"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻"],
+    "intent_tags": [
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "aicodeking/leanrea": {
@@ -322,11 +563,23 @@
       "极度省上下文 Token，非常适合作为写精简型 Agent Skill 的设计范本"
     ],
     "glossary": [
-      {"term": "Zero-MCP", "meaning": "不依赖额外插件服务，直接调用系统现成命令行"},
-      {"term": "Context Budget", "meaning": "大模型一次对话能装下的字数预算，越省越快越稳"},
-      {"term": "Benchmark", "meaning": "基准测试，用同一套题客观对比不同方案的真实效果"}
+      {
+        "term": "Zero-MCP",
+        "meaning": "不依赖额外插件服务，直接调用系统现成命令行"
+      },
+      {
+        "term": "Context Budget",
+        "meaning": "大模型一次对话能装下的字数预算，越省越快越稳"
+      },
+      {
+        "term": "Benchmark",
+        "meaning": "基准测试，用同一套题客观对比不同方案的真实效果"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻", "可接入现有工作流"],
+    "intent_tags": [
+      "周末 2h 可复刻",
+      "可接入现有工作流"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "joasasantos/rea-prompts": {
@@ -337,11 +590,23 @@
       "按不同目标场景拆分提问结构，避免 AI 给出泛泛而谈的废话"
     ],
     "glossary": [
-      {"term": "Prompt Template", "meaning": "可复用的提问模板，填入项目名就能出稳定高质量回答"},
-      {"term": "Structured Output", "meaning": "要求 AI 按固定段落或表格输出，方便阅读和使用"},
-      {"term": "Playbook", "meaning": "实战剧本，按步骤写清遇到某类问题该怎么操作"}
+      {
+        "term": "Prompt Template",
+        "meaning": "可复用的提问模板，填入项目名就能出稳定高质量回答"
+      },
+      {
+        "term": "Structured Output",
+        "meaning": "要求 AI 按固定段落或表格输出，方便阅读和使用"
+      },
+      {
+        "term": "Playbook",
+        "meaning": "实战剧本，按步骤写清遇到某类问题该怎么操作"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻", "适合做内容拆解"],
+    "intent_tags": [
+      "周末 2h 可复刻",
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "reacher-z/awesome-rea": {
@@ -352,11 +617,22 @@
       "持续追踪社区最新工具，适合当行业雷达定期翻阅找灵感"
     ],
     "glossary": [
-      {"term": "Case Study", "meaning": "真实实战案例复盘，看别人一步步怎么做成"},
-      {"term": "Curated List", "meaning": "经过人工精选筛选的高质量资源清单"},
-      {"term": "Binary Analysis", "meaning": "对编译后的程序文件做结构与行为分析"}
+      {
+        "term": "Case Study",
+        "meaning": "真实实战案例复盘，看别人一步步怎么做成"
+      },
+      {
+        "term": "Curated List",
+        "meaning": "经过人工精选筛选的高质量资源清单"
+      },
+      {
+        "term": "Binary Analysis",
+        "meaning": "对编译后的程序文件做结构与行为分析"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "erkamyaman/unslop-anything": {
@@ -367,11 +643,23 @@
       "把设计审美规则编码成可执行自检清单，特别适合拿来打磨自己的个人作品"
     ],
     "glossary": [
-      {"term": "AI Slop", "meaning": "一眼就能看出的粗糙、雷同、缺乏审美的 AI 生成物"},
-      {"term": "Design Audit", "meaning": "设计审计，系统性挑出界面排版和交互上的廉价感"},
-      {"term": "Visual Hierarchy", "meaning": "视觉层级，让用户一眼知道先看什么、再点什么"}
+      {
+        "term": "AI Slop",
+        "meaning": "一眼就能看出的粗糙、雷同、缺乏审美的 AI 生成物"
+      },
+      {
+        "term": "Design Audit",
+        "meaning": "设计审计，系统性挑出界面排版和交互上的廉价感"
+      },
+      {
+        "term": "Visual Hierarchy",
+        "meaning": "视觉层级，让用户一眼知道先看什么、再点什么"
+      }
     ],
-    "intent_tags": ["可接入现有工作流", "周末 2h 可复刻"],
+    "intent_tags": [
+      "可接入现有工作流",
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "xcomptek/awesome-saas-boilerplates": {
@@ -382,11 +670,22 @@
       "标注了是否免费及自带哪些变现能力（支付、登录、邮件），省去逐个调研"
     ],
     "glossary": [
-      {"term": "Starter Kit", "meaning": "开箱即用的创业项目起步包"},
-      {"term": "Tech Stack", "meaning": "技术栈，一个产品选用的编程语言和框架组合"},
-      {"term": "Time to Market", "meaning": "从有想法到上线收第一笔钱所花的时间"}
+      {
+        "term": "Starter Kit",
+        "meaning": "开箱即用的创业项目起步包"
+      },
+      {
+        "term": "Tech Stack",
+        "meaning": "技术栈，一个产品选用的编程语言和框架组合"
+      },
+      {
+        "term": "Time to Market",
+        "meaning": "从有想法到上线收第一笔钱所花的时间"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "nextify-limited/saasfly": {
@@ -397,11 +696,22 @@
       "支持免费部署到 Vercel 等云平台，前期几乎零服务器成本即可验证变现想法"
     ],
     "glossary": [
-      {"term": "Monorepo", "meaning": "把官网、后台、工具库放在同一个代码仓库里统一管理"},
-      {"term": "Landing Page", "meaning": "产品落地页，专门用来向访客介绍卖点并促成注册"},
-      {"term": "Edge Deployment", "meaning": "边缘部署，把网站自动分发到全球就近节点加速访问"}
+      {
+        "term": "Monorepo",
+        "meaning": "把官网、后台、工具库放在同一个代码仓库里统一管理"
+      },
+      {
+        "term": "Landing Page",
+        "meaning": "产品落地页，专门用来向访客介绍卖点并促成注册"
+      },
+      {
+        "term": "Edge Deployment",
+        "meaning": "边缘部署，把网站自动分发到全球就近节点加速访问"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻"],
+    "intent_tags": [
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "i365dev/awesome-seo": {
@@ -412,11 +722,23 @@
       "汇总了技术 SEO 检查、关键词挖掘、数据分析等实战工具，拿来就能给网站引流"
     ],
     "glossary": [
-      {"term": "GEO", "meaning": "生成式引擎优化，让 AI 搜索回答时优先引用你的网站"},
-      {"term": "Organic Traffic", "meaning": "自然流量，不用花钱投广告、靠搜索来的免费访客"},
-      {"term": "Discoverability", "meaning": "可发现性，用户和 AI 搜相关问题时找到你的难易度"}
+      {
+        "term": "GEO",
+        "meaning": "生成式引擎优化，让 AI 搜索回答时优先引用你的网站"
+      },
+      {
+        "term": "Organic Traffic",
+        "meaning": "自然流量，不用花钱投广告、靠搜索来的免费访客"
+      },
+      {
+        "term": "Discoverability",
+        "meaning": "可发现性，用户和 AI 搜相关问题时找到你的难易度"
+      }
     ],
-    "intent_tags": ["适合做内容拆解", "可接入现有工作流"],
+    "intent_tags": [
+      "适合做内容拆解",
+      "可接入现有工作流"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "pintree-io/pintree": {
@@ -427,11 +749,23 @@
       "导出浏览器书签 JSON 就能自动生成目录与图标，零代码基础也能跑起来"
     ],
     "glossary": [
-      {"term": "Directory Website", "meaning": "垂直导航站，靠收录某一领域的好工具赚流量和广告费"},
-      {"term": "Monetization", "meaning": "商业变现，把产品流量转化成实际收入的方式"},
-      {"term": "Bookmark Export", "meaning": "从浏览器一键导出的书签结构化文件"}
+      {
+        "term": "Directory Website",
+        "meaning": "垂直导航站，靠收录某一领域的好工具赚流量和广告费"
+      },
+      {
+        "term": "Monetization",
+        "meaning": "商业变现，把产品流量转化成实际收入的方式"
+      },
+      {
+        "term": "Bookmark Export",
+        "meaning": "从浏览器一键导出的书签结构化文件"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻", "适合做内容拆解"],
+    "intent_tags": [
+      "周末 2h 可复刻",
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "morluto/awesome-reverse-engineering": {
@@ -442,11 +776,22 @@
       "与 REA 生态高度互补，遇到特定类型文件直接查表找对应解析器"
     ],
     "glossary": [
-      {"term": "Parser", "meaning": "解析器，把原始字节或文本拆解成结构化数据的程序"},
-      {"term": "Dynamic Analysis", "meaning": "动态分析，把程序跑起来观察它实际干了什么"},
-      {"term": "Toolchain", "meaning": "工具链，互相配合完成一项工程任务的一组工具"}
+      {
+        "term": "Parser",
+        "meaning": "解析器，把原始字节或文本拆解成结构化数据的程序"
+      },
+      {
+        "term": "Dynamic Analysis",
+        "meaning": "动态分析，把程序跑起来观察它实际干了什么"
+      },
+      {
+        "term": "Toolchain",
+        "meaning": "工具链，互相配合完成一项工程任务的一组工具"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "einguterwaran/awesome-opensource-boilerplates": {
@@ -457,11 +802,22 @@
       "帮你省下买商业模板的预算，直接把精力聚焦在核心差异化功能上"
     ],
     "glossary": [
-      {"term": "Production-ready", "meaning": "生产级可用，经过打磨可以直接上线服务真实用户"},
-      {"term": "Open Source License", "meaning": "开源协议，规定了代码能不能免费商用和修改"},
-      {"term": "MVP", "meaning": "最小可行产品，用最快速度做出来验证市场的核心版本"}
+      {
+        "term": "Production-ready",
+        "meaning": "生产级可用，经过打磨可以直接上线服务真实用户"
+      },
+      {
+        "term": "Open Source License",
+        "meaning": "开源协议，规定了代码能不能免费商用和修改"
+      },
+      {
+        "term": "MVP",
+        "meaning": "最小可行产品，用最快速度做出来验证市场的核心版本"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "revokslab/shipfree": {
@@ -472,11 +828,22 @@
       "代码结构直白清晰，极易让 AI 编程助手接手二次开发"
     ],
     "glossary": [
-      {"term": "Ship Fast", "meaning": "快速上线验证想法，别在完美主义里耗光热情"},
-      {"term": "Paywall", "meaning": "付费墙，拦截免费用户引导其订阅付费的页面机制"},
-      {"term": "Webhook", "meaning": "支付成功后收款平台主动通知你服务器的回调消息"}
+      {
+        "term": "Ship Fast",
+        "meaning": "快速上线验证想法，别在完美主义里耗光热情"
+      },
+      {
+        "term": "Paywall",
+        "meaning": "付费墙，拦截免费用户引导其订阅付费的页面机制"
+      },
+      {
+        "term": "Webhook",
+        "meaning": "支付成功后收款平台主动通知你服务器的回调消息"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻"],
+    "intent_tags": [
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "aishihzong/awesome-reverse-engineer-anything": {
@@ -487,11 +854,22 @@
       "覆盖 Claude Code、Codex 等主流 Agent 的实操对比"
     ],
     "glossary": [
-      {"term": "Autonomous Agent", "meaning": "能自己拆步骤、调工具、纠错直到完成目标的 AI 智能体"},
-      {"term": "Harness", "meaning": "给 AI 搭好的运行脚手架与评测护栏"},
-      {"term": "Evidence-backed", "meaning": "以真实运行证据为依据，不靠 AI 凭空猜测"}
+      {
+        "term": "Autonomous Agent",
+        "meaning": "能自己拆步骤、调工具、纠错直到完成目标的 AI 智能体"
+      },
+      {
+        "term": "Harness",
+        "meaning": "给 AI 搭好的运行脚手架与评测护栏"
+      },
+      {
+        "term": "Evidence-backed",
+        "meaning": "以真实运行证据为依据，不靠 AI 凭空猜测"
+      }
     ],
-    "intent_tags": ["适合做内容拆解"],
+    "intent_tags": [
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "joeseesun/qiaomu-opencli-skills": {
@@ -502,11 +880,23 @@
       "配合本地浏览器会话，轻松实现跨平台热点追踪与选题采集"
     ],
     "glossary": [
-      {"term": "Session Reuse", "meaning": "复用你浏览器里已登录的账号状态，免去手动抓 Cookie"},
-      {"term": "Adapter", "meaning": "适配器，针对不同网站写好的统一数据读取插件"},
-      {"term": "Structured JSON", "meaning": "规整的键值对数据格式，AI 读起来又快又准"}
+      {
+        "term": "Session Reuse",
+        "meaning": "复用你浏览器里已登录的账号状态，免去手动抓 Cookie"
+      },
+      {
+        "term": "Adapter",
+        "meaning": "适配器，针对不同网站写好的统一数据读取插件"
+      },
+      {
+        "term": "Structured JSON",
+        "meaning": "规整的键值对数据格式，AI 读起来又快又准"
+      }
     ],
-    "intent_tags": ["可接入现有工作流", "周末 2h 可复刻"],
+    "intent_tags": [
+      "可接入现有工作流",
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "joeseesun/qiaomu-goal-meta-skill": {
@@ -517,11 +907,23 @@
       "非常适合作为个人 AI 指挥官工作流的前置“需求翻译器”"
     ],
     "glossary": [
-      {"term": "Meta-skill", "meaning": "元技能，用来生成或优化其他 AI 技能/指令的高阶模板"},
-      {"term": "Acceptance Criteria", "meaning": "验收标准，提前写死做到什么程度才算真正完成"},
-      {"term": "Verification Loop", "meaning": "验证闭环，让 AI 做完后自己跑测试检查直到通过"}
+      {
+        "term": "Meta-skill",
+        "meaning": "元技能，用来生成或优化其他 AI 技能/指令的高阶模板"
+      },
+      {
+        "term": "Acceptance Criteria",
+        "meaning": "验收标准，提前写死做到什么程度才算真正完成"
+      },
+      {
+        "term": "Verification Loop",
+        "meaning": "验证闭环，让 AI 做完后自己跑测试检查直到通过"
+      }
     ],
-    "intent_tags": ["可接入现有工作流", "周末 2h 可复刻"],
+    "intent_tags": [
+      "可接入现有工作流",
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "joeseesun/qiaomu-markdown-proxy": {
@@ -532,11 +934,23 @@
       "去除了广告、弹窗和冗余导航，大幅节省喂给大模型的 Token 费用"
     ],
     "glossary": [
-      {"term": "Markdown", "meaning": "轻量级纯文本排版格式，AI 和笔记软件最爱读"},
-      {"term": "Fallback Strategy", "meaning": "兜底策略，主通道失败时自动切换备用方案"},
-      {"term": "Readability", "meaning": "正文提取技术，把网页里的文章正文从广告中剥离"}
+      {
+        "term": "Markdown",
+        "meaning": "轻量级纯文本排版格式，AI 和笔记软件最爱读"
+      },
+      {
+        "term": "Fallback Strategy",
+        "meaning": "兜底策略，主通道失败时自动切换备用方案"
+      },
+      {
+        "term": "Readability",
+        "meaning": "正文提取技术，把网页里的文章正文从广告中剥离"
+      }
     ],
-    "intent_tags": ["可接入现有工作流", "周末 2h 可复刻"],
+    "intent_tags": [
+      "可接入现有工作流",
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "joeseesun/qiaomu-seo": {
@@ -547,11 +961,22 @@
       "直接拿来给自己的博客或出海工具站做免费自然流量增长"
     ],
     "glossary": [
-      {"term": "Technical SEO", "meaning": "技术 SEO，优化网站加载速度、标签和爬虫抓取友好度"},
-      {"term": "Schema Markup", "meaning": "结构化数据标记，帮谷歌更准确理解网页内容"},
-      {"term": "Crawlability", "meaning": "可抓取性，搜索引擎机器人能否顺利读完你的页面"}
+      {
+        "term": "Technical SEO",
+        "meaning": "技术 SEO，优化网站加载速度、标签和爬虫抓取友好度"
+      },
+      {
+        "term": "Schema Markup",
+        "meaning": "结构化数据标记，帮谷歌更准确理解网页内容"
+      },
+      {
+        "term": "Crawlability",
+        "meaning": "可抓取性，搜索引擎机器人能否顺利读完你的页面"
+      }
     ],
-    "intent_tags": ["可接入现有工作流"],
+    "intent_tags": [
+      "可接入现有工作流"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "joeseesun/qiaomu-blog-opensource": {
@@ -562,11 +987,23 @@
       "自带优雅阅读排版与后台架构，适合技术博主升级独立品牌站"
     ],
     "glossary": [
-      {"term": "Cloudflare D1", "meaning": "Cloudflare 提供的免费轻量云端 SQLite 数据库"},
-      {"term": "R2 Storage", "meaning": "免流量费的云端对象存储，专门用来放图片和附件"},
-      {"term": "OpenNext", "meaning": "把 Next.js 网站部署到非 Vercel 平台的开源适配器"}
+      {
+        "term": "Cloudflare D1",
+        "meaning": "Cloudflare 提供的免费轻量云端 SQLite 数据库"
+      },
+      {
+        "term": "R2 Storage",
+        "meaning": "免流量费的云端对象存储，专门用来放图片和附件"
+      },
+      {
+        "term": "OpenNext",
+        "meaning": "把 Next.js 网站部署到非 Vercel 平台的开源适配器"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻", "适合做内容拆解"],
+    "intent_tags": [
+      "周末 2h 可复刻",
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "joeseesun/qiaomu-ai-prd": {
@@ -577,11 +1014,23 @@
       "非常适合做个人独立 App 前用 5 分钟把边界和验收标准一次想透"
     ],
     "glossary": [
-      {"term": "PRD", "meaning": "产品需求文档，写清要做什么、给谁用和边界在哪"},
-      {"term": "Constraint List", "meaning": "约束红线清单，明确哪些事情绝对不能做"},
-      {"term": "Speed-read Card", "meaning": "一屏就能看完核心要点的精简摘要卡片"}
+      {
+        "term": "PRD",
+        "meaning": "产品需求文档，写清要做什么、给谁用和边界在哪"
+      },
+      {
+        "term": "Constraint List",
+        "meaning": "约束红线清单，明确哪些事情绝对不能做"
+      },
+      {
+        "term": "Speed-read Card",
+        "meaning": "一屏就能看完核心要点的精简摘要卡片"
+      }
     ],
-    "intent_tags": ["可接入现有工作流", "周末 2h 可复刻"],
+    "intent_tags": [
+      "可接入现有工作流",
+      "周末 2h 可复刻"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
   },
   "joeseesun/xnews": {
@@ -592,11 +1041,1668 @@
       "纯静态页面即可承载，极易复刻成自己的垂直行业早报站"
     ],
     "glossary": [
-      {"term": "Signal-to-Noise", "meaning": "信噪比，真正有价值的干货占全部信息的比例"},
-      {"term": "Content Curation", "meaning": "内容策展，从海量信息里人工或 AI 筛选精华再编排"},
-      {"term": "Static Site", "meaning": "纯静态网页，加载飞快且可以免费托管在 GitHub Pages"}
+      {
+        "term": "Signal-to-Noise",
+        "meaning": "信噪比，真正有价值的干货占全部信息的比例"
+      },
+      {
+        "term": "Content Curation",
+        "meaning": "内容策展，从海量信息里人工或 AI 筛选精华再编排"
+      },
+      {
+        "term": "Static Site",
+        "meaning": "纯静态网页，加载飞快且可以免费托管在 GitHub Pages"
+      }
     ],
-    "intent_tags": ["周末 2h 可复刻", "适合做内容拆解"],
+    "intent_tags": [
+      "周末 2h 可复刻",
+      "适合做内容拆解"
+    ],
     "enriched_at": "2026-12-14T09:25:00Z"
+  },
+  "sindresorhus/awesome": {
+    "is_english": true,
+    "ai_summary_zh": "😎 关于各种有趣主题的精彩列表 [注意：拉取请求暂时被禁用，直到我有机会赶上现有的请求为止]",
+    "translated_at": "2026-12-15T04:24:40Z"
+  },
+  "openclaw/openclaw": {
+    "is_english": true,
+    "ai_summary_zh": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+    "translated_at": "2026-12-15T04:24:40Z"
+  },
+  "obra/superpowers": {
+    "is_english": true,
+    "ai_summary_zh": "有效的代理技能框架和软件开发方法。",
+    "translated_at": "2026-12-15T04:24:40Z"
+  },
+  "affaan-m/ecc": {
+    "is_english": true,
+    "ai_summary_zh": "代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。",
+    "translated_at": "2026-12-15T04:24:40Z"
+  },
+  "nousresearch/hermes-agent": {
+    "is_english": true,
+    "ai_summary_zh": "与您共同成长的代理商",
+    "translated_at": "2026-12-15T04:24:40Z"
+  },
+  "anomalyco/opencode": {
+    "is_english": true,
+    "ai_summary_zh": "开源编码代理。",
+    "translated_at": "2026-12-15T04:24:40Z"
+  },
+  "firecrawl/firecrawl": {
+    "is_english": true,
+    "ai_summary_zh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
+    "translated_at": "2026-12-15T04:24:40Z"
+  },
+  "n8n-io/n8n": {
+    "is_english": true,
+    "ai_summary_zh": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。",
+    "translated_at": "2026-12-15T04:24:40Z"
+  },
+  "dietrichgebert/ponytail": {
+    "is_english": true,
+    "ai_summary_zh": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
+    "translated_at": "2026-12-15T04:24:40Z"
+  },
+  "significant-gravitas/autogpt": {
+    "is_english": true,
+    "ai_summary_zh": "AutoGPT 为您提供一支由 AI 专家组成的团队，负责研究、内容、销售和运营。使用具有您自己的基础设施和模型访问权限的托管平台或自托管平台。",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "stablyai/orca": {
+    "is_english": true,
+    "ai_summary_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "f/prompts.chat": {
+    "is_english": true,
+    "ai_summary_zh": "F.K.A.很棒的 ChatGPT 提示。分享、发现并收集社区中的提示。免费和开源——为您的组织自行托管，并具有完全的隐私。",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "langgenius/dify": {
+    "is_english": true,
+    "ai_summary_zh": "在一个协作工作空间上构建 Agentic 工作流程、RAG 管道，并提供丰富的 AI 模型和工具支持。在云、VPC 或自托管上部署，因此团队无需重建堆栈即可从原型转向生产。",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "open-webui/open-webui": {
+    "is_english": true,
+    "ai_summary_zh": "用户友好的 AI 界面（支持 Ollama、OpenAI API...）",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "graphify-labs/graphify": {
+    "is_english": true,
+    "ai_summary_zh": "将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，每条边均已解释，无向量存储。",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "github/spec-kit": {
+    "is_english": true,
+    "ai_summary_zh": "💫 帮助您开始使用 SDD 或任何其他流程的工具包！",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "comfy-org/comfyui": {
+    "is_english": true,
+    "ai_summary_zh": "最强大的模块化扩散模型 GUI、API 和带有图形/节点接口的后端。世界上最快的本地推理引擎。",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "langchain-ai/langchain": {
+    "is_english": true,
+    "ai_summary_zh": "代理工程平台。",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "shadcn-ui/ui": {
+    "is_english": true,
+    "ai_summary_zh": "可组合、可访问的组件，具有周到的默认值。使用您可以自定义、扩展和制作自己的代码构建您自己的组件库。",
+    "translated_at": "2026-12-15T04:24:42Z"
+  },
+  "debpalash/voicestudio": {
+    "is_english": true,
+    "ai_summary_zh": "VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物创建。",
+    "translated_at": "2026-12-15T04:24:43Z"
+  },
+  "juliusbrussee/caveman": {
+    "is_english": true,
+    "ai_summary_zh": "当很少的令牌可以欺骗时为什么要使用很多令牌。编码代理的技能+本地代理：更短的答案，更小的工具输出，每个原始可恢复。",
+    "translated_at": "2026-12-15T04:24:43Z"
+  },
+  "pbakaus/impeccable": {
+    "is_english": true,
+    "ai_summary_zh": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。",
+    "translated_at": "2026-12-15T04:24:43Z"
+  },
+  "microsoft/generative-ai-for-beginners": {
+    "is_english": true,
+    "ai_summary_zh": "21 节课程，开始使用生成式 AI 进行构建",
+    "translated_at": "2026-12-15T04:24:43Z"
+  },
+  "thedotmack/claude-mem": {
+    "is_english": true,
+    "ai_summary_zh": "每个座席跨会话的持久上下文 – 捕获座席在会话期间所做的所有操作，使用 AI 对其进行压缩，并将相关上下文注入到未来的会话中。适用于 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等",
+    "translated_at": "2026-12-15T04:24:43Z"
+  },
+  "tt-a1i/archify": {
+    "is_english": true,
+    "ai_summary_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。",
+    "translated_at": "2026-12-15T04:24:43Z"
+  },
+  "karpathy/autoresearch": {
+    "is_english": true,
+    "ai_summary_zh": "AI 代理自动运行单 GPU 纳米聊天训练研究",
+    "translated_at": "2026-12-15T04:24:43Z"
+  },
+  "puppeteer/puppeteer": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 Chrome 和 Firefox 的 JavaScript API",
+    "translated_at": "2026-12-15T04:24:43Z"
+  },
+  "openhands/openhands": {
+    "is_english": true,
+    "ai_summary_zh": "🙌 OpenHands：人工智能驱动的开发",
+    "translated_at": "2026-12-15T04:24:44Z"
+  },
+  "rtk-ai/rtk": {
+    "is_english": true,
+    "ai_summary_zh": "CLI 代理可将常见开发命令的 LLM 令牌消耗减少 60-90%。单个 Rust 二进制文件，零依赖",
+    "translated_at": "2026-12-15T04:24:44Z"
+  },
+  "storytold/photocraft": {
+    "is_english": true,
+    "ai_summary_zh": "PhotoCraft：一个用纯 Rust 从头开始​​编写的开源照片编辑器",
+    "translated_at": "2026-12-15T04:24:44Z"
+  },
+  "hoppscotch/hoppscotch": {
+    "is_english": true,
+    "ai_summary_zh": "开源 API 开发生态系统 • https://hoppscotch.io • 离线、本地和云 • Web、桌面和 CLI • Postman、Insomnia 的开源替代方案",
+    "translated_at": "2026-12-15T04:24:44Z"
+  },
+  "sindresorhus/awesome-nodejs": {
+    "is_english": true,
+    "ai_summary_zh": ":zap: 令人愉快的 Node.js 软件包和资源 [由于垃圾邮件太多且提交质量低，提交已暂时暂停]",
+    "translated_at": "2026-12-15T04:24:45Z"
+  },
+  "ayghri/i-have-adhd": {
+    "is_english": true,
+    "ai_summary_zh": "阻止编码代理隐藏答案的技能。多动症友好的输出。",
+    "translated_at": "2026-12-15T04:24:45Z"
+  },
+  "karpathy/nanogpt": {
+    "is_english": true,
+    "ai_summary_zh": "用于训练/微调中型 GPT 的最简单、最快的存储库。",
+    "translated_at": "2026-12-15T04:24:45Z"
+  },
+  "niko1221/strata": {
+    "is_english": true,
+    "ai_summary_zh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。",
+    "translated_at": "2026-12-15T04:24:45Z"
+  },
+  "karpathy/nanochat": {
+    "is_english": true,
+    "ai_summary_zh": "100 美元能买到的最好的 ChatGPT。",
+    "translated_at": "2026-12-15T04:24:45Z"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "is_english": true,
+    "ai_summary_zh": "3,000 多个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+    "translated_at": "2026-12-15T04:24:45Z"
+  },
+  "deusdata/codebase-memory-mcp": {
+    "is_english": true,
+    "ai_summary_zh": "为开发人员和人工智能代理提供本地代码智能。通过 CBM Lens、MCP 工具、代理集成和变化感知测试选择，将代码、文档和基础设施连接到持久图表中。",
+    "translated_at": "2026-12-15T04:24:46Z"
+  },
+  "usebruno/bruno": {
+    "is_english": true,
+    "ai_summary_zh": "用于探索和测试 API 的开源 IDE（Postman/Insomnia 的轻量级替代品）",
+    "translated_at": "2026-12-15T04:24:46Z"
+  },
+  "omacom/omarchy": {
+    "is_english": true,
+    "ai_summary_zh": "美丽、现代、有主见的 Linux",
+    "translated_at": "2026-12-15T04:24:46Z"
+  },
+  "files-community/files": {
+    "is_english": true,
+    "ai_summary_zh": "一个现代文件管理器，可以帮助用户组织他们的文件和文件夹。",
+    "translated_at": "2026-12-15T04:24:47Z"
+  },
+  "streamlit/streamlit": {
+    "is_english": true,
+    "ai_summary_zh": "Streamlit — 用于数据应用程序和仪表板的代理本机框架。",
+    "translated_at": "2026-12-15T04:24:47Z"
+  },
+  "sxyazi/yazi": {
+    "is_english": true,
+    "ai_summary_zh": "💥 用 Rust 编写的基于异步 I/O 的超快终端文件管理器。",
+    "translated_at": "2026-12-15T04:24:47Z"
+  },
+  "agno-agi/agno": {
+    "is_english": true,
+    "ai_summary_zh": "自主管理代理平台",
+    "translated_at": "2026-12-15T04:24:47Z"
+  },
+  "corentinth/it-tools": {
+    "is_english": true,
+    "ai_summary_zh": "为开发人员提供的方便的在线工具集合，具有出色的用户体验。",
+    "translated_at": "2026-12-15T04:24:47Z"
+  },
+  "appsmithorg/appsmith": {
+    "is_english": true,
+    "ai_summary_zh": "用于构建管理面板、内部工具和仪表板的平台。与超过 25 个数据库和任何 API 集成。",
+    "translated_at": "2026-12-15T04:24:48Z"
+  },
+  "codewhale-hq/codewhale": {
+    "is_english": true,
+    "ai_summary_zh": "适用于终端、Web 和桌面的开源 Rust 编码代理。任何模型、多代理队列、MCP 和插件、操作系统沙箱和会话收据。",
+    "translated_at": "2026-12-15T04:24:48Z"
+  },
+  "solidjs/solid": {
+    "is_english": true,
+    "ai_summary_zh": "用于构建用户界面的声明式、高效且灵活的 JavaScript 库。",
+    "translated_at": "2026-12-15T04:24:48Z"
+  },
+  "karpathy/llm.c": {
+    "is_english": true,
+    "ai_summary_zh": "使用简单、原始的 C/CUDA 进行法学硕士培训",
+    "translated_at": "2026-12-15T04:24:48Z"
+  },
+  "getpaseo/paseo": {
+    "is_english": true,
+    "ai_summary_zh": "从桌面和移动设备协调多个编码代理",
+    "translated_at": "2026-12-15T04:24:48Z"
+  },
+  "karpathy/llm-council": {
+    "is_english": true,
+    "ai_summary_zh": "LLM 委员会共同努力回答您最棘手的问题",
+    "translated_at": "2026-12-15T04:24:49Z"
+  },
+  "sindresorhus/awesome-electron": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Electron 创建应用程序的有用资源 [提交暂时暂停，因为我厌倦了审查低质量的东西]",
+    "translated_at": "2026-12-15T04:24:49Z"
+  },
+  "karpathy/nn-zero-to-hero": {
+    "is_english": true,
+    "ai_summary_zh": "神经网络：从零到英雄",
+    "translated_at": "2026-12-15T04:24:49Z"
+  },
+  "wrong-nebula/sculta": {
+    "is_english": true,
+    "ai_summary_zh": "用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI 和 MCP 服务器",
+    "translated_at": "2026-12-15T04:24:49Z"
+  },
+  "karpathy/mingpt": {
+    "is_english": true,
+    "ai_summary_zh": "OpenAI GPT（生成式预训练变压器）训练的最小 PyTorch 重新实现",
+    "translated_at": "2026-12-15T04:24:50Z"
+  },
+  "steipete/codexbar": {
+    "is_english": true,
+    "ai_summary_zh": "显示 OpenAI Codex 和 Claude Code 的使用统计信息，无需登录。",
+    "translated_at": "2026-12-15T04:24:50Z"
+  },
+  "openai/gpt-oss": {
+    "is_english": true,
+    "ai_summary_zh": "gpt-oss-120b 和 gpt-oss-20b 是 OpenAI 的两个开放权重语言模型",
+    "translated_at": "2026-12-15T04:24:50Z"
+  },
+  "karpathy/llama2.c": {
+    "is_english": true,
+    "ai_summary_zh": "在一个纯 C 文件中推理 Llama 2",
+    "translated_at": "2026-12-15T04:24:50Z"
+  },
+  "wan-video/wan2.2": {
+    "is_english": true,
+    "ai_summary_zh": "Wan：开放且先进的大规模视频生成模型",
+    "translated_at": "2026-12-15T04:24:50Z"
+  },
+  "karpathy/micrograd": {
+    "is_english": true,
+    "ai_summary_zh": "一个微型标量值 autograd 引擎和其上的神经网络库，具有类似 PyTorch 的 API",
+    "translated_at": "2026-12-15T04:24:50Z"
+  },
+  "sindresorhus/quick-look-plugins": {
+    "is_english": true,
+    "ai_summary_zh": "为开发人员提供的有用的快速查看插件列表",
+    "translated_at": "2026-12-15T04:24:51Z"
+  },
+  "sindresorhus/type-fest": {
+    "is_english": true,
+    "ai_summary_zh": "基本 TypeScript 类型的集合",
+    "translated_at": "2026-12-15T04:24:51Z"
+  },
+  "lakr233/vphone-cli": {
+    "is_english": true,
+    "ai_summary_zh": "在 Apple Silicon Mac 上运行虚拟 iPhone。",
+    "translated_at": "2026-12-15T04:24:52Z"
+  },
+  "sindresorhus/ky": {
+    "is_english": true,
+    "ai_summary_zh": "🌳 基于 Fetch API 的小型且优雅的 JavaScript HTTP 客户端",
+    "translated_at": "2026-12-15T04:24:52Z"
+  },
+  "larpcity/larp": {
+    "is_english": true,
+    "ai_summary_zh": "LarpCity 主存储库。",
+    "translated_at": "2026-12-15T04:24:52Z"
+  },
+  "sindresorhus/got": {
+    "is_english": true,
+    "ai_summary_zh": "🌐 人性化且功能强大的 Node.js HTTP 请求库",
+    "translated_at": "2026-12-15T04:24:52Z"
+  },
+  "sindresorhus/pure": {
+    "is_english": true,
+    "ai_summary_zh": "漂亮、最小、快速的 ZSH 提示符",
+    "translated_at": "2026-12-15T04:24:52Z"
+  },
+  "jiayi-pan/tinyzero": {
+    "is_english": true,
+    "ai_summary_zh": "DeepSeek R1-Zero 的最小复制",
+    "translated_at": "2026-12-15T04:24:52Z"
+  },
+  "thaw-app/thaw": {
+    "is_english": true,
+    "ai_summary_zh": "开源菜单栏管理器。 Thaw 和 Punkto 之家",
+    "translated_at": "2026-12-15T04:24:53Z"
+  },
+  "tiann/idroid": {
+    "is_english": true,
+    "ai_summary_zh": "打开一个应用程序。你在 iOS 中。",
+    "translated_at": "2026-12-15T04:24:53Z"
+  },
+  "simonw/llm": {
+    "is_english": true,
+    "ai_summary_zh": "从命令行访问大型语言模型",
+    "translated_at": "2026-12-15T04:24:53Z"
+  },
+  "karpathy/char-rnn": {
+    "is_english": true,
+    "ai_summary_zh": "Torch 中字符级语言模型的多层递归神经网络（LSTM、GRU、RNN）",
+    "translated_at": "2026-12-15T04:24:53Z"
+  },
+  "cloudflare/cloudflare-os": {
+    "is_english": true,
+    "ai_summary_zh": "基于 Cloudflare Workers 构建的代理工作区，用于根据公司的上下文和系统创建文档、构建应用程序以及运行代理。",
+    "translated_at": "2026-12-15T04:24:55Z"
+  },
+  "simonw/datasette": {
+    "is_english": true,
+    "ai_summary_zh": "用于探索和发布数据的开源多功能工具",
+    "translated_at": "2026-12-15T04:24:55Z"
+  },
+  "moonshine-ai/moonshine": {
+    "is_english": true,
+    "ai_summary_zh": "极低延迟的语音转文本、意图识别和文本转语音，用于构建语音代理和界面",
+    "translated_at": "2026-12-15T04:24:55Z"
+  },
+  "karpathy/convnetjs": {
+    "is_english": true,
+    "ai_summary_zh": "JavaScript 中的深度学习。在浏览器中训练卷积神经网络（或普通网络）。",
+    "translated_at": "2026-12-15T04:24:55Z"
+  },
+  "karpathy/minbpe": {
+    "is_english": true,
+    "ai_summary_zh": "LLM 标记化中常用的字节对编码 (BPE) 算法的最小、干净的代码。",
+    "translated_at": "2026-12-15T04:24:55Z"
+  },
+  "aws/aws-emulator": {
+    "is_english": true,
+    "ai_summary_zh": "AWS Emulator 是 AWS API 的本地模拟器。",
+    "translated_at": "2026-12-15T04:24:55Z"
+  },
+  "jaredpalmer/kev": {
+    "is_english": true,
+    "ai_summary_zh": "类似 Jev 的决策模型系列构建于 Qwen3.5/3.8 之上，您可以自行训练和运行",
+    "translated_at": "2026-12-15T04:24:55Z"
+  },
+  "abue-ammar/tinycast": {
+    "is_english": true,
+    "ai_summary_zh": "专为提高生产力而打造的原生 macOS 启动器。快速、轻量级且开源。",
+    "translated_at": "2026-12-15T04:24:55Z"
+  },
+  "skuza-oss/vodka": {
+    "is_english": true,
+    "ai_summary_zh": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
+    "translated_at": "2026-12-15T04:24:55Z"
+  },
+  "sindresorhus/ora": {
+    "is_english": true,
+    "ai_summary_zh": "优雅的终端微调器",
+    "translated_at": "2026-12-15T04:24:56Z"
+  },
+  "sindresorhus/github-markdown-css": {
+    "is_english": true,
+    "ai_summary_zh": "用最少的 CSS 复制 GitHub Markdown 风格",
+    "translated_at": "2026-12-15T04:24:56Z"
+  },
+  "rokartur/rscode": {
+    "is_english": true,
+    "ai_summary_zh": "Visual Studio Code，用 Rust 重建",
+    "translated_at": "2026-12-15T04:24:56Z"
+  },
+  "nvdriver/nvdriver": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 NVIDIA GPU（Maxwell 到 Blackwell）的洁净室 Rust Linux 内核驱动程序，具有库存 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
+    "translated_at": "2026-12-15T04:24:56Z"
+  },
+  "sindresorhus/gifski": {
+    "is_english": true,
+    "ai_summary_zh": "🌈 在 Mac 上将视频转换为高品质 GIF",
+    "translated_at": "2026-12-15T04:24:56Z"
+  },
+  "alesha-pro/llm.asm": {
+    "is_english": true,
+    "ai_summary_zh": "除了 Linux、CUDA 和操作系统之外：裸机 UEFI Ring-0 自进化 AI 操作系统在纯 x86-64 NASM 和 SM86 SASS 中的单个 RTX 3090 上运行 Qwen4-35B-A3B（150 tok/s，22 GB VRAM 中的 64K ctx，Tiny C + 热重载）。",
+    "translated_at": "2026-12-15T04:24:56Z"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "is_english": true,
+    "ai_summary_zh": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。",
+    "translated_at": "2026-12-15T04:24:56Z"
+  },
+  "sindresorhus/execa": {
+    "is_english": true,
+    "ai_summary_zh": "人类的流程执行",
+    "translated_at": "2026-12-15T04:24:56Z"
+  },
+  "sindresorhus/np": {
+    "is_english": true,
+    "ai_summary_zh": "更好的“npm 发布”",
+    "translated_at": "2026-12-15T04:24:57Z"
+  },
+  "steipete/agent-scripts": {
+    "is_english": true,
+    "ai_summary_zh": "代理脚本，在我的存储库之间共享。",
+    "translated_at": "2026-12-15T04:24:57Z"
+  },
+  "mxhm11cr/wsm": {
+    "is_english": true,
+    "ai_summary_zh": "通过 Xcode、iOS 模拟器和桌面集成，在 Windows 上运行 Mac 应用程序在自己的窗口中。 macOS 27 支持处于实验阶段。仅从官方存储库下载：https://github.com/mxhm11cr/WSM/releases",
+    "translated_at": "2026-12-15T04:24:57Z"
+  },
+  "sindresorhus/modern-normalize": {
+    "is_english": true,
+    "ai_summary_zh": "🐒 规范浏览器默认样式",
+    "translated_at": "2026-12-15T04:24:57Z"
+  },
+  "sindresorhus/caprine": {
+    "is_english": true,
+    "ai_summary_zh": "优雅的 Facebook Messenger 桌面应用程序",
+    "translated_at": "2026-12-15T04:24:58Z"
+  },
+  "hkuds/game-anything": {
+    "is_english": true,
+    "ai_summary_zh": "游戏一切：玩游戏。学习任何东西",
+    "translated_at": "2026-12-15T04:24:58Z"
+  },
+  "sindresorhus/screenfull": {
+    "is_english": true,
+    "ai_summary_zh": "用于跨浏览器使用 JavaScript Fullscreen API 的简单包装器",
+    "translated_at": "2026-12-15T04:24:58Z"
+  },
+  "nexu-io/opengame": {
+    "is_english": true,
+    "ai_summary_zh": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
+    "translated_at": "2026-12-15T04:24:58Z"
+  },
+  "sindresorhus/query-string": {
+    "is_english": true,
+    "ai_summary_zh": "解析和字符串化 URL 查询字符串",
+    "translated_at": "2026-12-15T04:24:58Z"
+  },
+  "steipete/summarize": {
+    "is_english": true,
+    "ai_summary_zh": "指向任何 URL/YouTube/Podcast 或文件。掌握要点。 CLI 和 Chrome 扩展。",
+    "translated_at": "2026-12-15T04:25:00Z"
+  },
+  "get-bb/bb": {
+    "is_english": true,
+    "ai_summary_zh": "自行构建的代理IDE",
+    "translated_at": "2026-12-15T04:25:00Z"
+  },
+  "bilalgursen/liquid-glass": {
+    "is_english": true,
+    "ai_summary_zh": "React 的开源玻璃控件：每个按钮、开关和滑块都是具有弹簧物理原理的折射 WebGL 镜头。",
+    "translated_at": "2026-12-15T04:25:00Z"
+  },
+  "51bodila/all-uncensored-ai": {
+    "is_english": true,
+    "ai_summary_zh": "您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费、离线、私密。",
+    "translated_at": "2026-12-15T04:25:00Z"
+  },
+  "sindresorhus/awesome-chatgpt": {
+    "is_english": true,
+    "ai_summary_zh": "🤖 ChatGPT 的精彩列表 — OpenAI 开发的人工智能聊天机器人 [由于提交的低质量内容过多，提交内容暂时暂停]",
+    "translated_at": "2026-12-15T04:25:00Z"
+  },
+  "antfu/eslint-config": {
+    "is_english": true,
+    "ai_summary_zh": "Anthony 的 ESLint 配置预设",
+    "translated_at": "2026-12-15T04:25:00Z"
+  },
+  "antfu/skills": {
+    "is_english": true,
+    "ai_summary_zh": "安东尼·傅精选的特工技能合集。",
+    "translated_at": "2026-12-15T04:25:00Z"
+  },
+  "kellerjordan/modded-nanogpt": {
+    "is_english": true,
+    "ai_summary_zh": "90 秒内 NanoGPT (124M)",
+    "translated_at": "2026-12-15T04:25:00Z"
+  },
+  "pytorch/torchtitan": {
+    "is_english": true,
+    "ai_summary_zh": "用于训练生成式 AI 模型的 PyTorch 原生平台",
+    "translated_at": "2026-12-15T04:25:01Z"
+  },
+  "karpathy/arxiv-sanity-preserver": {
+    "is_english": true,
+    "ai_summary_zh": "用于浏览、搜索和过滤最近提交的 arxiv 的 Web 界面",
+    "translated_at": "2026-12-15T04:25:01Z"
+  },
+  "karpathy/build-nanogpt": {
+    "is_english": true,
+    "ai_summary_zh": "从头开始构建 nanoGPT 的视频+代码讲座",
+    "translated_at": "2026-12-15T04:25:01Z"
+  },
+  "karpathy/neuraltalk2": {
+    "is_english": true,
+    "ai_summary_zh": "Torch 中的高效图像字幕代码在 GPU 上运行",
+    "translated_at": "2026-12-15T04:25:01Z"
+  },
+  "karpathy/neuraltalk": {
+    "is_english": true,
+    "ai_summary_zh": "NeuralTalk 是一个 Python+numpy 项目，用于学习用句子描述图像的多模态循环神经网络。",
+    "translated_at": "2026-12-15T04:25:01Z"
+  },
+  "saffsanity/sill": {
+    "is_english": true,
+    "ai_summary_zh": "Mac 上的任何窗口都可以在 iPhone 或 iPad 上实时显示。 Touch、Apple Pencil、触控板和按键。免费、开源、无服务器。",
+    "translated_at": "2026-12-15T04:25:02Z"
+  },
+  "reukix/reloc": {
+    "is_english": true,
+    "ai_summary_zh": "iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA)",
+    "translated_at": "2026-12-15T04:25:02Z"
+  },
+  "sindresorhus/create-dmg": {
+    "is_english": true,
+    "ai_summary_zh": "在几秒钟内为您的 macOS 应用程序创建美观的 DMG",
+    "translated_at": "2026-12-15T04:25:02Z"
+  },
+  "lewisorton/tailremote": {
+    "is_english": true,
+    "ai_summary_zh": "最快的远程桌面。 0.5 MB 本机主机（macOS · Windows · Omarchy），超低延迟，流畅，通过 Tailscale 和 LAN。",
+    "translated_at": "2026-12-15T04:25:02Z"
+  },
+  "sindresorhus/eslint-plugin-unicorn": {
+    "is_english": true,
+    "ai_summary_zh": "超过 300 条强大的 ESLint 规则",
+    "translated_at": "2026-12-15T04:25:03Z"
+  },
+  "baidu/unlimited-svg": {
+    "is_english": true,
+    "ai_summary_zh": "无限 SVG 作品：Trace On — 将视觉世界投影到 SVG-Anything",
+    "translated_at": "2026-12-15T04:25:03Z"
+  },
+  "sindresorhus/awesome-scifi": {
+    "is_english": true,
+    "ai_summary_zh": "值得一看的科幻片",
+    "translated_at": "2026-12-15T04:25:03Z"
+  },
+  "sindresorhus/promise-fun": {
+    "is_english": true,
+    "ai_summary_zh": "Promise 包、模式、聊天和教程",
+    "translated_at": "2026-12-15T04:25:03Z"
+  },
+  "sindresorhus/css-in-readme-like-wat": {
+    "is_english": true,
+    "ai_summary_zh": "通过这个简单的技巧，使用 CSS 设计你的自述文件",
+    "translated_at": "2026-12-15T04:25:03Z"
+  },
+  "huggingface/nanovlm": {
+    "is_english": true,
+    "ai_summary_zh": "用于训练/微调小型 VLM 的最简单、最快的存储库。",
+    "translated_at": "2026-12-15T04:25:03Z"
+  },
+  "sindresorhus/electron-store": {
+    "is_english": true,
+    "ai_summary_zh": "Electron 应用程序或模块的简单数据持久性 - 保存和加载用户首选项、应用程序状态、缓存等",
+    "translated_at": "2026-12-15T04:25:03Z"
+  },
+  "primeintellect-ai/verifiers": {
+    "is_english": true,
+    "ai_summary_zh": "我们的 RL 环境 + 评估库",
+    "translated_at": "2026-12-15T04:25:04Z"
+  },
+  "sindresorhus/awesome-npm": {
+    "is_english": true,
+    "ai_summary_zh": "很棒的 npm 资源和技巧",
+    "translated_at": "2026-12-15T04:25:04Z"
+  },
+  "karpathy/makemore": {
+    "is_english": true,
+    "ai_summary_zh": "用于制造更多东西的自回归字符级语言模型",
+    "translated_at": "2026-12-15T04:25:04Z"
+  },
+  "google/anneal": {
+    "is_english": true,
+    "ai_summary_zh": "Lean 4 中 Rust 程序的形式化验证",
+    "translated_at": "2026-12-15T04:25:04Z"
+  },
+  "ritonchain/awesome-claude-trading": {
+    "is_english": true,
+    "ai_summary_zh": "精彩的克劳德交易资源精选列表。",
+    "translated_at": "2026-12-15T04:25:04Z"
+  },
+  "verus-lang/verus": {
+    "is_english": true,
+    "ai_summary_zh": "已验证 Rust 的低级系统代码",
+    "translated_at": "2026-12-15T04:25:04Z"
+  },
+  "steipete/oracle": {
+    "is_english": true,
+    "ai_summary_zh": "当你遇到困难时询问神谕。使用自定义上下文和文件调用 GPT-5 Pro。",
+    "translated_at": "2026-12-15T04:25:05Z"
+  },
+  "openai/mcpfs": {
+    "is_english": true,
+    "ai_summary_zh": "MCP 文件系统工具",
+    "translated_at": "2026-12-15T04:25:05Z"
+  },
+  "karpathy/reader3": {
+    "is_english": true,
+    "ai_summary_zh": "快速说明如何与法学硕士一起轻松阅读书籍。这很棒，我强烈推荐它。",
+    "translated_at": "2026-12-15T04:25:06Z"
+  },
+  "51bodila/quant-trading-math": {
+    "is_english": true,
+    "ai_summary_zh": "量化交易机器人背后的数学原理：适用于任何交易系统的 10 个级别、50 个公式、148 个经过测试的 Python 函数。包括面试问题。",
+    "translated_at": "2026-12-15T04:25:06Z"
+  },
+  "oxc-project/tsrs": {
+    "is_english": true,
+    "ai_summary_zh": "TypeScript 7 类型检查器的 Rust 端口",
+    "translated_at": "2026-12-15T04:25:06Z"
+  },
+  "antfu/vscode-file-nesting-config": {
+    "is_english": true,
+    "ai_summary_zh": "VS Code 的文件嵌套配置",
+    "translated_at": "2026-12-15T04:25:06Z"
+  },
+  "antfu/node-modules-inspector": {
+    "is_english": true,
+    "ai_summary_zh": "用于本地节点模块检查的交互式 UI",
+    "translated_at": "2026-12-15T04:25:06Z"
+  },
+  "1rgs/nanocode": {
+    "is_english": true,
+    "ai_summary_zh": "最小克劳德代码替代方案。单个 Python 文件，零依赖项，约 250 行。",
+    "translated_at": "2026-12-15T04:25:06Z"
+  },
+  "simonw/files-to-prompt": {
+    "is_english": true,
+    "ai_summary_zh": "将充满文件的目录连接到单个提示中以与 LLM 一起使用",
+    "translated_at": "2026-12-15T04:25:06Z"
+  },
+  "simonw/shot-scraper": {
+    "is_english": true,
+    "ai_summary_zh": "一个 CLI 实用程序，用于使用 JavaScript 截取网站屏幕截图、录制视频演示和抓取网站",
+    "translated_at": "2026-12-15T04:25:06Z"
+  },
+  "sqliteai/warp": {
+    "is_english": true,
+    "ai_summary_zh": "Run the full 2.78-trillion-parameter Kimi K3 model, DeepSeek V4.1 Flash or GLM-5.3-Flash beyond available RAM by streaming activated weights directly from NVMe.一种无依赖性、可嵌入的 C 推理引擎。",
+    "translated_at": "2026-12-15T04:25:07Z"
+  },
+  "lexifina/global-law": {
+    "is_english": true,
+    "ai_summary_zh": "git 中的世界法律：任何条款、任何国家、任何日期，以及写下每个单词的法律。",
+    "translated_at": "2026-12-15T04:25:07Z"
+  },
+  "karpathy/rendergit": {
+    "is_english": true,
+    "ai_summary_zh": "将任何 git 存储库渲染为供人类或法学硕士使用的单个静态 HTML 页面",
+    "translated_at": "2026-12-15T04:25:07Z"
+  },
+  "huggingface/picotron": {
+    "is_english": true,
+    "ai_summary_zh": "用于教育目的的简约 4D 并行分布式训练框架",
+    "translated_at": "2026-12-15T04:25:07Z"
+  },
+  "simonw/sqlite-utils": {
+    "is_english": true,
+    "ai_summary_zh": "用于操作 SQLite 数据库的 Python CLI 实用程序和库",
+    "translated_at": "2026-12-15T04:25:08Z"
+  },
+  "antfu/vscode-settings": {
+    "is_english": true,
+    "ai_summary_zh": "我的 VS Code 设置和扩展",
+    "translated_at": "2026-12-15T04:25:08Z"
+  },
+  "steipete/repobar": {
+    "is_english": true,
+    "ai_summary_zh": "在菜单栏和终端中显示 GitHub Repos 的状态：CI、问题、拉取请求、最新版本。",
+    "translated_at": "2026-12-15T04:25:08Z"
+  },
+  "karpathy/jobs": {
+    "is_english": true,
+    "ai_summary_zh": "用于直观探索劳工统计局职业展望手册数据的研究工具。这不是一份报告、一篇论文，也不是一本严肃的经济出版物——它是一个用于直观地探索 BLS 数据的开发工具。",
+    "translated_at": "2026-12-15T04:25:09Z"
+  },
+  "made-in-common/fontaine": {
+    "is_english": true,
+    "ai_summary_zh": "基于字体规格的自动字体回退",
+    "translated_at": "2026-12-15T04:25:09Z"
+  },
+  "jimliu/baocut": {
+    "is_english": true,
+    "ai_summary_zh": "BaoCut：具有可编辑时间线的人工智能视频代理。转录、字幕、翻译、配音、剪辑和动画。",
+    "translated_at": "2026-12-15T04:25:09Z"
+  },
+  "simonw/tools": {
+    "is_english": true,
+    "ai_summary_zh": "各种有用的工具，几乎完全使用法学硕士生成",
+    "translated_at": "2026-12-15T04:25:09Z"
+  },
+  "karpathy/cryptos": {
+    "is_english": true,
+    "ai_summary_zh": "用于教育目的的纯 Python 从头开始​​零依赖实现比特币",
+    "translated_at": "2026-12-15T04:25:09Z"
+  },
+  "antfu/vue-starport": {
+    "is_english": true,
+    "ai_summary_zh": "🛰 跨路线共享组件并带有动画",
+    "translated_at": "2026-12-15T04:25:10Z"
+  },
+  "policy-gradient/grpo-zero": {
+    "is_english": true,
+    "ai_summary_zh": "从头开始实现 DeepSeek R1 的 GRPO 算法",
+    "translated_at": "2026-12-15T04:25:10Z"
+  },
+  "simonw/claude-code-transcripts": {
+    "is_english": true,
+    "ai_summary_zh": "用于发布 Claude Code 会议记录的工具",
+    "translated_at": "2026-12-15T04:25:10Z"
+  },
+  "karpathy/arxiv-sanity-lite": {
+    "is_english": true,
+    "ai_summary_zh": "arxiv-sanity lite：标记感兴趣的 arxiv 论文，在基于论文摘要的 tfidf 特征向量上使用 SVM，在漂亮的 UI 中获得类似论文的推荐。",
+    "translated_at": "2026-12-15T04:25:11Z"
+  },
+  "steipete/birdclaw": {
+    "is_english": true,
+    "ai_summary_zh": "存储您所有的推文，以便客服人员轻松抓取。",
+    "translated_at": "2026-12-15T04:25:11Z"
+  },
+  "sonyresearch/micro_diffusion": {
+    "is_english": true,
+    "ai_summary_zh": "我们关于大规模扩散模型的微预算训练工作的官方存储库。",
+    "translated_at": "2026-12-15T04:25:11Z"
+  },
+  "karpathy/reinforcejs": {
+    "is_english": true,
+    "ai_summary_zh": "JavaScript 中的强化学习代理（动态规划、时间差异、深度 Q 学习、随机/确定性策略梯度）",
+    "translated_at": "2026-12-15T04:25:11Z"
+  },
+  "antfu/reactivue": {
+    "is_english": true,
+    "ai_summary_zh": "🙊 在 React 组件中使用 Vue Composition API",
+    "translated_at": "2026-12-15T04:25:11Z"
+  },
+  "antfu/handle": {
+    "is_english": true,
+    "ai_summary_zh": "Wordle 的中文汉字变体 - 汉字 Wordle",
+    "translated_at": "2026-12-15T04:25:11Z"
+  },
+  "shoelace-style/webawesome": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Web Awesome（Font Awesome 的开源 Web 组件库）更好地构建。升级到专业版并更快地发布网站！",
+    "translated_at": "2026-12-15T04:25:12Z"
+  },
+  "sql-hkr/tiny8": {
+    "is_english": true,
+    "ai_summary_zh": "用 Python 编写的微型 CPU 模拟器",
+    "translated_at": "2026-12-15T04:25:12Z"
+  },
+  "rikiyat/lm_understand-logs": {
+    "is_english": true,
+    "ai_summary_zh": "博客文章“法学硕士可以理解和编写神经网络权重”中的完整实验日志",
+    "translated_at": "2026-12-15T04:25:12Z"
+  },
+  "simonw/showboat": {
+    "is_english": true,
+    "ai_summary_zh": "创建演示代理工作的可执行文档",
+    "translated_at": "2026-12-15T04:25:12Z"
+  },
+  "antfu/qrcode-toolkit": {
+    "is_english": true,
+    "ai_summary_zh": "安东尼的 QR 码工具包，用于 AI 生成 QR 码",
+    "translated_at": "2026-12-15T04:25:12Z"
+  },
+  "antfu/broz": {
+    "is_english": true,
+    "ai_summary_zh": "一个简单的无框架屏幕截图浏览器",
+    "translated_at": "2026-12-15T04:25:13Z"
+  },
+  "antfu/img-auto-parallax": {
+    "is_english": true,
+    "ai_summary_zh": "一个 <img> 嵌入式 WebComponent，可以在设备上使任何照片栩栩如生，具有深度和视差效果。",
+    "translated_at": "2026-12-15T04:25:13Z"
+  },
+  "antfu/antfu.me": {
+    "is_english": true,
+    "ai_summary_zh": "我的个人网站",
+    "translated_at": "2026-12-15T04:25:13Z"
+  },
+  "sindresorhus/css-extras": {
+    "is_english": true,
+    "ai_summary_zh": "使用新的 @function 规则的有用 CSS 自定义函数",
+    "translated_at": "2026-12-15T04:25:14Z"
+  },
+  "simonw/csvs-to-sqlite": {
+    "is_english": true,
+    "ai_summary_zh": "将 CSV 文件转换为 SQLite 数据库",
+    "translated_at": "2026-12-15T04:25:14Z"
+  },
+  "antfu/starter-ts": {
+    "is_english": true,
+    "ai_summary_zh": "TypeScript 库的入门模板",
+    "translated_at": "2026-12-15T04:25:14Z"
+  },
+  "simonw/claude-skills": {
+    "is_english": true,
+    "ai_summary_zh": "Claude的代码解释器环境中/mnt/skills的内容",
+    "translated_at": "2026-12-15T04:25:15Z"
+  },
+  "antfu/nuxt-mcp-dev": {
+    "is_english": true,
+    "ai_summary_zh": "MCP 服务器帮助模型更好地理解您的 Vite/Nuxt 应用程序。",
+    "translated_at": "2026-12-15T04:25:15Z"
+  },
+  "mvanhorn/agentcookie": {
+    "is_english": true,
+    "ai_summary_zh": "您的代理在 Mac 上运行，该 Mac 不是您的日常驱动程序。 agentcookie 使其会话与您实际浏览的 Mac 保持同步，持续通过 Tailscale 进行加密，因此 OpenClaw、Hermes 或任何其他代理运行时都可以通过身份验证唤醒。 macOS，点对点，没有云中间商。",
+    "translated_at": "2026-12-15T04:25:15Z"
+  },
+  "antfu/utils": {
+    "is_english": true,
+    "ai_summary_zh": "常见 JavaScript / TypeScript 实用程序的集合",
+    "translated_at": "2026-12-15T04:25:15Z"
+  },
+  "kirel/detexify": {
+    "is_english": true,
+    "ai_summary_zh": "Latex 符号分类器 Web 前端",
+    "translated_at": "2026-12-15T04:25:16Z"
+  },
+  "arjaythedev/twelve-dollar-server-challenge": {
+    "is_english": true,
+    "ai_summary_zh": "以任何语言在 SQLite 上实现一个小型 API；我们在 12 美元的服务器（1 个 vCPU，2 GB）上对其进行了基准测试",
+    "translated_at": "2026-12-15T04:25:16Z"
+  },
+  "antfu/live-draw": {
+    "is_english": true,
+    "ai_summary_zh": "一个工具可以让您在屏幕上实时绘图。",
+    "translated_at": "2026-12-15T04:25:16Z"
+  },
+  "simonw/research": {
+    "is_english": true,
+    "ai_summary_zh": "研究项目",
+    "translated_at": "2026-12-15T04:25:16Z"
+  },
+  "x18n-dev/x18n": {
+    "is_english": true,
+    "ai_summary_zh": "用于检查、查看和管理任何框架的 i18n 的通用工具包。",
+    "translated_at": "2026-12-15T04:25:17Z"
+  },
+  "simonw/rodney": {
+    "is_english": true,
+    "ai_summary_zh": "用于与网络交互的 CLI 工具",
+    "translated_at": "2026-12-15T04:25:17Z"
+  },
+  "antfu/iroiro": {
+    "is_english": true,
+    "ai_summary_zh": "CLI 中美丽的颜色查找",
+    "translated_at": "2026-12-15T04:25:17Z"
+  },
+  "steipete/trimmy": {
+    "is_english": true,
+    "ai_summary_zh": "“粘贴一次，运行一次。” — Trimmy 将您复制的多行 shell 片段展平，以便它们真正粘贴并运行。",
+    "translated_at": "2026-12-15T04:25:17Z"
+  },
+  "antfu/retypewriter": {
+    "is_english": true,
+    "ai_summary_zh": "轻松重播您的更改步骤。",
+    "translated_at": "2026-12-15T04:25:17Z"
+  },
+  "githubnext/chopin": {
+    "is_english": true,
+    "ai_summary_zh": "让我们一起制定丰富的计划",
+    "translated_at": "2026-12-15T04:25:17Z"
+  },
+  "goodstartlabs/ai_diplomacy": {
+    "is_english": true,
+    "ai_summary_zh": "前沿模特在玩棋盘游戏“外交”。",
+    "translated_at": "2026-12-15T04:25:18Z"
+  },
+  "antfu/vscode-theme-vitesse": {
+    "is_english": true,
+    "ai_summary_zh": "🏕 VS Code 的 Vitesse 主题",
+    "translated_at": "2026-12-15T04:25:18Z"
+  },
+  "antfu/vscode-smart-clicks": {
+    "is_english": true,
+    "ai_summary_zh": "双击 VS Code 进行智能选择。",
+    "translated_at": "2026-12-15T04:25:18Z"
+  },
+  "antfu/100": {
+    "is_english": true,
+    "ai_summary_zh": "我的 100 天探索设计、兼容性和新事物的项目。",
+    "translated_at": "2026-12-15T04:25:18Z"
+  },
+  "antfu/sd-webui-qrcode-toolkit": {
+    "is_english": true,
+    "ai_summary_zh": "安东尼用于稳定扩散 WebUI 的 QR 工具包",
+    "translated_at": "2026-12-15T04:25:18Z"
+  },
+  "sindresorhus/component-emitter": {
+    "is_english": true,
+    "ai_summary_zh": "简单的事件发射器",
+    "translated_at": "2026-12-15T04:25:19Z"
+  },
+  "steipete/sag": {
+    "is_english": true,
+    "ai_summary_zh": "类似于 macOS 的 say 命令，但使用现代的声音。",
+    "translated_at": "2026-12-15T04:25:19Z"
+  },
+  "hjanuschka/pi-multi-pass": {
+    "is_english": true,
+    "ai_summary_zh": "pi 的多订阅扩展 - 每个提供商使用多个 OAuth 帐户（Anthropic、Codex、Copilot、Gemini、Antigravity）",
+    "translated_at": "2026-12-15T04:25:19Z"
+  },
+  "elide-dev/elide": {
+    "is_english": true,
+    "ai_summary_zh": "🌐 快速的多语言运行时",
+    "translated_at": "2026-12-15T04:25:19Z"
+  },
+  "tinybrowser-dev/tinybrowser": {
+    "is_english": true,
+    "ai_summary_zh": "一个非常小的浏览器，您可以嵌入到任何地方。",
+    "translated_at": "2026-12-15T04:25:20Z"
+  },
+  "internlm/wildclawbench": {
+    "is_english": true,
+    "ai_summary_zh": "生产线中人工智能代理的野外基准。",
+    "translated_at": "2026-12-15T04:25:20Z"
+  },
+  "jimliu/claude-agent-kit": {
+    "is_english": true,
+    "ai_summary_zh": "围绕“@anthropic-ai/claude-agent-sdk”构建的实用程序、模式和示例。该工具包简化了会话管理、消息解析和即将推出的 UI 原语，以便您可以快速建立由 Claude 支持的代理。",
+    "translated_at": "2026-12-15T04:25:20Z"
+  },
+  "simonw/db-to-sqlite": {
+    "is_english": true,
+    "ai_summary_zh": "用于将表或查询从任何 SQL 数据库导出到 SQLite 文件的 CLI 工具",
+    "translated_at": "2026-12-15T04:25:20Z"
+  },
+  "simonw/llm-cmd": {
+    "is_english": true,
+    "ai_summary_zh": "使用 LLM 在 shell 中生成并执行命令",
+    "translated_at": "2026-12-15T04:25:20Z"
+  },
+  "simonw/llm-gemini": {
+    "is_english": true,
+    "ai_summary_zh": "用于访问 Google Gemini 系列模型的 LLM 插件",
+    "translated_at": "2026-12-15T04:25:21Z"
+  },
+  "wintertc55/iter-streams": {
+    "is_english": true,
+    "ai_summary_zh": "新的 Streams API 提案",
+    "translated_at": "2026-12-15T04:25:21Z"
+  },
+  "steipete/poltergeist": {
+    "is_english": true,
+    "ai_summary_zh": "让您的构建保持新鲜感的幽灵 - 适用于任何语言的通用热重载、文件观察器和构建自动化。",
+    "translated_at": "2026-12-15T04:25:21Z"
+  },
+  "steipete/steipete.me": {
+    "is_english": true,
+    "ai_summary_zh": "我的个人网站。",
+    "translated_at": "2026-12-15T04:25:22Z"
+  },
+  "simonw/simonw": {
+    "is_english": true,
+    "ai_summary_zh": "https://simonwillison.net/2020/Jul/10/self-updating-profile-readme/",
+    "translated_at": "2026-12-15T04:25:23Z"
+  },
+  "simonw/simonwillisonblog": {
+    "is_english": true,
+    "ai_summary_zh": "我的博客背后的源代码",
+    "translated_at": "2026-12-15T04:25:23Z"
+  },
+  "simonw/datasette-lite": {
+    "is_english": true,
+    "ai_summary_zh": "使用 WebAssembly 和 Pyodide 在浏览器中运行的数据集",
+    "translated_at": "2026-12-15T04:25:23Z"
+  },
+  "sindresorhus/fetch-extras": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Fetch 的有用实用程序",
+    "translated_at": "2026-12-15T04:25:23Z"
+  },
+  "simonw/ttok": {
+    "is_english": true,
+    "ai_summary_zh": "根据标记计算和截断文本",
+    "translated_at": "2026-12-15T04:25:23Z"
+  },
+  "simonw/llm-openrouter": {
+    "is_english": true,
+    "ai_summary_zh": "OpenRouter 托管模型的 LLM 插件",
+    "translated_at": "2026-12-15T04:25:23Z"
+  },
+  "antfu/sketch-svg-match": {
+    "is_english": true,
+    "ai_summary_zh": "SVG 图标的手绘草图和视觉相似度匹配引擎",
+    "translated_at": "2026-12-15T04:25:23Z"
+  },
+  "simonw/nicar-2025-scraping": {
+    "is_english": true,
+    "ai_summary_zh": "NICAR 2025 上的尖端网页抓取技术研讨会",
+    "translated_at": "2026-12-15T04:25:24Z"
+  },
+  "changjonathanc/flex-nano-vllm": {
+    "is_english": true,
+    "ai_summary_zh": "基于 FlexAttention 的最小 vllm 式推理引擎，用于快速 Gemma 2 推理。",
+    "translated_at": "2026-12-15T04:25:24Z"
+  },
+  "simonw/strip-tags": {
+    "is_english": true,
+    "ai_summary_zh": "用于从 HTML 中剥离标签的 CLI 工具",
+    "translated_at": "2026-12-15T04:25:25Z"
+  },
+  "jimliu/whisper-subtitles": {
+    "is_english": true,
+    "ai_summary_zh": "使用 OpenAI 的 Whisper 进行 Apple PodCast 转录",
+    "translated_at": "2026-12-15T04:25:25Z"
+  },
+  "simonw/csv-diff": {
+    "is_english": true,
+    "ai_summary_zh": "用于比较 CSV 和 JSON 文件的 Python CLI 工具和库",
+    "translated_at": "2026-12-15T04:25:25Z"
+  },
+  "quentin-anthony/nanompi": {
+    "is_english": true,
+    "ai_summary_zh": "用于原型设计或学习的简单 MPI 实现",
+    "translated_at": "2026-12-15T04:25:25Z"
+  },
+  "simonw/symbex": {
+    "is_english": true,
+    "ai_summary_zh": "查找指定符号的Python代码",
+    "translated_at": "2026-12-15T04:25:25Z"
+  },
+  "dbreunig/nesformer": {
+    "is_english": true,
+    "ai_summary_zh": "编译为库存 Qwen3.5 模型权重的 NES CPU",
+    "translated_at": "2026-12-15T04:25:25Z"
+  },
+  "steipete/demark": {
+    "is_english": true,
+    "ai_summary_zh": "HTML 输入。 MD 输出。眨眼快。这个小帮手可以咀嚼 HTML 并输出原始的 Markdown。再见<div>，你好##。",
+    "translated_at": "2026-12-15T04:25:26Z"
+  },
+  "prime-radiant-inc/evener": {
+    "is_english": true,
+    "ai_summary_zh": "编码代理：给它一个提示，它会在 OpenAI、Anthropic 和 Google 模型中使用本机工具调用来读取、写入、运行命令并循环搜索代码，直到工作完成。",
+    "translated_at": "2026-12-15T04:25:26Z"
+  },
+  "steipete/speaking": {
+    "is_english": true,
+    "ai_summary_zh": "Peter Steinberger 即将和过去的演讲活动 @steipete",
+    "translated_at": "2026-12-15T04:25:26Z"
+  },
+  "jimliu/science-skills": {
+    "is_english": true,
+    "ai_summary_zh": "此存储库包含提示、技能、代理和 MCP 服务器资产",
+    "translated_at": "2026-12-15T04:25:26Z"
+  },
+  "steipete/tmuxwatch": {
+    "is_english": true,
+    "ai_summary_zh": "用于观看 tmux 会话的简单 TUI",
+    "translated_at": "2026-12-15T04:25:26Z"
+  },
+  "jimliu/gpt-api": {
+    "is_english": true,
+    "ai_summary_zh": "为 GPT 构建 API",
+    "translated_at": "2026-12-15T04:25:27Z"
+  },
+  "steipete/sweet-cookie": {
+    "is_english": true,
+    "ai_summary_zh": "从浏览器中提取 cookie。打字稿。任何操作系统。",
+    "translated_at": "2026-12-15T04:25:27Z"
+  },
+  "made-in-common/forges": {
+    "is_english": true,
+    "ai_summary_zh": "每个锻造厂都有一个客户。",
+    "translated_at": "2026-12-15T04:25:27Z"
+  },
+  "lijigang/ljg-explain-concept": {
+    "is_english": true,
+    "ai_summary_zh": "克劳德码技能：8维概念解剖师。将任何概念解构为顿悟。",
+    "translated_at": "2026-12-15T04:25:28Z"
+  },
+  "steipete/sonoscli": {
+    "is_english": true,
+    "ai_summary_zh": "从您的终端控制 SONOS 扬声器。",
+    "translated_at": "2026-12-15T04:25:28Z"
+  },
+  "steipete/brabble": {
+    "is_english": true,
+    "ai_summary_zh": "《星际迷航》中的“嘿，电脑”。与您的代理人交谈。在触发命令后运行挂钩。在本地运行，因为太可怕了。",
+    "translated_at": "2026-12-15T04:25:28Z"
+  },
+  "muruhq/muru": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 WSGI 和 ASGI 应用程序的路由边缘、控制平面和 Python 运行时，具有零停机发布、流量管理和 Python 感知流程管理。",
+    "translated_at": "2026-12-15T04:25:28Z"
+  },
+  "steipete/sweetlink": {
+    "is_english": true,
+    "ai_summary_zh": "将您的代理连接到您的网络应用程序。像剧作家一样，但在您当前的选项卡中工作。关闭循环。",
+    "translated_at": "2026-12-15T04:25:28Z"
+  },
+  "glass-hq/gpui": {
+    "is_english": true,
+    "ai_summary_zh": "原生 Rust UI 框架，用于跨 macOS、iOS、Linux、Windows 和 Web 构建快速、跨平台的应用程序。",
+    "translated_at": "2026-12-15T04:25:29Z"
+  },
+  "jimliu/agent-translator": {
+    "is_english": true,
+    "ai_summary_zh": "一款由 AI 驱动的智能翻译 CLI 工具，具有交互式聊天界面。",
+    "translated_at": "2026-12-15T04:25:29Z"
+  },
+  "steipete/tautui": {
+    "is_english": true,
+    "ai_summary_zh": "pi-tui 的端口 - 一个简单但功能强大的 Swift tui。",
+    "translated_at": "2026-12-15T04:25:29Z"
+  },
+  "danielroe/unsight.dev": {
+    "is_english": true,
+    "ai_summary_zh": "检测相关存储库中重复的 GitHub 问题、关注领域等。",
+    "translated_at": "2026-12-15T04:25:30Z"
+  },
+  "steipete/camsnap": {
+    "is_english": true,
+    "ai_summary_zh": "用于捕获快照、短片并针对 RTSP/ONVIF 运行运动检测的 CLI",
+    "translated_at": "2026-12-15T04:25:30Z"
+  },
+  "antfu/gpu-icons-search": {
+    "is_english": true,
+    "ai_summary_zh": "用于预测搜索查询的相关图标词的微型 WebGPU 模型",
+    "translated_at": "2026-12-15T04:25:30Z"
+  },
+  "jimliu/decode-codex": {
+    "is_english": true,
+    "ai_summary_zh": "对 Codex 应用程序代码进行反混淆",
+    "translated_at": "2026-12-15T04:25:31Z"
+  },
+  "steipete/gifgrep": {
+    "is_english": true,
+    "ai_summary_zh": "查找 GIF。坚持着陆。",
+    "translated_at": "2026-12-15T04:25:31Z"
+  },
+  "steipete/homebrew-tap": {
+    "is_english": true,
+    "ai_summary_zh": "用于 steipete 工具的自制龙头",
+    "translated_at": "2026-12-15T04:25:31Z"
+  },
+  "githubnext/ace": {
+    "is_english": true,
+    "ai_summary_zh": "用于与您的团队在本地构建软件的工具。",
+    "translated_at": "2026-12-15T04:25:31Z"
+  },
+  "prime-radiant-inc/toolsmith": {
+    "is_english": true,
+    "ai_summary_zh": "阻止编码代理编写一次性帮助程序脚本：工具匠子代理构建并编录可重用工具",
+    "translated_at": "2026-12-15T04:25:31Z"
+  },
+  "steipete/elevenlabskit": {
+    "is_english": true,
+    "ai_summary_zh": "用于传输 ElevenLabs Voices 的 Swift SDK",
+    "translated_at": "2026-12-15T04:25:32Z"
+  },
+  "chetaslua/pelican-ride": {
+    "is_english": true,
+    "ai_summary_zh": "pelican.ride —— 100% 纯代码、零资产、纯 ASCII 3D SDF raymarched 鹈鹕骑在自行车上，在单个 <pre> 中渲染",
+    "translated_at": "2026-12-15T04:25:33Z"
+  },
+  "joeseesun/defuddle-skill": {
+    "is_english": true,
+    "ai_summary_zh": "Claude defuddle 代码技巧 - 从网页中提取干净的文章内容",
+    "translated_at": "2026-12-15T04:25:33Z"
+  },
+  "steipete/eightctl": {
+    "is_english": true,
+    "ai_summary_zh": "八个 Sleep cli 用于获取数据并控制您的 pod。",
+    "translated_at": "2026-12-15T04:25:33Z"
+  },
+  "steipete/vox": {
+    "is_english": true,
+    "ai_summary_zh": "让您的代理拨打电话",
+    "translated_at": "2026-12-15T04:25:33Z"
+  },
+  "lijigang/100-questions-about-orgmode": {
+    "is_english": true,
+    "ai_summary_zh": "这都是关于 *orgmode* 的！",
+    "translated_at": "2026-12-15T04:25:33Z"
+  },
+  "sindresorhus/component-type": {
+    "is_english": true,
+    "ai_summary_zh": "类型断言又名较少破坏的“typeof”",
+    "translated_at": "2026-12-15T04:25:33Z"
+  },
+  "nicosuave/comradex": {
+    "is_english": true,
+    "ai_summary_zh": "使用具有多个帐户的 Claude + Codex 和 Codex CLI + App 内的 Claude + Antigravity 的网关",
+    "translated_at": "2026-12-15T04:25:33Z"
+  },
+  "sindresorhus/parse-sse": {
+    "is_english": true,
+    "ai_summary_zh": "从响应中解析服务器发送的事件 (SSE)",
+    "translated_at": "2026-12-15T04:25:34Z"
+  },
+  "choochmeque/tauri-plugin-notifications": {
+    "is_english": true,
+    "ai_summary_zh": "Tauri v2 插件，用于在桌面和移动平台上发送通知，支持系统通知以及通过 FCM 和 APN 进行推送传递。",
+    "translated_at": "2026-12-15T04:25:34Z"
+  },
+  "sindresorhus/dsstore": {
+    "is_english": true,
+    "ai_summary_zh": "从 Swift 解析并写入 macOS .DS_Store 文件",
+    "translated_at": "2026-12-15T04:25:35Z"
+  },
+  "jimliu/twitter-virtual-scroller": {
+    "is_english": true,
+    "ai_summary_zh": "Twitter的无限滚动组件VirtualScroller",
+    "translated_at": "2026-12-15T04:25:35Z"
+  },
+  "sindresorhus/chunk-data": {
+    "is_english": true,
+    "ai_summary_zh": "将缓冲区和流分割成更小的块",
+    "translated_at": "2026-12-15T04:25:35Z"
+  },
+  "jimliu/recoil-paint": {
+    "is_english": true,
+    "ai_summary_zh": "错过的recoiljs 演示项目",
+    "translated_at": "2026-12-15T04:25:35Z"
+  },
+  "sindresorhus/reveal-file": {
+    "is_english": true,
+    "ai_summary_zh": "在系统文件管理器（Finder、资源管理器等）中显示文件",
+    "translated_at": "2026-12-15T04:25:35Z"
+  },
+  "lijigang/emacs.d": {
+    "is_english": true,
+    "ai_summary_zh": "带有 doom 的个人 emacs 配置，特别是对于 Orgmode 使用。",
+    "translated_at": "2026-12-15T04:25:35Z"
+  },
+  "liangmiqwq/oxlint-flat-config": {
+    "is_english": true,
+    "ai_summary_zh": "从 ESLint 风格的平面配置数组组成 Oxlint 配置。",
+    "translated_at": "2026-12-15T04:25:36Z"
+  },
+  "sindresorhus/unlimited-timeout": {
+    "is_english": true,
+    "ai_summary_zh": "setTimeout 和 setInterval 适用于超过 24.8 天的延迟",
+    "translated_at": "2026-12-15T04:25:36Z"
+  },
+  "jimliu/angular-markdown-editor": {
+    "is_english": true,
+    "ai_summary_zh": "使用 AngularJS 的 Markdown 编辑器。",
+    "translated_at": "2026-12-15T04:25:36Z"
+  },
+  "simple-color-palette/rust-package": {
+    "is_english": true,
+    "ai_summary_zh": "简单调色板格式的 Rust 实现——用于定义调色板的最小的基于 JSON 的文件格式",
+    "translated_at": "2026-12-15T04:25:36Z"
+  },
+  "sindresorhus/non-error": {
+    "is_english": true,
+    "ai_summary_zh": "用于包装非错误值的错误子类",
+    "translated_at": "2026-12-15T04:25:36Z"
+  },
+  "jimliu/neuron-explainer-paper": {
+    "is_english": true,
+    "ai_summary_zh": "https://openaipublic.blob.core.windows.net/neuron-explainer/paper/index.html",
+    "translated_at": "2026-12-15T04:25:36Z"
+  },
+  "neuveai/neuve": {
+    "is_english": true,
+    "ai_summary_zh": "大型代码更改从未感觉如此之小",
+    "translated_at": "2026-12-15T04:25:37Z"
+  },
+  "made-in-common/diglot": {
+    "is_english": true,
+    "ai_summary_zh": "Markdown 文档的段级、人工优先翻译",
+    "translated_at": "2026-12-15T04:25:37Z"
+  },
+  "sindresorhus/gifkit": {
+    "is_english": true,
+    "ai_summary_zh": "编码、解码和渲染 GIF 文件",
+    "translated_at": "2026-12-15T04:25:37Z"
+  },
+  "jimliu/express-seed": {
+    "is_english": true,
+    "ai_summary_zh": "使用nodejs + express + handlerbars + sass + Bower + grunt + mysql 的空网站。",
+    "translated_at": "2026-12-15T04:25:38Z"
+  },
+  "sindresorhus/byte-counter": {
+    "is_english": true,
+    "ai_summary_zh": "计算通过流的字节数",
+    "translated_at": "2026-12-15T04:25:38Z"
+  },
+  "sindresorhus/is-filesystem-case-sensitive": {
+    "is_english": true,
+    "ai_summary_zh": "检测支持路径的文件系统是否区分大小写",
+    "translated_at": "2026-12-15T04:25:38Z"
+  },
+  "sweetsophia/openclaw-pixel-agents": {
+    "is_english": true,
+    "ai_summary_zh": "OpenClaw 代理的像素艺术办公室仪表板 — 观看您的 AI 代理在可爱的像素办公室中工作",
+    "translated_at": "2026-12-15T04:25:38Z"
+  },
+  "unocss/inspector": {
+    "is_english": true,
+    "ai_summary_zh": "UnoCSS 的交互式动态检查元素",
+    "translated_at": "2026-12-15T04:25:38Z"
+  },
+  "markerikson/diffloupe": {
+    "is_english": true,
+    "ai_summary_zh": "在合并之前了解差异",
+    "translated_at": "2026-12-15T04:25:38Z"
+  },
+  "sindresorhus/url-extras": {
+    "is_english": true,
+    "ai_summary_zh": "Node.js 的一些 URL 实用程序的浏览器兼容实现",
+    "translated_at": "2026-12-15T04:25:39Z"
+  },
+  "alchaincyf/huashu-slide-codex": {
+    "is_english": true,
+    "ai_summary_zh": "Codex独有的AI视觉素材制作技能——幻灯片+微信封面+Bilibili/YouTube缩略图，由内置image_gen提供支持（无API费用）",
+    "translated_at": "2026-12-15T04:25:39Z"
+  },
+  "lijigang/copy-notes": {
+    "is_english": true,
+    "ai_summary_zh": "在 macOS 上的任意位置复制文本 → 自动将其附加到单个 Apple Notes 笔记中。一个小面包/TypeScript 启动的剪贴板代理。",
+    "translated_at": "2026-12-15T04:25:40Z"
+  },
+  "jimliu/bbcode-to-react": {
+    "is_english": true,
+    "ai_summary_zh": "用于将原始 BBCode 转换为 React 元素的实用程序。",
+    "translated_at": "2026-12-15T04:25:40Z"
+  },
+  "spereless/pocket": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 OpenClaw 的袖珍语音伴侣 — ESP32-S3 AMOLED + Mac 桥 + xAI Realtime",
+    "translated_at": "2026-12-15T04:25:40Z"
+  },
+  "standard-servers/proposals": {
+    "is_english": true,
+    "ai_summary_zh": "关于基于 Fetch API 构建的与框架无关的 JavaScript 服务器的提案",
+    "translated_at": "2026-12-15T04:25:40Z"
+  },
+  "authzed/spiceclaw": {
+    "is_english": true,
+    "ai_summary_zh": "OpenClaw 代理的细粒度权限",
+    "translated_at": "2026-12-15T04:25:40Z"
+  },
+  "markerikson/forgesight": {
+    "is_english": true,
+    "ai_summary_zh": "更智能的 GitHub 通知收件箱，可减少机器人和 rebase 噪音，并解释关键存储库中的活动",
+    "translated_at": "2026-12-15T04:25:41Z"
+  },
+  "joeseesun/opencli-plugin-suno": {
+    "is_english": true,
+    "ai_summary_zh": "用于 Suno AI 音乐生成的 OpenCLI 插件",
+    "translated_at": "2026-12-15T04:25:41Z"
+  },
+  "jimliu/redux-demo": {
+    "is_english": true,
+    "ai_summary_zh": "一个 Redux 演示",
+    "translated_at": "2026-12-15T04:25:41Z"
+  },
+  "nick2bad4u/eslint-plugin-typefest": {
+    "is_english": true,
+    "ai_summary_zh": "ESLint 插件专注于鼓励一致使用“type-fest”和“ts-extras”",
+    "translated_at": "2026-12-15T04:25:41Z"
+  },
+  "joeseesun/qiaomu-skills": {
+    "is_english": true,
+    "ai_summary_zh": "Qiaomu Skills Collection - 一套精选的 19 项人工智能技能，用于内容创建、研究、设计和生产力。当用户询问“qiaom”时使用",
+    "translated_at": "2026-12-15T04:25:41Z"
+  },
+  "alchaincyf/huashu-slide-doubao": {
+    "is_english": true,
+    "ai_summary_zh": "豆宝独有的AI视觉素材制作技能——幻灯片+微信封面+Bilibili/YouTube缩略图，内置image_gen Seedream 5.0（无API费用）",
+    "translated_at": "2026-12-15T04:25:41Z"
+  },
+  "asg017/dbshare.town": {
+    "is_english": true,
+    "ai_summary_zh": "用于与他人共享数据库的 ATProto 站点",
+    "translated_at": "2026-12-15T04:25:41Z"
+  },
+  "kvoon3/x18n.nvim": {
+    "is_english": true,
+    "ai_summary_zh": "Neovim 的 x18n 语言服务器集成 — 内联翻译、使用报告、值搜索 (https://x18n.dev)",
+    "translated_at": "2026-12-15T04:25:42Z"
+  },
+  "simple-color-palette/simplecolorpaletteswift": {
+    "is_english": true,
+    "ai_summary_zh": "简单调色板格式的 Swift 实现",
+    "translated_at": "2026-12-15T04:25:42Z"
+  },
+  "joeseesun/qiaomu-tiny-gif": {
+    "is_english": true,
+    "ai_summary_zh": "在大小预算（默认 5MB）内压缩任何 GIF，而不会破坏视觉质量：合并长期停留/静态帧，删除冗余的近静态帧",
+    "translated_at": "2026-12-15T04:25:43Z"
+  },
+  "joeseesun/qiaomu-english-learn": {
+    "is_english": true,
+    "ai_summary_zh": "巧木英语学习浏览器扩展，用于翻译辅助词汇学习",
+    "translated_at": "2026-12-15T04:25:43Z"
+  },
+  "joeseesun/reading-mode": {
+    "is_english": true,
+    "ai_summary_zh": "智能阅读模式浏览器扩展，具有智能内容检测和特定于站点的优化",
+    "translated_at": "2026-12-15T04:25:43Z"
+  },
+  "joeseesun/qiaomu-poster": {
+    "is_english": true,
+    "ai_summary_zh": "来自 URL、简介和徽标的商业活动海报。品牌主导的布局、可编辑的排版、经过验证的二维码和 18 个真实案例。",
+    "translated_at": "2026-12-15T04:25:44Z"
+  },
+  "menufactory43/panache": {
+    "is_english": true,
+    "ai_summary_zh": "Panache — RTS Belle Époque pour mobile（改编自Battle Drones）",
+    "translated_at": "2026-12-15T04:25:44Z"
+  },
+  "jimliu/apppngdecoder": {
+    "is_english": true,
+    "ai_summary_zh": "解码iPhone png文件",
+    "translated_at": "2026-12-15T04:25:44Z"
+  },
+  "lijigang/org-export-png": {
+    "is_english": true,
+    "ai_summary_zh": "将 Org 模式区域导出为排版精美的 PNG 卡 — 中文排版、KingHwa 字体、移动纵向布局",
+    "translated_at": "2026-12-15T04:25:44Z"
+  },
+  "jimliu/perch": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 macOS 的非官方𝕏 客户端应用程序",
+    "translated_at": "2026-12-15T04:25:44Z"
+  },
+  "jimliu/auto-link": {
+    "is_english": true,
+    "ai_summary_zh": "将文本中的 URL 替换为 HTML 链接，忽略 href/pre 标记中的 URL。",
+    "translated_at": "2026-12-15T04:25:44Z"
+  },
+  "jimliu/fetchog": {
+    "is_english": true,
+    "ai_summary_zh": "用于获取给定 URL 的节点 npm，返回其标题、描述、图像。",
+    "translated_at": "2026-12-15T04:25:45Z"
+  },
+  "joeseesun/qiaomu-cover-design-dsh": {
+    "is_english": true,
+    "ai_summary_zh": "DeepSeek Harness 的原创乔木封面画布、模板、版式和 AI 设计",
+    "translated_at": "2026-12-15T04:25:45Z"
+  },
+  "joeseesun/qiaomu-article-team": {
+    "is_english": true,
+    "ai_summary_zh": "创建和编排多角色人工智能文章团队，将链接或源材料转化为具有评论、增长选项的高质量乔木式文章",
+    "translated_at": "2026-12-15T04:25:46Z"
+  },
+  "jimliu/atom-state": {
+    "is_english": true,
+    "ai_summary_zh": "React 的状态管理库",
+    "translated_at": "2026-12-15T04:25:46Z"
+  },
+  "jimliu/angular-ui-gridster": {
+    "is_english": true,
+    "ai_summary_zh": "Angular Gridster.js 指令",
+    "translated_at": "2026-12-15T04:25:46Z"
+  },
+  "joeseesun/qiaomu-mac-software": {
+    "is_english": true,
+    "ai_summary_zh": "将您安装的 Mac 应用程序和壁纸变成可共享的推荐海报",
+    "translated_at": "2026-12-15T04:25:46Z"
+  },
+  "jimliu/electron-boilerplate-react": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Electron、React、Gulp、Less 开始创建电子应用程序的样板。",
+    "translated_at": "2026-12-15T04:25:46Z"
+  },
+  "kraxen72/genanki-web": {
+    "is_english": true,
+    "ai_summary_zh": "法学硕士以 TOML 形式编写笔记，genanki web 对其进行验证并在本地构建套牌。",
+    "translated_at": "2026-12-15T04:25:46Z"
+  },
+  "joeseesun/qiaomu-software": {
+    "is_english": true,
+    "ai_summary_zh": "分享精心策划的 Mac 应用海报并从真实工作流程中发现软件",
+    "translated_at": "2026-12-15T04:25:47Z"
+  },
+  "joeseesun/qiaomu-audio": {
+    "is_english": true,
+    "ai_summary_zh": "大声朗读 Obsidian 笔记并通过系统、本地和云服务听写语音。",
+    "translated_at": "2026-12-15T04:25:47Z"
+  },
+  "joeseesun/qiaomu-dsh-dev": {
+    "is_english": true,
+    "ai_summary_zh": "开发、调试、审查、测试、安装和发布持久性 DeepSeek Harness (DSH) Cordis 插件和捆绑包。用于主机服务/工具、客户端插槽/面板、远程桥接、本机对话、插件数据、包/配置文件集成、构建失败、UI 回归和实时主机验证。",
+    "translated_at": "2026-12-15T04:25:47Z"
+  },
+  "joeseesun/codex-claude-danger-launcher": {
+    "is_english": true,
+    "ai_summary_zh": "安装或管理 shell 快捷方式，因此输入“codex”或“claude”会自动启动危险/无权限模式。当用户想要重新使用时使用",
+    "translated_at": "2026-12-15T04:25:48Z"
+  },
+  "joeseesun/makemyday": {
+    "is_english": true,
+    "ai_summary_zh": "MakeMyDay - 使用 Tauri 2.0 + React + TailwindCSS v4 + SQLite 构建的以今天为中心的习惯跟踪器",
+    "translated_at": "2026-12-15T04:25:48Z"
+  },
+  "joeseesun/script_for_monkey": {
+    "is_english": true,
+    "ai_summary_zh": "猴子翻译脚本",
+    "translated_at": "2026-12-15T04:25:48Z"
+  },
+  "lijigang/org-minimal-html-theme": {
+    "is_english": true,
+    "ai_summary_zh": "将 orgmode 导出为 html 的最小样式主题",
+    "translated_at": "2026-12-15T04:25:48Z"
+  },
+  "jimliu/reactree": {
+    "is_english": true,
+    "ai_summary_zh": "React 树视图组件",
+    "translated_at": "2026-12-15T04:25:48Z"
+  },
+  "joeseesun/sip-website": {
+    "is_english": true,
+    "ai_summary_zh": "Sip (细品) 官方双语网站 — sip.qiaomu.ai (瑞士国际印刷风格)",
+    "translated_at": "2026-12-15T04:25:48Z"
+  },
+  "joeseesun/rockshot-linux": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 Linux（X11 和 Wayland）的屏幕截图、SkiaSharp 注释、离线 OCR、Bob 式翻译和剪贴板库",
+    "translated_at": "2026-12-15T04:25:48Z"
+  },
+  "joeseesun/elon-musk-archive": {
+    "is_english": true,
+    "ai_summary_zh": "当用户询问埃隆·马斯克的公开采访、演讲、产品发布、文字记录、确切引述、一段时间内的观点时，应该使用此技能",
+    "translated_at": "2026-12-15T04:25:49Z"
+  },
+  "joeseesun/qiaomu-drama-generator": {
+    "is_english": true,
+    "ai_summary_zh": "乔木中国立式短剧生成技巧",
+    "translated_at": "2026-12-15T04:25:49Z"
+  },
+  "joeseesun/qiaomu-opencli": {
+    "is_english": true,
+    "ai_summary_zh": "在运行 OpenCLI 命令与网站（Bilibili、Twitter、Reddit、小红书等）、桌面应用程序（Cursor、Notion、Claude）或",
+    "translated_at": "2026-12-15T04:25:49Z"
+  },
+  "alchaincyf/cat-photo-admin-boundaries": {
+    "is_english": true,
+    "ai_summary_zh": "来自OpenStreetMap、ODbL的离线管理边界数据（中国省份/城市+世界国家）",
+    "translated_at": "2026-12-15T04:25:49Z"
+  },
+  "joeseesun/qiaomu-audio-dsh": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 DeepSeek Harness 的原创乔木音频 UI、语音、听写和媒体导出",
+    "translated_at": "2026-12-15T04:25:49Z"
+  },
+  "joeseesun/qiaomu-agent-dsh": {
+    "is_english": true,
+    "ai_summary_zh": "正在进行中的工作：原始 Qiaomu Agent UI 和完整功能迁移到 DeepSeek Harness",
+    "translated_at": "2026-12-15T04:25:49Z"
+  },
+  "joeseesun/mcp-greeting-demo": {
+    "is_english": true,
+    "ai_summary_zh": "MCP 问候协议的演示存储库",
+    "translated_at": "2026-12-15T04:25:51Z"
+  },
+  "joeseesun/homebrew-tap": {
+    "is_english": true,
+    "ai_summary_zh": "适用于乔木 macOS 桌面应用程序的官方 Homebrew Tap（Rockshot、SubCast、Capwise、Joka、Podbay、Jot、乔木 Kindle Helper）",
+    "translated_at": "2026-12-15T04:25:51Z"
+  },
+  "joeseesun/qiaomu-happywan-prompt": {
+    "is_english": true,
+    "ai_summary_zh": "专门为 HappyWan 编写、逆向工程、优化和审核专业视频生成提示（包括 2-45 秒单镜头长镜头、多角度摄像机编排、最多 50 个图像的全方位参考、原生音频/拟音方向和内容审核安全重写）。使用时使用",
+    "translated_at": "2026-12-15T04:25:51Z"
+  },
+  "jimliu/open-artifact-update-drill-20261125-a1cd84": {
+    "is_english": true,
+    "ai_summary_zh": "隔离的 Open Artifact 签名的 macOS 更新程序验证装置",
+    "translated_at": "2026-12-15T04:25:51Z"
+  },
+  "jimliu/homebrew-tap": {
+    "is_english": true,
+    "ai_summary_zh": "BaoCut 的官方自制水龙头",
+    "translated_at": "2026-12-15T04:25:51Z"
+  },
+  "joeseesun/qiaomu-video-composer": {
+    "is_english": true,
+    "ai_summary_zh": "音频驱动的专业视频作曲家。使用units.json格式、ListenHub基于字幕的计时从文章内容创建知识视频，它们",
+    "translated_at": "2026-12-15T04:25:51Z"
+  },
+  "joeseesun/qiaomu-content-interpreter": {
+    "is_english": true,
+    "ai_summary_zh": "使用 TWO-PASS 细化以乔木的对话风格转换内容。第1遍：用乔木风格重写。 Pass 2：与原始版本比较，supp",
+    "translated_at": "2026-12-15T04:25:51Z"
+  },
+  "joeseesun/qiaomu-writer": {
+    "is_english": true,
+    "ai_summary_zh": "网络搜索、乔木写作风格和人工智能生成图像的内容创作技巧。当用户请求撰写具有特定风格的文章时使用",
+    "translated_at": "2026-12-15T04:25:51Z"
   }
 }

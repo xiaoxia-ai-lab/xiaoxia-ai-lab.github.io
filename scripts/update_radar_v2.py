@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import datetime as dt
 import json
 import os
@@ -247,6 +248,57 @@ def apply_cache(item: dict, cache: dict) -> dict:
     return item
 
 
+def translate_en_to_zh(text: str, opener) -> str:
+    text = (text or "").strip()
+    if not text:
+        return ""
+    qs = urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "zh-CN", "dt": "t", "q": text[:600]})
+    url = f"https://translate.googleapis.com/translate_a/single?{qs}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with opener.open(req, timeout=12) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            if isinstance(data, list) and data and isinstance(data[0], list):
+                parts = [seg[0] for seg in data[0] if isinstance(seg, list) and seg and seg[0]]
+                return "".join(parts).strip()
+    except Exception:
+        return ""
+    return ""
+
+
+def translate_missing_english(items: list[dict], cache: dict, opener) -> int:
+    targets = [
+        it for it in items
+        if it.get("is_english") and not it.get("ai_summary_zh") and (it.get("desc") or it.get("lead"))
+    ]
+    if not targets:
+        return 0
+
+    def _job(it: dict) -> tuple[str, str]:
+        src = (it.get("desc") or it.get("lead") or "").strip()
+        zh = translate_en_to_zh(src, opener)
+        return it["full_name"], zh
+
+    translated = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        for fn, zh in ex.map(_job, targets):
+            if zh:
+                translated += 1
+                entry = cache.setdefault(fn, {"is_english": True})
+                if not entry.get("ai_summary_zh"):
+                    entry["ai_summary_zh"] = zh
+                    entry["translated_at"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    if translated > 0:
+        for it in items:
+            if not it.get("ai_summary_zh"):
+                en = cache.get(it["full_name"])
+                if en and en.get("ai_summary_zh"):
+                    it["ai_summary_zh"] = en["ai_summary_zh"]
+        CACHE_PATH.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return translated
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--unlock-daily", action="store_true", help="Unlock 1 new curator from queue if not yet unlocked today")
@@ -371,13 +423,16 @@ def main():
                         cnt += 1
                 print(f"[info] Refreshed {cnt} repos for blogger {c['name']}")
 
-    # 4) Apply enrichment cache & clean up empty curators
+    # 4) Apply enrichment cache & auto-translate any missing English summaries into Chinese
     final_items = []
     for it in by_full.values():
         apply_cache(it, cache)
         if not it["curators"]:
             it["curators"] = [it["author_label"] or it["owner"]]
         final_items.append(it)
+
+    newly_translated = translate_missing_english(final_items, cache, opener)
+    print(f"[info] Auto-translated {newly_translated} English repos into Chinese")
 
     final_items.sort(key=lambda x: (x.get("stars", 0), x.get("pushed", "")), reverse=True)
 

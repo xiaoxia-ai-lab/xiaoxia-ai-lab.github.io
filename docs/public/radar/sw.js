@@ -1,4 +1,4 @@
-const CACHE_NAME = 'picksource-radar-v8';
+const CACHE_NAME = 'picksource-radar-v9';
 const ASSETS = [
   '/radar/',
   '/radar/index.html',

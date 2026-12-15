@@ -862,7 +862,7 @@
 
     function cardPain(item) {
       if (item.pain_point) return item.pain_point;
-      if (item.ai_summary_zh && item.lead && item.lead !== item.ai_summary_zh) return item.lead;
+      if (!item.is_english && item.ai_summary_zh && item.lead && item.lead !== item.ai_summary_zh) return item.lead;
       return '';
     }
 
