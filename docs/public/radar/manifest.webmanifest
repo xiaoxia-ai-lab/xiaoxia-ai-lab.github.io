@@ -1,12 +1,12 @@
 {
-  "name": "灵感雷达 · GitHub 项目卡片库",
-  "short_name": "灵感雷达",
-  "description": "在手机上快速浏览与检索精选 GitHub 项目功能，激发产品与技术灵感。",
+  "name": "拾源 · 开源灵感刊物",
+  "short_name": "拾源",
+  "description": "每天轻拾 5 颗开源灵感，做时间的朋友。",
   "start_url": "/radar/",
   "scope": "/radar/",
   "display": "standalone",
-  "background_color": "#F7F6F2",
-  "theme_color": "#F7F6F2",
+  "background_color": "#F5F2EB",
+  "theme_color": "#F5F2EB",
   "orientation": "portrait",
   "icons": [
     {

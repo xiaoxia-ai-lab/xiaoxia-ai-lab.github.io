@@ -1,0 +1,32 @@
+{
+  "last_unlock_date": "2026-12-14",
+  "active_curators": [
+    { "id": "trending", "name": "开源活水", "bio": "", "kind": "trending", "live": true },
+    { "id": "karpathy", "name": "Karpathy", "bio": "AI 底层原理、极简教学与硬核研究", "kind": "geek" },
+    { "id": "simonw", "name": "Simon Willison", "bio": "AI 工具链、本地数据与微型工程风向标", "kind": "geek" },
+    { "id": "antfu", "name": "Anthony Fu", "bio": "前端工程、交互微工具与极简设计美学", "kind": "geek" },
+    { "id": "sindresorhus", "name": "Sindre Sorhus", "bio": "极致微型效率工具与 macOS 小工具之王", "kind": "geek" },
+    { "id": "steipete", "name": "Peter Steinberger", "bio": "Mac/iOS 独立开发与 Agent 工具实践者", "kind": "geek" },
+    { "id": "joeseesun", "name": "向阳乔木", "bio": "AI 实践、阅读产品与独立出海灵感", "kind": "blogger" },
+    { "id": "lijigang", "name": "李继刚", "bio": "深度提示词、思维模型与视觉卡片", "kind": "blogger" },
+    { "id": "JimLiu", "name": "宝玉", "bio": "内容翻译、配图与自媒体自动化工作流", "kind": "blogger" },
+    { "id": "alchaincyf", "name": "花叔", "bio": "独立开发产品化与 AI 应用落地", "kind": "blogger" }
+  ],
+  "queue": [
+    { "id": "shadcn", "name": "shadcn", "bio": "现代界面组件审美与设计系统标杆", "kind": "geek" },
+    { "id": "ggerganov", "name": "Georgi Gerganov", "bio": "llama.cpp 与端侧本地大模型推理先锋", "kind": "geek" },
+    { "id": "danielmiessler", "name": "Daniel Miessler", "bio": "Fabric 框架、AI 个人工作流与思维模式", "kind": "geek" },
+    { "id": "rauchg", "name": "Guillermo Rauch", "bio": "Vercel 创始人，Web 与 AI 交互前沿", "kind": "geek" },
+    { "id": "rasbt", "name": "Sebastian Raschka", "bio": "从零手写大模型与最清晰 AI 工程教材", "kind": "geek" },
+    { "id": "mitchellh", "name": "Mitchell Hashimoto", "bio": "Ghostty 终端与极致工程品味代表", "kind": "geek" },
+    { "id": "hamelsmu", "name": "Hamel Husain", "bio": "AI 评测体系（Evals）与 Agent 工程实战", "kind": "geek" },
+    { "id": "swyx", "name": "swyx", "bio": "AI Engineer 生态观察与学习方法论", "kind": "geek" },
+    { "id": "charliermarsh", "name": "Charlie Marsh", "bio": "Ruff / uv 极速开发者工具链缔造者", "kind": "geek" },
+    { "id": "tiangolo", "name": "Sebastián Ramírez", "bio": "FastAPI 与极致开发者体验设计者", "kind": "geek" },
+    { "id": "jlowin", "name": "Jeremiah Lowin", "bio": "FastMCP 与 Agent 工具协议生态实践者", "kind": "geek" },
+    { "id": "jxnl", "name": "Jason Liu", "bio": "结构化输出 Instructor 与实用 AI 工程", "kind": "geek" },
+    { "id": "mrdoob", "name": "Ricardo Cabello", "bio": "Three.js 之父，Web 3D 与创意图形艺术", "kind": "geek" },
+    { "id": "fchollet", "name": "François Chollet", "bio": "Keras 创始人与 ARC 通用智能推理研究", "kind": "geek" },
+    { "id": "leeerob", "name": "Lee Robinson", "bio": "全栈产品架构与现代前端开发实践", "kind": "geek" }
+  ]
+}

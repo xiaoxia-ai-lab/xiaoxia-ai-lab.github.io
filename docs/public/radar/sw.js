@@ -1,4 +1,4 @@
-const CACHE_NAME = 'repo-radar-v7';
+const CACHE_NAME = 'picksource-radar-v8';
 const ASSETS = [
   '/radar/',
   '/radar/index.html',
@@ -22,8 +22,6 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-// Network-first for HTML & JSON so standalone iOS PWA always gets fresh updates when online,
-// falling back to cache seamlessly when offline.
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);

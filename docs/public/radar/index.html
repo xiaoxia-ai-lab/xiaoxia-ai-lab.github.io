@@ -3,1629 +3,1476 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="灵感雷达" />
-  <meta name="theme-color" content="#F7F6F2" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)" />
-  <meta name="robots" content="noindex, nofollow" />
-  <title>灵感雷达 · GitHub 项目卡片库</title>
+  <meta name="apple-mobile-web-app-title" content="拾源" />
+  <meta name="theme-color" content="#F5F2EB" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)" />
   <link rel="manifest" href="/radar/manifest.webmanifest" />
   <link rel="apple-touch-icon" href="/radar/icon-192.png" />
+  <title>拾源</title>
   <style>
     :root {
-      --bg: #F7F6F2;
-      --surface: #FFFFFF;
-      --surface-muted: #EFECE6;
-      --text: #1B1C1E;
-      --text-secondary: #585B62;
-      --text-tertiary: #8B8E95;
-      --border: rgba(27, 28, 30, 0.08);
-      --accent: #2F5BEA;
-      --accent-soft: rgba(47, 91, 234, 0.10);
-      --amber: #C4750D;
-      --amber-soft: rgba(196, 117, 13, 0.12);
-      --green: #1B8754;
-      --green-soft: rgba(27, 135, 84, 0.11);
-      --rose: #D94162;
-      --rose-soft: rgba(217, 65, 98, 0.11);
-      --shadow: 0 2px 10px rgba(20, 22, 26, 0.04);
-      --radius: 16px;
+      --bg: #F5F2EB;
+      --card: #FCFBF8;
+      --ink: #1F1E1C;
+      --ink-2: #57534E;
+      --ink-3: #8C867E;
+      --hairline: rgba(31, 30, 28, 0.085);
+      --accent: #235347;
+      --accent-soft: rgba(35, 83, 71, 0.09);
+      --terra: #B85C38;
+      --terra-soft: rgba(184, 92, 56, 0.10);
+      --serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      --shadow: 0 2px 14px rgba(31, 30, 28, 0.045);
     }
 
     @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #121316;
-        --surface: #1C1E24;
-        --surface-muted: #262932;
-        --text: #F2F3F5;
-        --text-secondary: #A6AAB4;
-        --text-tertiary: #757985;
-        --border: rgba(255, 255, 255, 0.08);
-        --accent: #6A8FFF;
-        --accent-soft: rgba(106, 143, 255, 0.16);
-        --amber: #F5B041;
-        --amber-soft: rgba(245, 176, 65, 0.15);
-        --green: #3CD08B;
-        --green-soft: rgba(60, 208, 139, 0.15);
-        --rose: #FF6B8B;
-        --rose-soft: rgba(255, 107, 139, 0.15);
-        --shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
+      html:not([data-theme="light"]) {
+        --bg: #171614;
+        --card: #21201D;
+        --ink: #EDEAE3;
+        --ink-2: #B3AEA5;
+        --ink-3: #7D7870;
+        --hairline: rgba(237, 234, 227, 0.095);
+        --accent: #6EB5A2;
+        --accent-soft: rgba(110, 181, 162, 0.14);
+        --terra: #DE8A68;
+        --terra-soft: rgba(222, 138, 104, 0.15);
+        --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
       }
     }
 
+    html[data-theme="dark"] {
+      --bg: #171614;
+      --card: #21201D;
+      --ink: #EDEAE3;
+      --ink-2: #B3AEA5;
+      --ink-3: #7D7870;
+      --hairline: rgba(237, 234, 227, 0.095);
+      --accent: #6EB5A2;
+      --accent-soft: rgba(110, 181, 162, 0.14);
+      --terra: #DE8A68;
+      --terra-soft: rgba(222, 138, 104, 0.15);
+      --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
     html, body {
-      margin: 0; padding: 0;
+      margin: 0;
+      padding: 0;
+      height: 100%;
       background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", sans-serif;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
+      color: var(--ink);
+      font-family: var(--sans);
+      overflow: hidden;
     }
 
     .app {
-      max-width: 680px;
+      height: 100%;
+      max-width: 560px;
       margin: 0 auto;
-      padding-bottom: calc(88px + env(safe-area-inset-bottom));
-    }
-
-    /* Sticky Top Header */
-    .header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: color-mix(in srgb, var(--bg) 90%, transparent);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .title-row {
       display: flex;
-      align-items: center;
+      flex-direction: column;
+      position: relative;
+      background: var(--bg);
+    }
+
+    .topbar {
+      padding: calc(env(safe-area-inset-top, 12px) + 10px) 22px 14px;
+      display: flex;
+      align-items: flex-end;
       justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 9px;
+      flex-shrink: 0;
+      border-bottom: 1px solid var(--hairline);
+      background: var(--bg);
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      min-width: 0;
+    .brand-date {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      margin-bottom: 2px;
     }
 
-    .brand h1 {
-      margin: 0;
-      font-size: 19px;
+    .brand-title {
+      font-family: var(--serif);
+      font-size: 25px;
       font-weight: 700;
-      letter-spacing: -0.02em;
-      white-space: nowrap;
+      letter-spacing: -0.01em;
+      line-height: 1.15;
     }
 
-    .count-pill {
-      font-size: 11.5px;
-      color: var(--text-secondary);
-      background: var(--surface-muted);
-      padding: 2px 7px;
-      border-radius: 999px;
-      font-weight: 500;
-      white-space: nowrap;
-    }
-
-    .daily-pill {
-      font-size: 11.5px;
-      color: var(--green);
-      background: var(--green-soft);
-      padding: 2px 7px;
-      border-radius: 999px;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-
-    .top-actions {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      flex: 0 0 auto;
-    }
-
-    .icon-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      width: 31px;
-      height: 31px;
-      border-radius: 999px;
-      font-size: 15px;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-    }
-    .icon-btn:active { transform: scale(0.92); }
-    .icon-btn.spinning { animation: spin 0.7s linear infinite; }
-    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-
-    .random-btn {
+    .back-inline {
+      background: none;
       border: none;
-      background: var(--accent);
-      color: #fff;
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 7px 11px;
-      border-radius: 999px;
+      padding: 0 0 4px;
+      font-size: 13.5px;
+      color: var(--accent);
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      white-space: nowrap;
+      font-family: var(--sans);
     }
-    .random-btn:active { transform: scale(0.95); opacity: 0.9; }
 
-    /* Creator Switcher Bar */
-    .scroll-row {
+    .top-right {
       display: flex;
-      gap: 7px;
-      overflow-x: auto;
-      scrollbar-width: none;
+      align-items: center;
+      gap: 10px;
       padding-bottom: 2px;
     }
-    .scroll-row::-webkit-scrollbar { display: none; }
 
-    .creators { margin-bottom: 8px; }
-
-    .creator-pill {
-      flex: 0 0 auto;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 5px 11px;
-      border-radius: 10px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
+    .dots {
+      display: flex;
       gap: 5px;
+      align-items: center;
     }
-    .creator-pill .sub { font-size: 11px; font-weight: 500; opacity: 0.65; }
-    .creator-pill.active { background: var(--accent); color: #fff; border-color: transparent; }
-    .creator-pill.active .sub { opacity: 0.88; }
 
-    .search-row {
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--hairline);
+      border: 1px solid rgba(128, 122, 114, 0.28);
+      transition: all 0.25s ease;
+    }
+    .dot.done { background: var(--accent); border-color: var(--accent); }
+    .dot.saved { background: var(--terra); border-color: var(--terra); }
+
+    .refresh-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--hairline);
+      background: var(--card);
+      color: var(--ink-2);
       display: flex;
-      gap: 7px;
-      margin-bottom: 8px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 15px;
+      transition: transform 0.25s ease;
     }
+    .refresh-btn:active { transform: rotate(150deg) scale(0.94); }
 
-    .search-box {
+    .scroll-area {
       flex: 1;
-      position: relative;
-      display: flex;
-      align-items: center;
+      overflow-y: auto;
+      padding: 18px 18px 34px;
+      -webkit-overflow-scrolling: touch;
     }
 
-    .search-box input {
-      width: 100%;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 14.5px;
-      padding: 8px 30px 8px 32px;
-      border-radius: 11px;
-      outline: none;
-    }
-    .search-box input:focus { border-color: var(--accent); }
-    .search-icon { position: absolute; left: 10px; color: var(--text-tertiary); font-size: 13px; pointer-events: none; }
-    .clear-btn {
-      position: absolute; right: 7px;
-      border: none; background: var(--surface-muted); color: var(--text-secondary);
-      width: 19px; height: 19px; border-radius: 50%; font-size: 11px;
-      display: none; align-items: center; justify-content: center; cursor: pointer;
-    }
-    .clear-btn.show { display: inline-flex; }
-
-    .sort-select {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 12.5px;
-      padding: 0 8px;
-      border-radius: 11px;
-      outline: none;
-    }
-
-    .cat-pill {
-      flex: 0 0 auto;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-secondary);
-      font-size: 12.5px;
-      font-weight: 500;
-      padding: 5px 11px;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-    .cat-pill.active { background: var(--text); color: var(--bg); border-color: transparent; }
-
-    .intent-row { margin-top: 7px; }
-    .intent-pill {
-      flex: 0 0 auto;
-      border: 1px dashed var(--border);
-      background: transparent;
-      color: var(--text-secondary);
-      font-size: 11.5px;
-      font-weight: 500;
-      padding: 4px 9px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-    .intent-pill.active {
-      border-style: solid;
-      border-color: var(--amber);
-      background: var(--amber-soft);
-      color: var(--amber);
-      font-weight: 600;
-    }
-
-    /* Fav Sub-tabs */
-    .fav-bar {
-      display: none;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 10px 14px 0;
-    }
-    .fav-bar.show { display: flex; }
-    .fav-tabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
-    .fav-tab {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-secondary);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 5px 10px;
-      border-radius: 999px;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    .fav-tab.active { background: var(--text); color: var(--bg); border-color: transparent; }
-    .skipped-link {
-      border: none;
-      background: transparent;
-      color: var(--text-tertiary);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    /* Shuffle Banner */
-    .shuffle-banner {
-      margin: 10px 14px 0;
-      padding: 10px 13px;
-      border-radius: 12px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 600;
-      display: none;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-    .shuffle-banner.show { display: flex; }
-    .shuffle-banner.complete { background: var(--green-soft); color: var(--green); }
-    .shuffle-banner button {
-      border: none;
-      background: var(--surface);
-      color: inherit;
-      font-weight: 700;
-      font-size: 12px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    /* Card List */
-    .list {
-      padding: 10px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 15px 11px;
+    /* Today Cards */
+    .ed-card {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 18px;
+      padding: 20px 18px 15px;
+      margin-bottom: 16px;
       box-shadow: var(--shadow);
       cursor: pointer;
-      transition: opacity 0.2s ease, transform 0.15s ease;
+      transition: opacity 0.22s ease, transform 0.22s ease;
     }
-    .card.state-actionable { border-color: color-mix(in srgb, var(--amber) 45%, transparent); }
-    .card.state-skipped { opacity: 0.55; }
-    .card:active { transform: scale(0.99); }
+    .ed-card.fading { opacity: 0; transform: translateY(-6px) scale(0.98); }
 
-    .card-top {
+    .ed-title-row {
       display: flex;
-      align-items: flex-start;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 0 0 11px;
+    }
+
+    .ed-title {
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.28;
+      margin: 0;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .en-tag {
+      font-size: 10px;
+      letter-spacing: 0.05em;
+      color: var(--ink-3);
+      border: 1px solid var(--hairline);
+      border-radius: 4px;
+      padding: 1px 5px;
+      flex-shrink: 0;
+    }
+
+    .pain-line {
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink-2);
+      margin: 0 0 10px;
+      word-break: break-word;
+    }
+
+    .val-line {
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink);
+      margin: 0 0 15px;
+      padding-left: 10px;
+      border-left: 2px solid var(--accent);
+      word-break: break-word;
+    }
+
+    .card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .scene-chip-mini {
+      font-size: 11.5px;
+      color: var(--ink-3);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .foot-actions {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .ghost-btn {
+      background: none;
+      border: none;
+      padding: 4px 2px;
+      font-size: 13px;
+      color: var(--ink-3);
+      cursor: pointer;
+      font-family: var(--sans);
+    }
+    .ghost-btn.save { color: var(--accent); font-weight: 500; }
+    .ghost-btn.saved { color: var(--terra); font-weight: 600; }
+
+    /* Completion / Empty Card */
+    .done-card {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 20px;
+      padding: 38px 24px;
+      text-align: center;
+      margin-top: 24px;
+      box-shadow: var(--shadow);
+    }
+    .done-mark {
+      font-family: var(--serif);
+      font-size: 24px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .done-sub {
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: var(--ink-2);
+      margin: 0 0 22px;
+    }
+    .soft-pill-btn {
+      border: 1px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 9px 22px;
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: var(--sans);
+    }
+
+    /* Explore Level 1: Large Person Cards */
+    .people-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .person-card {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 18px;
+      padding: 20px 20px 18px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.14s ease;
+    }
+    .person-card:active { transform: scale(0.985); }
+
+    .person-card.live-card {
+      border-color: rgba(184, 92, 56, 0.28);
+      background: linear-gradient(135deg, var(--card) 0%, var(--terra-soft) 100%);
+    }
+
+    .person-card-main {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .person-card-name {
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.2;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .person-card-bio {
+      font-size: 12.5px;
+      line-height: 1.48;
+      color: var(--ink-2);
+      margin: 0;
+    }
+
+    .person-card-arrow {
+      font-size: 20px;
+      color: var(--ink-3);
+      flex-shrink: 0;
+    }
+
+    /* Explore Level 2 */
+    .scene-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 16px;
+    }
+    .scene-strip::-webkit-scrollbar { display: none; }
+
+    .scene-pill {
+      flex-shrink: 0;
+      border: 1px solid var(--hairline);
+      background: var(--card);
+      color: var(--ink-2);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 12.5px;
+      cursor: pointer;
+      font-family: var(--sans);
+    }
+    .scene-pill.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--bg);
+      font-weight: 500;
+    }
+
+    .scene-group-head {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 18px 2px 9px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .scene-group-head:first-of-type { margin-top: 2px; }
+    .scene-group-head::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--hairline);
+    }
+
+    .compact-card {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 15px 16px;
+      margin-bottom: 11px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.14s ease;
+    }
+    .compact-card:active { transform: scale(0.985); }
+
+    .compact-top {
+      display: flex;
+      align-items: baseline;
       justify-content: space-between;
       gap: 8px;
       margin-bottom: 6px;
     }
-
-    .repo-title-wrap {
+    .compact-title {
+      font-family: var(--serif);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+      word-break: break-word;
+    }
+    .compact-meta {
+      font-size: 11px;
+      color: var(--ink-3);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .compact-val {
+      margin: 0 0 8px;
+      font-size: 13px;
+      line-height: 1.58;
+      color: var(--ink-2);
+      word-break: break-word;
+    }
+    .compact-foot {
       display: flex;
       align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-      min-width: 0;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--ink-3);
     }
 
-    .repo-name {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--text);
-      word-break: break-word;
-      line-height: 1.3;
-    }
-
-    .en-badge {
-      font-size: 10.5px;
-      font-weight: 700;
-      padding: 1px 5px;
-      border-radius: 5px;
+    /* Shelf */
+    .shelf-note-quote {
+      margin: 8px 0 0;
+      padding: 8px 11px;
       background: var(--accent-soft);
-      color: var(--accent);
-      letter-spacing: 0.03em;
-    }
-
-    .state-badge {
-      font-size: 10.5px;
-      font-weight: 700;
-      padding: 1px 6px;
-      border-radius: 5px;
-    }
-    .state-badge.actionable { background: var(--amber-soft); color: var(--amber); }
-    .state-badge.saved { background: var(--rose-soft); color: var(--rose); }
-
-    .repo-desc {
-      margin: 0 0 8px;
-      font-size: 14.5px;
+      border-radius: 9px;
+      font-size: 12.5px;
       line-height: 1.55;
-      color: var(--text);
+      color: var(--ink);
     }
-    .repo-desc.raw-en { color: var(--text-secondary); font-size: 13.5px; }
 
-    .highlights {
-      margin: 0 0 9px;
-      padding: 8px 10px;
-      border-radius: 10px;
-      background: var(--bg);
+    .shelf-tools {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 12px;
+      justify-content: center;
+      font-size: 12px;
+      color: var(--ink-3);
+    }
+
+    .quiet-link {
+      color: var(--ink-3);
+      background: none;
+      border: none;
+      font-size: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      padding: 2px 4px;
+      font-family: var(--sans);
+    }
+    .quiet-link:hover { color: var(--ink); }
+
+    /* Bottom Nav */
+    .tabbar {
+      background: var(--card);
+      border-top: 1px solid var(--hairline);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 8px 0 calc(env(safe-area-inset-bottom, 8px) + 6px);
+      flex-shrink: 0;
+    }
+
+    .tab {
+      background: none;
+      border: none;
+      color: var(--ink-3);
       display: flex;
       flex-direction: column;
-      gap: 4px;
-    }
-    .highlight-item {
-      font-size: 12.5px;
-      line-height: 1.48;
-      color: var(--text-secondary);
-      display: flex;
-      gap: 6px;
-    }
-    .highlight-item::before {
-      content: "✦";
-      color: var(--accent);
-      flex: 0 0 auto;
-      font-size: 11px;
-      margin-top: 1px;
-    }
-
-    .note-preview {
-      margin: 0 0 9px;
-      padding: 6px 9px;
-      border-radius: 8px;
-      background: var(--amber-soft);
-      color: var(--amber);
-      font-size: 12.5px;
-      line-height: 1.45;
-    }
-
-    .tags-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 5px;
-      font-size: 11.5px;
-      margin-bottom: 10px;
-    }
-
-    .tag {
-      padding: 2px 7px;
-      border-radius: 6px;
-      background: var(--surface-muted);
-      color: var(--text-secondary);
-      font-weight: 500;
-    }
-    .tag.author { color: var(--text); font-weight: 600; }
-    .tag.star { background: var(--amber-soft); color: var(--amber); font-weight: 600; }
-    .tag.glossary-hint { background: var(--green-soft); color: var(--green); font-weight: 600; }
-
-    /* Card 3-state footer bar */
-    .card-actions {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      padding-top: 9px;
-      border-top: 1px solid var(--border);
-    }
-
-    .act-btn {
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text-secondary);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 6px 4px;
-      border-radius: 9px;
-      cursor: pointer;
-      display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 3px;
-      white-space: nowrap;
+      font-size: 11px;
+      cursor: pointer;
+      font-family: var(--sans);
     }
-    .act-btn:active { transform: scale(0.95); }
-    .act-btn.active-saved { background: var(--rose-soft); color: var(--rose); border-color: transparent; }
-    .act-btn.active-actionable { background: var(--amber-soft); color: var(--amber); border-color: transparent; }
-    .act-btn.active-skipped { background: var(--surface-muted); color: var(--text-tertiary); }
-    .act-btn.ai-btn { color: var(--accent); background: var(--accent-soft); border-color: transparent; }
+    .tab .ic { font-size: 17px; line-height: 1; }
+    .tab.active { color: var(--accent); font-weight: 600; }
 
-    .empty-state {
-      text-align: center;
-      padding: 56px 20px;
-      color: var(--text-tertiary);
-      font-size: 14px;
-      line-height: 1.6;
-    }
-
-    /* Bottom Sheet Modal */
-    .sheet-backdrop {
+    /* Detail Sheet */
+    .detail-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.45);
-      z-index: 40;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.2s ease;
-    }
-    .sheet-backdrop.open { opacity: 1; pointer-events: auto; }
-
-    .sheet {
-      position: fixed;
-      left: 0; right: 0; bottom: 0;
-      max-width: 680px;
+      max-width: 560px;
       margin: 0 auto;
-      max-height: 88vh;
-      background: var(--surface);
-      border-radius: 22px 22px 0 0;
-      z-index: 50;
-      transform: translateY(105%);
-      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      background: var(--bg);
+      z-index: 30;
       display: flex;
       flex-direction: column;
-      padding-bottom: env(safe-area-inset-bottom);
+      transform: translateY(100%);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .sheet.open { transform: translateY(0); }
+    .detail-overlay.open { transform: translateY(0); }
 
-    .sheet-handle {
-      width: 38px;
-      height: 4px;
-      border-radius: 2px;
-      background: var(--surface-muted);
-      margin: 10px auto 6px;
-      flex: 0 0 auto;
+    .detail-head {
+      padding: calc(env(safe-area-inset-top, 12px) + 10px) 18px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--hairline);
+      flex-shrink: 0;
     }
 
-    .sheet-body {
-      padding: 6px 18px 24px;
+    .detail-body {
+      flex: 1;
       overflow-y: auto;
+      padding: 18px 20px calc(env(safe-area-inset-bottom, 16px) + 28px);
       -webkit-overflow-scrolling: touch;
     }
 
-    .sheet-header {
+    .eyebrow {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-    .sheet-title { margin: 0; font-size: 19px; font-weight: 700; word-break: break-word; }
-    .close-btn {
-      border: none; background: var(--surface-muted); color: var(--text-secondary);
-      width: 30px; height: 30px; border-radius: 50%; font-size: 16px; cursor: pointer; flex: 0 0 auto;
-    }
-
-    .sheet-meta {
-      display: flex; flex-wrap: wrap; gap: 6px;
-      margin-bottom: 12px; font-size: 12px; color: var(--text-secondary);
-    }
-
-    /* Segmented Control for Bilingual Toggle */
-    .seg-control {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 4px;
-      background: var(--surface-muted);
-      padding: 3px;
-      border-radius: 11px;
-      margin-bottom: 14px;
-    }
-    .seg-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-secondary);
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 7px 6px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-    .seg-btn.active {
-      background: var(--surface);
-      color: var(--text);
-      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
-    }
-
-    .section-label {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--text-tertiary);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin: 14px 0 7px;
-    }
-
-    .bilingual-box {
-      padding: 12px 13px;
-      border-radius: 12px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
       gap: 8px;
+      margin-bottom: 8px;
+      font-size: 11.5px;
+      color: var(--ink-3);
     }
-    .zh-line { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text); font-weight: 500; }
-    .en-line { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--text-secondary); padding-top: 8px; border-top: 1px dashed var(--border); }
 
-    /* Glossary Cards */
-    .glossary-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-    .glossary-card {
-      padding: 9px 11px;
+    .seg-bar {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--hairline);
       border-radius: 10px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
+      padding: 3px;
+      margin: 10px 0 16px;
     }
-    .glossary-term {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--accent);
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    .seg-bar button {
+      border: none;
+      background: none;
+      color: var(--ink-3);
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-family: var(--sans);
     }
-    .glossary-meaning {
-      font-size: 13px;
-      line-height: 1.45;
-      color: var(--text-secondary);
+    .seg-bar button.active {
+      background: var(--ink);
+      color: var(--bg);
+      font-weight: 500;
     }
 
-    .bullet-list {
+    .d-block { margin-bottom: 16px; }
+    .d-label {
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      color: var(--ink-3);
+      margin-bottom: 5px;
+    }
+    .d-text {
+      font-size: 14.5px;
+      line-height: 1.72;
+      color: var(--ink);
+      margin: 0;
+      word-break: break-word;
+    }
+    .d-list {
       margin: 0;
       padding-left: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
       font-size: 13.5px;
-      line-height: 1.55;
-      color: var(--text-secondary);
+      line-height: 1.72;
+      color: var(--ink-2);
     }
 
-    .idea-textarea {
-      width: 100%;
-      min-height: 74px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
+    .glossary-box {
+      background: var(--card);
+      border: 1px solid var(--hairline);
       border-radius: 12px;
-      padding: 10px 12px;
-      font-size: 14px;
-      font-family: inherit;
-      resize: vertical;
-      outline: none;
+      padding: 12px 14px;
+      margin-top: 12px;
     }
-    .idea-textarea:focus { border-color: var(--accent); }
-
-    .action-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      margin-top: 14px;
+    .gloss-item {
+      font-size: 12.5px;
+      line-height: 1.6;
+      margin-bottom: 6px;
+      color: var(--ink-2);
+    }
+    .gloss-item:last-child { margin-bottom: 0; }
+    .gloss-term {
+      font-weight: 600;
+      color: var(--accent);
+      margin-right: 6px;
     }
 
-    .btn {
-      display: inline-flex;
+    .note-box {
+      margin-top: 16px;
+      padding: 12px 14px;
+      background: var(--card);
+      border: 1px dashed var(--hairline);
+      border-radius: 12px;
+    }
+    .note-toggle {
+      background: none;
+      border: none;
+      color: var(--ink-3);
+      font-size: 12.5px;
+      padding: 0;
+      cursor: pointer;
+      width: 100%;
+      text-align: left;
+      font-family: var(--sans);
+    }
+    .note-area {
+      width: 100%;
+      margin-top: 8px;
+      border: 1px solid var(--hairline);
+      background: var(--bg);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      font-family: var(--sans);
+      resize: none;
+    }
+
+    .detail-quiet-bar {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: center;
-      gap: 5px;
-      padding: 10px 12px;
-      border-radius: 11px;
-      font-size: 13.5px;
-      font-weight: 600;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      cursor: pointer;
-      text-align: center;
-    }
-    .btn-primary { background: var(--accent); color: #fff; border-color: transparent; }
-    .btn-secondary { background: var(--surface-muted); color: var(--text); }
-    .btn-amber { background: var(--amber-soft); color: var(--amber); border-color: transparent; }
-    .btn-full { grid-column: 1 / -1; }
-
-    /* Export Panel */
-    .export-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px;
-      margin: 12px 14px;
-      display: none;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .export-card.show { display: flex; }
-    .export-preview {
-      width: 100%;
-      min-height: 180px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text-secondary);
-      border-radius: 10px;
-      padding: 10px;
+      gap: 10px;
       font-size: 12px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      line-height: 1.5;
+      color: var(--ink-3);
     }
-    .webhook-input {
-      width: 100%;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      border-radius: 10px;
-      padding: 9px 11px;
-      font-size: 13px;
-    }
-
-    /* Bottom Bar */
-    .bottom-bar {
-      position: fixed;
-      left: 0; right: 0; bottom: 0;
-      max-width: 680px;
-      margin: 0 auto;
-      background: color-mix(in srgb, var(--surface) 92%, transparent);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-top: 1px solid var(--border);
-      padding: 7px 14px calc(7px + env(safe-area-inset-bottom));
-      display: flex;
-      justify-content: space-around;
-      z-index: 15;
-    }
-
-    .tab-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-secondary);
-      font-size: 11.5px;
-      font-weight: 600;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 2px;
-      cursor: pointer;
-      padding: 4px 12px;
-    }
-    .tab-btn .icon { font-size: 18px; line-height: 1.1; }
-    .tab-btn.active { color: var(--accent); }
 
     .toast {
       position: fixed;
+      bottom: calc(env(safe-area-inset-bottom, 12px) + 74px);
       left: 50%;
-      bottom: calc(82px + env(safe-area-inset-bottom));
-      transform: translateX(-50%) translateY(20px);
-      background: var(--text);
-      color: var(--bg);
-      padding: 9px 16px;
+      transform: translateX(-50%) translateY(10px);
+      background: rgba(31, 30, 28, 0.92);
+      color: #FCFBF8;
+      font-size: 12.5px;
+      padding: 8px 16px;
       border-radius: 999px;
-      font-size: 13px;
-      font-weight: 500;
       opacity: 0;
       pointer-events: none;
-      transition: all 0.2s ease;
-      z-index: 60;
-      max-width: 88vw;
-      text-align: center;
+      transition: all 0.22s ease;
+      white-space: nowrap;
+      z-index: 50;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   </style>
 </head>
 <body>
   <div class="app">
-    <header class="header">
-      <div class="title-row">
-        <div class="brand">
-          <h1>灵感雷达</h1>
-          <span class="count-pill" id="countPill">加载中...</span>
-          <span class="daily-pill" id="dailyPill">今日 0/5</span>
-        </div>
-        <div class="top-actions">
-          <button class="icon-btn" id="refreshBtn" type="button" aria-label="刷新最新数据" title="刷新最新数据">↻</button>
-          <button class="random-btn" id="shuffleBtn" type="button">🎲 刷 5 个</button>
-        </div>
+    <header class="topbar">
+      <div id="topLeft">
+        <div class="brand-date" id="dateLabel"></div>
+        <div class="brand-title">拾源</div>
       </div>
-      <div class="scroll-row creators" id="creatorsBar"></div>
-      <div class="search-row">
-        <div class="search-box">
-          <span class="search-icon">🔍</span>
-          <input id="searchInput" type="search" placeholder="搜项目名、人话功能、英文术语..." autocomplete="off" />
-          <button id="clearSearch" class="clear-btn" type="button" aria-label="清除">✕</button>
-        </div>
-        <select id="sortSelect" class="sort-select" aria-label="排序方式">
-          <option value="stars">按 Star</option>
-          <option value="updated">按更新</option>
-          <option value="size">按轻量</option>
-        </select>
-      </div>
-      <div class="scroll-row" id="catsBar"></div>
-      <div class="scroll-row intent-row" id="intentBar"></div>
+      <div class="top-right" id="topRight"></div>
     </header>
 
-    <div class="fav-bar" id="favBar">
-      <div class="fav-tabs" id="favSubTabs">
-        <button class="fav-tab active" data-sub="all" type="button">全部已藏</button>
-        <button class="fav-tab" data-sub="saved" type="button">待拆解</button>
-        <button class="fav-tab" data-sub="actionable" type="button">可二创</button>
+    <main class="scroll-area" id="mainBody">
+      <div class="done-card">
+        <div class="done-mark" style="font-size:18px;">正在翻开今日拾源…</div>
       </div>
-      <button class="skipped-link" id="toggleSkippedBtn" type="button">已跳过 (0)</button>
-    </div>
+    </main>
 
-    <div class="shuffle-banner" id="shuffleBanner">
-      <span id="shuffleBannerText">🎲 灵感随机模式：已为你抽取 5 个未读项目</span>
-      <button id="shuffleActionBtn" type="button">返回全部</button>
-    </div>
-
-    <section class="export-card" id="exportPanel">
-      <div style="display:flex;align-items:center;justify-content:space-between;">
-        <strong style="font-size:16px;">Obsidian 知识卡片导出</strong>
-        <span class="count-pill" id="exportCountPill">0 条</span>
-      </div>
-      <div class="fav-tabs" id="exportScopeTabs">
-        <button class="fav-tab active" data-scope="actionable" type="button">仅导出「可二创」</button>
-        <button class="fav-tab" data-scope="all" type="button">导出「全部已藏」</button>
-      </div>
-      <textarea class="export-preview" id="exportPreview" readonly></textarea>
-      <div class="action-grid" style="margin-top:0;">
-        <button class="btn btn-primary" id="copyExportBtn" type="button">📋 一键复制 Markdown</button>
-        <button class="btn btn-secondary" id="downloadExportBtn" type="button">⬇️ 下载 .md 文件</button>
-      </div>
-      <div>
-        <div class="section-label" style="margin-top:4px;">Webhook URL（预留，选填）</div>
-        <input class="webhook-input" id="webhookInput" type="url" placeholder="https://your-vps-or-bot-webhook.example/hook" />
-      </div>
-    </section>
-
-    <main class="list" id="repoList"></main>
+    <nav class="tabbar">
+      <button class="tab active" data-tab="today">
+        <span class="ic">✦</span><span>今日</span>
+      </button>
+      <button class="tab" data-tab="explore">
+        <span class="ic">◎</span><span>探索</span>
+      </button>
+      <button class="tab" data-tab="shelf">
+        <span class="ic">▤</span><span>藏书</span>
+      </button>
+    </nav>
   </div>
 
-  <nav class="bottom-bar">
-    <button class="tab-btn active" id="tabAll" type="button">
-      <span class="icon">🧭</span>
-      <span>项目库</span>
-    </button>
-    <button class="tab-btn" id="tabFav" type="button">
-      <span class="icon">★</span>
-      <span id="favTabLabel">收藏</span>
-    </button>
-    <button class="tab-btn" id="tabExport" type="button">
-      <span class="icon">📝</span>
-      <span>导出笔记</span>
-    </button>
-  </nav>
-
-  <div class="sheet-backdrop" id="backdrop"></div>
-  <section class="sheet" id="detailSheet" aria-hidden="true">
-    <div class="sheet-handle"></div>
-    <div class="sheet-body" id="sheetBody"></div>
-  </section>
+  <div class="detail-overlay" id="detailOverlay">
+    <div class="detail-head">
+      <button class="ghost-btn" id="closeDetail" style="font-size:14.5px;color:var(--ink);">← 返回</button>
+      <button class="ghost-btn save" id="detailSaveBtn">收藏</button>
+    </div>
+    <div class="detail-body" id="detailBody"></div>
+  </div>
 
   <div class="toast" id="toast"></div>
+  <input type="file" id="restoreFile" accept="application/json" style="display:none" />
 
   <script>
-    const CATS = ['全部', '搞钱灵感', 'REA 逆向', 'AI Skills', '阅读与学习', '设计与建站', '视频与播客', '效率与工具'];
-    const INTENTS = ['周末 2h 可复刻', '适合做内容拆解', '可接入现有工作流'];
+    const STORAGE_STATES = 'picksource_states_v2';
+    const STORAGE_NOTES = 'picksource_notes_v2';
+    const STORAGE_BATCH = 'picksource_batch_v2';
+    const STORAGE_THEME = 'picksource_theme_v2';
 
-    const STORAGE_FAV_LEGACY = 'repo_radar_favs_v1';
-    const STORAGE_NOTES = 'repo_radar_notes_v1';
-    const STORAGE_STATES = 'repo_radar_states_v2';
-    const STORAGE_DAILY = 'repo_radar_daily_v2';
-    const STORAGE_WEBHOOK = 'repo_radar_webhook_v1';
+    let DATA = { people: [], items: [] };
+    let BY_ID = new Map();
+    let states = {};
+    let notes = {};
+    let currentBatchIds = [];
+    let tab = 'today';
+    let activePersonId = null;
+    let selectedScene = '全部';
+    let shelfShowSkipped = false;
+    let activeCard = null;
+    let langMode = 'zh';
+    let noteExpanded = false;
 
-    let allItems = [];
-    let allCreators = [];
-    let currentAuthor = 'all';
-    let currentCat = '全部';
-    let currentIntent = '';
-    let currentTab = 'all'; // 'all' | 'fav' | 'export'
-    let favSubTab = 'all'; // 'all' | 'saved' | 'actionable' | 'skipped'
-    let exportScope = 'actionable';
-    let shuffleBatchIds = null;
-    let detailLangMode = 'zh'; // 'zh' | 'bilingual' | 'en'
-    let activeRepo = null;
+    const topLeft = document.getElementById('topLeft');
+    const topRight = document.getElementById('topRight');
+    const mainBody = document.getElementById('mainBody');
+    const detailOverlay = document.getElementById('detailOverlay');
+    const detailBody = document.getElementById('detailBody');
+    const toastEl = document.getElementById('toast');
 
-    const itemStates = JSON.parse(localStorage.getItem(STORAGE_STATES) || '{}');
-    const notes = JSON.parse(localStorage.getItem(STORAGE_NOTES) || '{}');
-    let dailyReview = JSON.parse(localStorage.getItem(STORAGE_DAILY) || 'null');
+    let toastTimer = null;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2100);
+    }
 
-    function todayStr() {
+    function esc(s) {
+      return String(s || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function fmtStars(n) {
+      n = Number(n || 0);
+      if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k';
+      return String(n);
+    }
+
+    function todayKey() {
       const d = new Date();
       return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     }
 
-    function ensureDaily() {
-      const t = todayStr();
-      if (!dailyReview || dailyReview.date !== t) {
-        dailyReview = { date: t, reviewed_ids: [], daily_goal: 5 };
-        localStorage.setItem(STORAGE_DAILY, JSON.stringify(dailyReview));
+    function todayDisplay() {
+      const months = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+      const d = new Date();
+      return `${months[d.getMonth()]} ${String(d.getDate()).padStart(2, '0')}`;
+    }
+
+    function loadAndMigrateStorage() {
+      // Theme
+      const savedTheme = localStorage.getItem(STORAGE_THEME);
+      if (savedTheme === 'dark' || savedTheme === 'light') {
+        document.documentElement.setAttribute('data-theme', savedTheme);
       }
-    }
 
-    function itemKey(item) {
-      return (item.full_name || item.id || item.name).toLowerCase();
-    }
+      // Notes
+      try {
+        notes = JSON.parse(localStorage.getItem(STORAGE_NOTES) || '{}') || {};
+      } catch (_) { notes = {}; }
 
-    function migrateLegacyFavs(items) {
-      const legacy = JSON.parse(localStorage.getItem(STORAGE_FAV_LEGACY) || '[]');
-      if (!legacy.length) return;
-      let changed = false;
-      for (const oldKey of legacy) {
-        const lower = String(oldKey).toLowerCase();
-        const found = items.find((x) =>
-          itemKey(x) === lower ||
-          (x.id || '').toLowerCase() === lower ||
-          (x.name || '').toLowerCase() === lower
-        );
-        const k = found ? itemKey(found) : lower;
-        if (!itemStates[k]) {
-          itemStates[k] = 'saved';
-          changed = true;
+      // States (migrate seamlessly from v1 keys if v2 empty)
+      try {
+        states = JSON.parse(localStorage.getItem(STORAGE_STATES) || '{}') || {};
+      } catch (_) { states = {}; }
+
+      if (Object.keys(states).length === 0) {
+        const legacyKeys = ['radar_item_states_v1', 'radar_states_v1', 'item_states'];
+        for (const k of legacyKeys) {
+          try {
+            const raw = JSON.parse(localStorage.getItem(k) || 'null');
+            if (raw && typeof raw === 'object') {
+              Object.entries(raw).forEach(([id, st]) => {
+                if (st === 'saved' || st === 'actionable') states[id] = 'saved';
+                else if (st === 'skipped') states[id] = 'skipped';
+              });
+            }
+          } catch (_) {}
         }
+        try {
+          const favs = JSON.parse(localStorage.getItem('radar_favs_v1') || '[]');
+          if (Array.isArray(favs)) {
+            favs.forEach((id) => { if (id) states[id] = 'saved'; });
+          }
+        } catch (_) {}
+        if (Object.keys(states).length > 0) saveStates();
       }
-      if (changed) saveStates();
-    }
-
-    function getState(item) {
-      return itemStates[itemKey(item)] || 'unread';
-    }
-
-    function setState(item, nextState) {
-      const k = itemKey(item);
-      if (nextState === 'unread') delete itemStates[k];
-      else itemStates[k] = nextState;
-      saveStates();
-
-      if (nextState !== 'unread') {
-        ensureDaily();
-        if (!dailyReview.reviewed_ids.includes(k)) {
-          dailyReview.reviewed_ids.push(k);
-          localStorage.setItem(STORAGE_DAILY, JSON.stringify(dailyReview));
-        }
-      }
-      updateCounters();
-    }
-
-    function getItemNote(item) {
-      return notes[itemKey(item)] || notes[item.id] || notes[item.name] || '';
     }
 
     function saveStates() {
-      localStorage.setItem(STORAGE_STATES, JSON.stringify(itemStates));
+      localStorage.setItem(STORAGE_STATES, JSON.stringify(states));
     }
 
     function saveNotes() {
       localStorage.setItem(STORAGE_NOTES, JSON.stringify(notes));
     }
 
-    const elList = document.getElementById('repoList');
-    const elCreators = document.getElementById('creatorsBar');
-    const elCats = document.getElementById('catsBar');
-    const elIntents = document.getElementById('intentBar');
-    const elCount = document.getElementById('countPill');
-    const elDaily = document.getElementById('dailyPill');
-    const elSearch = document.getElementById('searchInput');
-    const elClear = document.getElementById('clearSearch');
-    const elSort = document.getElementById('sortSelect');
-    const elFavBar = document.getElementById('favBar');
-    const elShuffleBanner = document.getElementById('shuffleBanner');
-    const elShuffleText = document.getElementById('shuffleBannerText');
-    const elShuffleAction = document.getElementById('shuffleActionBtn');
-    const elExportPanel = document.getElementById('exportPanel');
-    const elExportPreview = document.getElementById('exportPreview');
-    const elBackdrop = document.getElementById('backdrop');
-    const elSheet = document.getElementById('detailSheet');
-    const elSheetBody = document.getElementById('sheetBody');
-    const elToast = document.getElementById('toast');
-
-    function showToast(msg) {
-      elToast.textContent = msg;
-      elToast.classList.add('show');
-      clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => elToast.classList.remove('show'), 2100);
+    function getState(item) {
+      return states[item.id] || states[item.full_name] || null;
     }
 
-    function escapeHtml(str) {
-      return (str || '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
-    }
-
-    function formatSize(kb) {
-      if (!kb) return '空仓';
-      if (kb >= 1024) return (kb / 1024).toFixed(1) + ' MB';
-      return kb + ' KB';
-    }
-
-    function buildAiDeconstructPrompt(item) {
-      const readmeParts = [];
-      if (item.desc) readmeParts.push(`项目简介：${item.desc}`);
-      if (item.lead && item.lead !== item.desc) readmeParts.push(`README 导语：${item.lead}`);
-      if (item.bullets && item.bullets.length) {
-        readmeParts.push(`README 核心片段：\n${item.bullets.map((b) => `- ${b}`).join('\n')}`);
-      }
-      const contextBlock = readmeParts.length
-        ? `\n\n【项目与 README 参考片段】\n${readmeParts.join('\n')}`
-        : '';
-
-      return `你是一位资深全栈产品架构师。请帮我彻底拆解这个英文 GitHub 项目：${item.url}
-1. 大白话定位：用两句话向完全不懂技术的人解释它是干嘛的，解决什么具体痛点。
-2. 核心工作流：画出它的输入 → 处理 → 输出链路，点出最巧妙的 1-2 个技术或产品设计。
-3. 黑话翻译：挑出项目介绍里最容易让人犯迷糊的 3-5 个英文术语或架构概念，结合上下文解释。
-4. 魔改借鉴建议：如果我只有周末半天时间，想结合个人效率/内容创作场景做一个极简平替或二创，最小可行版本（MVP）应该怎么切？${contextBlock}`;
-    }
-
-    async function copyText(text, okMsg) {
-      try {
-        await navigator.clipboard.writeText(text);
-        showToast(okMsg);
-      } catch {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        showToast(okMsg);
-      }
-    }
-
-    function buildObsidianMarkdown(items) {
-      const today = todayStr();
-      return items.map((item) => {
-        const tags = [item.cat, ...(item.intent_tags || []), item.author_label || item.author].filter(Boolean);
-        const yamlTags = tags.map((t) => `  - "${String(t).replace(/"/g, '')}"`).join('\n');
-        const summary = item.ai_summary_zh || item.desc;
-        const highlights = (item.core_highlights && item.core_highlights.length)
-          ? item.core_highlights.map((h) => `- ${h}`).join('\n')
-          : ((item.bullets && item.bullets.length) ? item.bullets.slice(0, 2).map((b) => `- ${b}`).join('\n') : '- 待补充');
-        const glossary = (item.glossary && item.glossary.length)
-          ? item.glossary.map((g) => `- **${g.term}**：${g.meaning}`).join('\n')
-          : '- 无';
-        const myNote = getItemNote(item) || '（在这里记录你的二创与落地切入点）';
-        return `---
-tags:
-${yamlTags}
-source: "${item.url}"
-stars: ${item.stars || 0}
-created: ${today}
----
-
-# ${item.name}
-
-- **仓库地址**：[${item.full_name || item.name}](${item.url})
-- **来源**：${item.author_label || item.author} · ⭐ ${item.stars || 0}
-
-## 一句话人话定位
-${summary}
-
-## 核心巧思
-${highlights}
-
-## 关键术语注释
-${glossary}
-
-## 我的二创与落地思路
-${myNote}
-`;
-      }).join('\n---\n\n');
-    }
-
-    function updateCounters() {
-      ensureDaily();
-      const reviewed = dailyReview.reviewed_ids.length;
-      elDaily.textContent = `今日 ${reviewed}/${dailyReview.daily_goal}`;
-
-      let savedTotal = 0, skippedTotal = 0;
-      for (const item of allItems) {
-        const st = getState(item);
-        if (st === 'saved' || st === 'actionable') savedTotal++;
-        if (st === 'skipped') skippedTotal++;
-      }
-      document.getElementById('favTabLabel').textContent = savedTotal ? `收藏 (${savedTotal})` : '收藏';
-      document.getElementById('toggleSkippedBtn').textContent = favSubTab === 'skipped' ? '返回收藏' : `已跳过 (${skippedTotal})`;
-    }
-
-    function renderCreators() {
-      const pills = [{ id: 'all', label: '全部', count: allItems.length }, ...allCreators];
-      elCreators.innerHTML = pills.map((c) => {
-        const active = c.id === currentAuthor ? 'active' : '';
-        return `<button class="creator-pill ${active}" data-author="${escapeHtml(c.id)}" type="button">${escapeHtml(c.label)}<span class="sub">${c.count}</span></button>`;
-      }).join('');
-    }
-
-    function renderCats() {
-      elCats.innerHTML = CATS.map((c) => {
-        const active = c === currentCat ? 'active' : '';
-        return `<button class="cat-pill ${active}" data-cat="${c}" type="button">${c}</button>`;
-      }).join('');
-    }
-
-    function renderIntents() {
-      elIntents.innerHTML = INTENTS.map((tag) => {
-        const active = tag === currentIntent ? 'active' : '';
-        return `<button class="intent-pill ${active}" data-intent="${tag}" type="button">⚡ ${tag}</button>`;
-      }).join('');
-    }
-
-    function getFilteredItems() {
-      if (shuffleBatchIds) {
-        const map = new Map(allItems.map((x) => [itemKey(x), x]));
-        return shuffleBatchIds.map((k) => map.get(k)).filter(Boolean);
-      }
-
-      const q = elSearch.value.trim().toLowerCase();
-      let list = allItems.filter((item) => {
-        const st = getState(item);
-        if (currentTab === 'fav') {
-          if (favSubTab === 'skipped') {
-            if (st !== 'skipped') return false;
-          } else if (favSubTab === 'saved') {
-            if (st !== 'saved') return false;
-          } else if (favSubTab === 'actionable') {
-            if (st !== 'actionable') return false;
-          } else {
-            if (st !== 'saved' && st !== 'actionable') return false;
-          }
-        } else {
-          if (st === 'skipped') return false;
-        }
-
-        if (currentAuthor !== 'all' && item.author !== currentAuthor) return false;
-        if (currentCat !== '全部' && item.cat !== currentCat) return false;
-        if (currentIntent && !(item.intent_tags || []).includes(currentIntent)) return false;
-
-        if (q) {
-          const glossStr = (item.glossary || []).map((g) => `${g.term} ${g.meaning}`).join(' ');
-          const hay = [
-            item.name, item.author_label, item.author, item.desc,
-            item.ai_summary_zh, (item.core_highlights || []).join(' '),
-            glossStr, item.cat, item.lang, (item.bullets || []).join(' '),
-            getItemNote(item)
-          ].join(' ').toLowerCase();
-          return hay.includes(q);
-        }
-        return true;
-      });
-
-      const sortBy = elSort.value;
-      list = [...list].sort((a, b) => {
-        if (sortBy === 'updated') return (b.updated || '').localeCompare(a.updated || '');
-        if (sortBy === 'size') return (a.size_kb || 999999) - (b.size_kb || 999999);
-        return (b.stars || 0) - (a.stars || 0);
-      });
-      return list;
-    }
-
-    function renderExportPanel() {
-      const items = allItems.filter((item) => {
-        const st = getState(item);
-        if (exportScope === 'actionable') return st === 'actionable';
-        return st === 'saved' || st === 'actionable';
-      });
-      document.getElementById('exportCountPill').textContent = `${items.length} 条`;
-      elExportPreview.value = items.length
-        ? buildObsidianMarkdown(items)
-        : '当前筛选范围内还没有已标记的项目。\n\n请先在项目库中点击卡片底部的「收藏」或「可二创」按钮。';
-    }
-
-    function renderList() {
-      const isExport = currentTab === 'export';
-      elExportPanel.classList.toggle('show', isExport);
-      elFavBar.classList.toggle('show', currentTab === 'fav');
-      elList.style.display = isExport ? 'flex' : 'flex';
-      if (isExport) {
-        elList.innerHTML = '';
-        elShuffleBanner.classList.remove('show');
-        renderExportPanel();
-        return;
-      }
-
-      const items = getFilteredItems();
-      elCount.textContent = `${items.length} / ${allItems.length}`;
-
-      if (shuffleBatchIds) {
-        const doneInBatch = items.filter((x) => getState(x) !== 'unread').length;
-        const allDone = items.length > 0 && doneInBatch === items.length;
-        elShuffleBanner.classList.add('show');
-        elShuffleBanner.classList.toggle('complete', allDone);
-        elShuffleText.textContent = allDone
-          ? '🎉 今日灵感扫描已完成！继续来一批？'
-          : `🎲 随机刷 5 个 · 本批进度 ${doneInBatch}/${items.length}`;
-        elShuffleAction.textContent = allDone ? '再来 5 个' : '返回全部';
+    function setState(item, val) {
+      if (!val) {
+        delete states[item.id];
+        delete states[item.full_name];
       } else {
-        elShuffleBanner.classList.remove('show');
+        states[item.id] = val;
+        if (item.full_name && item.full_name !== item.id) delete states[item.full_name];
+      }
+      saveStates();
+    }
+
+    function getNote(item) {
+      return notes[item.id] || notes[item.full_name] || '';
+    }
+
+    function setNote(item, text) {
+      if (text) notes[item.id] = text;
+      else {
+        delete notes[item.id];
+        delete notes[item.full_name];
+      }
+      saveNotes();
+    }
+
+    function primaryAuthor(item) {
+      const list = (item.curators || []).filter((c) => c && c !== '开源活水');
+      return list[0] || item.author_label || item.owner || 'GitHub';
+    }
+
+    function cardSummary(item) {
+      return item.incremental_value || item.ai_summary_zh || item.lead || item.desc || '点开查看项目详情与原仓说明。';
+    }
+
+    function cardPain(item) {
+      if (item.pain_point) return item.pain_point;
+      if (item.ai_summary_zh && item.lead && item.lead !== item.ai_summary_zh) return item.lead;
+      return '';
+    }
+
+    function pickBatch(forceNew = false) {
+      const unread = DATA.items.filter((it) => !getState(it));
+      if (!forceNew) {
+        try {
+          const saved = JSON.parse(localStorage.getItem(STORAGE_BATCH) || 'null');
+          if (saved && saved.date === todayKey() && Array.isArray(saved.ids) && saved.ids.length > 0) {
+            const valid = saved.ids.filter((id) => BY_ID.has(id));
+            if (valid.length > 0) {
+              currentBatchIds = valid;
+              return unread.length;
+            }
+          }
+        } catch (_) {}
       }
 
-      if (!items.length) {
-        const msg = currentTab === 'fav'
-          ? (favSubTab === 'skipped' ? '暂无已跳过的项目' : '还没有收藏项目，去项目库点卡片底部的「收藏」或「可二创」吧')
-          : '没有匹配的项目，换个关键词或筛选条件试试';
-        elList.innerHTML = `<div class="empty-state">${msg}</div>`;
+      if (unread.length === 0) {
+        currentBatchIds = [];
+        return 0;
+      }
+
+      // Exclude current batch items when user clicks Refresh so they truly get 5 fresh cards
+      const prevSet = new Set(forceNew ? currentBatchIds : []);
+      let pool = unread.filter((it) => !prevSet.has(it.id));
+      if (pool.length < 5) pool = unread.slice();
+
+      // Daily 5: 4 curated high-signal (weighted towards enriched / high-star / hot) + 1 cross-domain blindbox
+      const high = pool.filter((it) => it.ai_summary_zh || it.is_hot || it.stars >= 200);
+      const rest = pool.filter((it) => !high.includes(it));
+
+      const shuffle = (arr) => {
+        const a = arr.slice();
+        for (let i = a.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [a[i], a[j]] = [a[j], a[i]];
+        }
+        return a;
+      };
+
+      const picked = [];
+      const hShuf = shuffle(high);
+      const rShuf = shuffle(rest);
+      while (picked.length < 4 && hShuf.length) picked.push(hShuf.shift());
+      if (rShuf.length && picked.length < 5) picked.push(rShuf.shift());
+      while (picked.length < 5 && hShuf.length) picked.push(hShuf.shift());
+      while (picked.length < 5 && rShuf.length) picked.push(rShuf.shift());
+
+      currentBatchIds = picked.map((x) => x.id);
+      localStorage.setItem(STORAGE_BATCH, JSON.stringify({ date: todayKey(), ids: currentBatchIds }));
+      return unread.length;
+    }
+
+    function renderHeader() {
+      if (tab === 'today') {
+        topLeft.innerHTML = `
+          <div class="brand-date">${todayDisplay()}</div>
+          <div class="brand-title">拾源</div>
+        `;
+        topRight.style.display = 'flex';
+        const dotsHtml = currentBatchIds.map((id) => {
+          const it = BY_ID.get(id);
+          const st = it ? getState(it) : null;
+          return `<span class="dot ${st === 'saved' ? 'saved' : st === 'skipped' ? 'done' : ''}"></span>`;
+        }).join('');
+        topRight.innerHTML = `
+          <div class="dots">${dotsHtml}</div>
+          <button class="refresh-btn" id="refreshBtn" title="换一批 5 张">↻</button>
+        `;
+        document.getElementById('refreshBtn').onclick = async () => {
+          const remain = pickBatch(true);
+          render();
+          if (remain > 0) showToast('已换新一批');
+          else showToast('未读池已看完');
+          // Silently check for newer data.json in background
+          try { await loadData(true); } catch (_) {}
+        };
+      } else if (tab === 'explore') {
+        topRight.style.display = 'none';
+        if (activePersonId) {
+          const p = DATA.people.find((x) => x.id === activePersonId);
+          topLeft.innerHTML = `
+            <button class="back-inline" id="backToPeople">← 探索</button>
+            <div class="brand-title">${esc(p ? p.name : '')}</div>
+          `;
+          document.getElementById('backToPeople').onclick = () => {
+            activePersonId = null;
+            selectedScene = '全部';
+            render();
+          };
+        } else {
+          topLeft.innerHTML = `
+            <div class="brand-date">CURATORS</div>
+            <div class="brand-title">探索</div>
+          `;
+        }
+      } else {
+        topRight.style.display = 'none';
+        topLeft.innerHTML = `
+          <div class="brand-date">COLLECTION</div>
+          <div class="brand-title">${shelfShowSkipped ? '已略过' : '藏书'}</div>
+        `;
+      }
+    }
+
+    function renderToday() {
+      const unreadTotal = DATA.items.filter((it) => !getState(it)).length;
+      const visible = currentBatchIds
+        .map((id) => BY_ID.get(id))
+        .filter((it) => it && !getState(it));
+
+      if (visible.length === 0) {
+        mainBody.innerHTML = `
+          <div class="done-card">
+            <div class="done-mark">今日已毕</div>
+            <p class="done-sub">
+              这一批灵感已经收尾。<br/>
+              不必急着行动，让它们在潜意识里慢慢发酵。
+            </p>
+            ${unreadTotal > 0 ? `<button class="soft-pill-btn" id="moreFiveBtn">再翻 5 张</button>` : ''}
+          </div>
+        `;
+        const moreBtn = document.getElementById('moreFiveBtn');
+        if (moreBtn) {
+          moreBtn.onclick = () => {
+            pickBatch(true);
+            render();
+          };
+        }
         return;
       }
 
-      elList.innerHTML = items.map((item) => {
-        const key = itemKey(item);
-        const st = getState(item);
-        const hasZh = Boolean(item.ai_summary_zh);
-        const displayDesc = hasZh ? item.ai_summary_zh : item.desc;
-        const descClass = (!hasZh && item.is_english) ? 'repo-desc raw-en' : 'repo-desc';
-        const enBadge = item.is_english ? `<span class="en-badge">EN</span>` : '';
-        const stBadge = st === 'actionable'
-          ? `<span class="state-badge actionable">🔥 可二创</span>`
-          : (st === 'saved' ? `<span class="state-badge saved">★ 已藏</span>` : '');
-
-        const hlHtml = (item.core_highlights && item.core_highlights.length)
-          ? `<div class="highlights">${item.core_highlights.slice(0, 2).map((h) => `<div class="highlight-item"><span>${escapeHtml(h)}</span></div>`).join('')}</div>`
-          : '';
-
-        const noteText = getItemNote(item);
-        const myNote = noteText ? `<div class="note-preview">💡 ${escapeHtml(noteText)}</div>` : '';
-        const authorTag = currentAuthor === 'all' && item.author_label
-          ? `<span class="tag author">${escapeHtml(item.author_label)}</span>`
-          : '';
-        const glossTag = (item.glossary && item.glossary.length)
-          ? `<span class="tag glossary-hint">🔤 ${item.glossary.length}词注释</span>`
-          : '';
-
-        const skipLabel = st === 'skipped' ? '↩ 恢复' : '跳过';
+      mainBody.innerHTML = visible.map((c) => {
+        const pain = cardPain(c);
+        const val = cardSummary(c);
         return `
-          <article class="card state-${st}" data-key="${escapeHtml(key)}">
-            <div class="card-top">
-              <div class="repo-title-wrap">
-                <span class="repo-name">${escapeHtml(item.name)}</span>
-                ${enBadge}
-                ${stBadge}
+          <article class="ed-card" data-id="${esc(c.id)}">
+            <div class="ed-title-row">
+              <h2 class="ed-title">${esc(c.name)}</h2>
+              ${c.is_english ? `<span class="en-tag">EN</span>` : ''}
+            </div>
+            ${pain ? `<p class="pain-line">${esc(pain)}</p>` : ''}
+            <p class="val-line">${esc(val)}</p>
+            <div class="card-foot">
+              <span class="scene-chip-mini">${esc(primaryAuthor(c))} · ${esc(c.scene || c.cat)}</span>
+              <div class="foot-actions">
+                <button class="ghost-btn" data-act="skip" data-id="${esc(c.id)}">略过</button>
+                <button class="ghost-btn save" data-act="save" data-id="${esc(c.id)}">收藏</button>
               </div>
-            </div>
-            <p class="${descClass}">${escapeHtml(displayDesc)}</p>
-            ${hlHtml}
-            ${myNote}
-            <div class="tags-row">
-              ${authorTag}
-              <span class="tag star">⭐ ${item.stars}</span>
-              <span class="tag">${escapeHtml(item.cat)}</span>
-              ${glossTag}
-              <span class="tag">${escapeHtml(item.lang)}</span>
-            </div>
-            <div class="card-actions">
-              <button class="act-btn ${st === 'skipped' ? 'active-skipped' : ''}" data-act="skip" data-key="${escapeHtml(key)}" type="button">${skipLabel}</button>
-              <button class="act-btn ${st === 'saved' ? 'active-saved' : ''}" data-act="save" data-key="${escapeHtml(key)}" type="button">${st === 'saved' ? '★ 已藏' : '☆ 收藏'}</button>
-              <button class="act-btn ${st === 'actionable' ? 'active-actionable' : ''}" data-act="action" data-key="${escapeHtml(key)}" type="button">${st === 'actionable' ? '🔥 二创' : '⚡ 可二创'}</button>
-              <button class="act-btn ai-btn" data-act="ai" data-key="${escapeHtml(key)}" type="button">✨ AI拆解</button>
             </div>
           </article>
         `;
       }).join('');
     }
 
-    function openDetail(key) {
-      const item = allItems.find((x) => itemKey(x) === key);
-      if (!item) return;
-      activeRepo = item;
-      const st = getState(item);
-      const noteText = getItemNote(item);
-      const hasBilingual = Boolean(item.ai_summary_zh) || Boolean(item.is_english);
-      if (!hasBilingual) detailLangMode = 'zh';
-
-      const segHtml = hasBilingual ? `
-        <div class="seg-control" id="langSeg">
-          <button class="seg-btn ${detailLangMode === 'zh' ? 'active' : ''}" data-mode="zh" type="button">中文人话</button>
-          <button class="seg-btn ${detailLangMode === 'bilingual' ? 'active' : ''}" data-mode="bilingual" type="button">中英对照</button>
-          <button class="seg-btn ${detailLangMode === 'en' ? 'active' : ''}" data-mode="en" type="button">纯英文原版</button>
-        </div>
-      ` : '';
-
-      let mainContentHtml = '';
-      if (detailLangMode === 'en') {
-        mainContentHtml = `
-          <div class="section-label">Original Description</div>
-          <div class="bilingual-box">
-            <p class="zh-line" style="font-size:14px;">${escapeHtml(item.desc)}</p>
-            ${item.lead && item.lead !== item.desc ? `<p class="en-line">${escapeHtml(item.lead)}</p>` : ''}
+    function renderExplore() {
+      if (!activePersonId) {
+        const peopleWithRepos = DATA.people.filter((p) => p.count > 0);
+        mainBody.innerHTML = `
+          <div class="people-list">
+            ${peopleWithRepos.map((p) => `
+              <div class="person-card ${p.live ? 'live-card' : ''}" data-open-person="${esc(p.id)}">
+                <div class="person-card-main">
+                  <span class="person-card-name" style="${p.bio ? '' : 'margin-bottom:0;'}">${esc(p.name)}</span>
+                  ${p.bio ? `<p class="person-card-bio">${esc(p.bio)}</p>` : ''}
+                </div>
+                <span class="person-card-arrow">›</span>
+              </div>
+            `).join('')}
           </div>
         `;
-      } else if (detailLangMode === 'bilingual') {
-        mainContentHtml = `
-          <div class="section-label">中英对照定位</div>
-          <div class="bilingual-box">
-            <p class="zh-line">${escapeHtml(item.ai_summary_zh || item.desc)}</p>
-            <p class="en-line">${escapeHtml(item.desc)}</p>
-          </div>
-        `;
-      } else {
-        mainContentHtml = `
-          <div class="section-label">一句话人话</div>
-          <div class="bilingual-box">
-            <p class="zh-line">${escapeHtml(item.ai_summary_zh || item.desc)}</p>
-          </div>
-        `;
+        return;
       }
 
-      const highlightsHtml = (item.core_highlights && item.core_highlights.length && detailLangMode !== 'en')
-        ? `<div class="section-label">核心巧思（值得借鉴）</div><div class="highlights">${item.core_highlights.map((h) => `<div class="highlight-item"><span>${escapeHtml(h)}</span></div>`).join('')}</div>`
-        : '';
+      const personObj = DATA.people.find((p) => p.id === activePersonId);
+      const byPerson = DATA.items.filter((r) => (r.people || []).includes(activePersonId));
+      const sceneSet = Array.from(new Set(byPerson.map((r) => r.scene || r.cat || '效率微工具')));
+      const scenes = ['全部', ...sceneSet];
+      if (!scenes.includes(selectedScene)) selectedScene = '全部';
 
-      const glossaryHtml = (item.glossary && item.glossary.length)
-        ? `<div class="section-label">核心行业英文词注释（${item.glossary.length} 词）</div>
-           <div class="glossary-grid">${item.glossary.map((g) => `<div class="glossary-card"><span class="glossary-term">${escapeHtml(g.term)}</span><span class="glossary-meaning">${escapeHtml(g.meaning)}</span></div>`).join('')}</div>`
-        : '';
+      const filtered = selectedScene === '全部'
+        ? byPerson
+        : byPerson.filter((r) => (r.scene || r.cat) === selectedScene);
 
-      const bulletsHtml = (item.bullets && item.bullets.length)
-        ? `<div class="section-label">README 精华摘录</div><ul class="bullet-list">${item.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}</ul>`
-        : '';
+      const grouped = {};
+      filtered.forEach((r) => {
+        const sc = r.scene || r.cat || '效率微工具';
+        if (!grouped[sc]) grouped[sc] = [];
+        grouped[sc].push(r);
+      });
 
-      const homepageBtn = item.homepage && item.homepage.startsWith('http')
-        ? `<a class="btn btn-secondary btn-full" href="${escapeHtml(item.homepage)}" target="_blank" rel="noopener">🌐 打开项目主页 / Demo</a>`
-        : '';
+      mainBody.innerHTML = `
+        ${scenes.length > 2 ? `
+          <div class="scene-strip">
+            ${scenes.map((sc) => `
+              <button class="scene-pill ${selectedScene === sc ? 'active' : ''}" data-scene="${esc(sc)}">${esc(sc)}</button>
+            `).join('')}
+          </div>
+        ` : ''}
+        ${Object.entries(grouped).map(([sceneName, items]) => `
+          <div class="scene-group-head">${esc(sceneName)}</div>
+          ${items.map((r) => {
+            const otherCurators = (r.curators || []).filter((c) => c !== (personObj ? personObj.name : '') && c !== '开源活水');
+            const footLeft = otherCurators.length ? otherCurators.join(' · ') : r.owner || r.full_name;
+            const st = getState(r);
+            return `
+              <div class="compact-card" data-id="${esc(r.id)}">
+                <div class="compact-top">
+                  <span class="compact-title">${esc(r.name)}</span>
+                  <span class="compact-meta">★ ${fmtStars(r.stars)}${st === 'saved' ? ' · 已藏' : ''}</span>
+                </div>
+                <p class="compact-val">${esc(cardSummary(r))}</p>
+                <div class="compact-foot">
+                  <span>${esc(footLeft)}</span>
+                  ${r.is_english ? `<span class="en-tag">EN</span>` : ''}
+                </div>
+              </div>
+            `;
+          }).join('')}
+        `).join('')}
+      `;
+    }
 
-      const repoActions = item.mirror
-        ? `<a class="btn btn-secondary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开原仓库</a>
-           <a class="btn btn-secondary" href="${escapeHtml(item.mirror)}" target="_blank" rel="noopener">私有镜像仓</a>`
-        : `<a class="btn btn-secondary btn-full" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">打开 GitHub 原仓库</a>`;
+    function renderShelf() {
+      const savedList = DATA.items.filter((r) => getState(r) === 'saved');
+      const skippedList = DATA.items.filter((r) => getState(r) === 'skipped');
+      const list = shelfShowSkipped ? skippedList : savedList;
 
-      elSheetBody.innerHTML = `
-        <div class="sheet-header">
-          <h2 class="sheet-title">${escapeHtml(item.name)}</h2>
-          <button class="close-btn" id="closeSheetBtn" type="button" aria-label="关闭">✕</button>
-        </div>
-        <div class="sheet-meta">
-          <span>👤 ${escapeHtml(item.author_label || item.author || '')}</span>
-          <span>· ⭐ ${item.stars}</span>
-          <span>· ${escapeHtml(item.cat)}</span>
-          <span>· ${escapeHtml(item.lang)}</span>
-          <span>· ${formatSize(item.size_kb)}</span>
-        </div>
-        <div class="action-grid" style="margin-top:0;margin-bottom:12px;">
-          <button class="btn btn-primary" id="sheetAiBtn" type="button">✨ 复制 AI 拆解</button>
-          <a class="btn btn-secondary" href="https://gemini.google.com/app" target="_blank" rel="noopener">🚀 打开 Gemini</a>
-          <button class="btn btn-amber btn-full" id="sheetExportOneBtn" type="button">📝 复制单卡 Obsidian Markdown</button>
-        </div>
-        ${segHtml}
-        ${mainContentHtml}
-        ${highlightsHtml}
-        ${glossaryHtml}
-        ${bulletsHtml}
-        <div class="section-label">我的二创与灵感备注（存在手机本地）</div>
-        <textarea class="idea-textarea" id="ideaNoteInput" placeholder="写下想借鉴到自己产品的切入点...">${escapeHtml(noteText)}</textarea>
-        <div class="action-grid">
-          <button class="btn ${st === 'saved' ? 'btn-primary' : 'btn-secondary'}" id="sheetSaveBtn" type="button">${st === 'saved' ? '★ 已收藏' : '☆ 收藏待拆解'}</button>
-          <button class="btn ${st === 'actionable' ? 'btn-amber' : 'btn-secondary'}" id="sheetActionBtn" type="button">${st === 'actionable' ? '🔥 已标可二创' : '⚡ 标记可二创'}</button>
-          ${repoActions}
-          ${homepageBtn}
+      mainBody.innerHTML = `
+        ${list.length === 0
+          ? `<div class="done-card">
+               <div class="done-mark" style="font-size:20px;">${shelfShowSkipped ? '暂无已略过' : '藏书尚空'}</div>
+               <p class="done-sub" style="margin-bottom:0;">${shelfShowSkipped ? '略过的卡片会安静退到这里。' : '遇到真正击中你的项目，轻点「收藏」留在这里。'}</p>
+             </div>`
+          : list.map((r) => {
+              const n = getNote(r);
+              return `
+                <div class="compact-card" data-id="${esc(r.id)}">
+                  <div class="compact-top">
+                    <span class="compact-title">${esc(r.name)}</span>
+                    <span class="compact-meta">${esc(r.scene || r.cat)}</span>
+                  </div>
+                  <p class="compact-val">${esc(cardSummary(r))}</p>
+                  ${!shelfShowSkipped && n ? `<div class="shelf-note-quote">${esc(n)}</div>` : ''}
+                  ${shelfShowSkipped ? `
+                    <div class="compact-foot" style="margin-top:8px;">
+                      <span>${esc(primaryAuthor(r))}</span>
+                      <button class="ghost-btn save" data-restore="${esc(r.id)}">恢复未读</button>
+                    </div>
+                  ` : ''}
+                </div>
+              `;
+            }).join('')
+        }
+
+        <div class="shelf-tools">
+          <button class="quiet-link" id="toggleSkippedBtn">${shelfShowSkipped ? '← 回到藏书' : `已略过 (${skippedList.length})`}</button>
+          <span>·</span>
+          <button class="quiet-link" id="exportMdBtn">导出 Markdown</button>
+          <span>·</span>
+          <button class="quiet-link" id="backupJsonBtn">备份数据</button>
+          <span>·</span>
+          <button class="quiet-link" id="restoreJsonBtn">恢复数据</button>
+          <span>·</span>
+          <button class="quiet-link" id="themeBtn">切换浅/深色</button>
         </div>
       `;
 
-      document.getElementById('closeSheetBtn').onclick = closeDetail;
-      document.getElementById('sheetAiBtn').onclick = () => copyText(buildAiDeconstructPrompt(item), '已复制拆解指令（含 README），去 Gemini 粘贴开聊');
-      document.getElementById('sheetExportOneBtn').onclick = () => copyText(buildObsidianMarkdown([item]), '已复制 Obsidian 知识卡片 Markdown');
-
-      const seg = document.getElementById('langSeg');
-      if (seg) {
-        seg.addEventListener('click', (e) => {
-          const b = e.target.closest('.seg-btn');
-          if (!b) return;
-          detailLangMode = b.dataset.mode;
-          openDetail(key);
-        });
-      }
-
-      document.getElementById('sheetSaveBtn').onclick = () => {
-        setState(item, getState(item) === 'saved' ? 'unread' : 'saved');
-        openDetail(key);
-        renderList();
+      document.getElementById('toggleSkippedBtn').onclick = () => {
+        shelfShowSkipped = !shelfShowSkipped;
+        render();
       };
-      document.getElementById('sheetActionBtn').onclick = () => {
-        setState(item, getState(item) === 'actionable' ? 'unread' : 'actionable');
-        openDetail(key);
-        renderList();
+      document.getElementById('exportMdBtn').onclick = () => exportMarkdown(savedList);
+      document.getElementById('backupJsonBtn').onclick = () => backupJson();
+      document.getElementById('restoreJsonBtn').onclick = () => document.getElementById('restoreFile').click();
+      document.getElementById('themeBtn').onclick = () => {
+        const cur = document.documentElement.getAttribute('data-theme');
+        const next = cur === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem(STORAGE_THEME, next);
       };
-
-      const noteInput = document.getElementById('ideaNoteInput');
-      noteInput.addEventListener('input', () => {
-        const val = noteInput.value.trim();
-        delete notes[item.name];
-        delete notes[item.id];
-        if (val) notes[key] = val;
-        else delete notes[key];
-        saveNotes();
-        renderList();
-      });
-
-      elBackdrop.classList.add('open');
-      elSheet.classList.add('open');
-      elSheet.setAttribute('aria-hidden', 'false');
     }
 
-    function closeDetail() {
-      elBackdrop.classList.remove('open');
-      elSheet.classList.remove('open');
-      elSheet.setAttribute('aria-hidden', 'true');
-      activeRepo = null;
-    }
-
-    function triggerShuffle() {
-      const pool = allItems.filter((x) =>
-        x.size_kb > 0 &&
-        getState(x) === 'unread' &&
-        (currentAuthor === 'all' || x.author === currentAuthor) &&
-        (currentCat === '全部' || x.cat === currentCat) &&
-        (!currentIntent || (x.intent_tags || []).includes(currentIntent))
-      );
-      if (!pool.length) {
-        showToast('当前筛选下没有更多未读项目啦');
-        return;
-      }
-      const copy = [...pool];
-      const picked = [];
-      for (let i = 0; i < 5 && copy.length; i++) {
-        const idx = Math.floor(Math.random() * copy.length);
-        picked.push(itemKey(copy.splice(idx, 1)[0]));
-      }
-      switchTab('all');
-      shuffleBatchIds = picked;
-      renderList();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function switchTab(tab) {
-      currentTab = tab;
-      shuffleBatchIds = null;
-      document.getElementById('tabAll').classList.toggle('active', tab === 'all');
-      document.getElementById('tabFav').classList.toggle('active', tab === 'fav');
-      document.getElementById('tabExport').classList.toggle('active', tab === 'export');
-      renderList();
-    }
-
-    // Event bindings
-    elCreators.addEventListener('click', (e) => {
-      const btn = e.target.closest('.creator-pill');
-      if (!btn) return;
-      shuffleBatchIds = null;
-      currentAuthor = btn.dataset.author;
-      renderCreators();
-      renderList();
-    });
-
-    elCats.addEventListener('click', (e) => {
-      const btn = e.target.closest('.cat-pill');
-      if (!btn) return;
-      shuffleBatchIds = null;
-      currentCat = btn.dataset.cat;
-      renderCats();
-      renderList();
-    });
-
-    elIntents.addEventListener('click', (e) => {
-      const btn = e.target.closest('.intent-pill');
-      if (!btn) return;
-      shuffleBatchIds = null;
-      currentIntent = currentIntent === btn.dataset.intent ? '' : btn.dataset.intent;
-      renderIntents();
-      renderList();
-    });
-
-    elList.addEventListener('click', (e) => {
-      const actBtn = e.target.closest('.act-btn');
-      if (actBtn) {
-        e.stopPropagation();
-        const k = actBtn.dataset.key;
-        const item = allItems.find((x) => itemKey(x) === k);
-        if (!item) return;
-        const act = actBtn.dataset.act;
-        if (act === 'ai') {
-          copyText(buildAiDeconstructPrompt(item), '已复制拆解指令（含 README），去 Gemini 粘贴开聊');
-          return;
-        }
-        if (act === 'skip') {
-          const next = getState(item) === 'skipped' ? 'unread' : 'skipped';
-          setState(item, next);
-          showToast(next === 'skipped' ? '已跳过，不再进入随机池' : '已恢复到未读');
-        } else if (act === 'save') {
-          const next = getState(item) === 'saved' ? 'unread' : 'saved';
-          setState(item, next);
-          showToast(next === 'saved' ? '已加入收藏 ★' : '已取消收藏');
-        } else if (act === 'action') {
-          const next = getState(item) === 'actionable' ? 'unread' : 'actionable';
-          setState(item, next);
-          showToast(next === 'actionable' ? '已标记为「可二创」🔥' : '已取消可二创标记');
-        }
-        renderList();
-        return;
-      }
-      const card = e.target.closest('.card');
-      if (card) {
-        detailLangMode = 'bilingual';
-        openDetail(card.dataset.key);
-      }
-    });
-
-    elSearch.addEventListener('input', () => {
-      shuffleBatchIds = null;
-      elClear.classList.toggle('show', elSearch.value.length > 0);
-      renderList();
-    });
-
-    elClear.addEventListener('click', () => {
-      elSearch.value = '';
-      elClear.classList.remove('show');
-      renderList();
-    });
-
-    elSort.addEventListener('change', () => {
-      shuffleBatchIds = null;
-      renderList();
-    });
-
-    document.getElementById('shuffleBtn').addEventListener('click', triggerShuffle);
-    elShuffleAction.addEventListener('click', () => {
-      if (elShuffleBanner.classList.contains('complete')) {
-        triggerShuffle();
+    function copyText(text, okMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(okMsg)).catch(() => fallbackCopy(text, okMsg));
       } else {
-        shuffleBatchIds = null;
-        renderList();
+        fallbackCopy(text, okMsg);
       }
-    });
+    }
 
-    document.getElementById('favSubTabs').addEventListener('click', (e) => {
-      const btn = e.target.closest('.fav-tab');
-      if (!btn) return;
-      favSubTab = btn.dataset.sub;
-      document.querySelectorAll('#favSubTabs .fav-tab').forEach((b) => b.classList.toggle('active', b === btn));
-      updateCounters();
-      renderList();
-    });
+    function fallbackCopy(text, okMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(okMsg);
+      } catch (_) {
+        showToast('复制失败，请手动长按复制');
+      }
+      document.body.removeChild(ta);
+    }
 
-    document.getElementById('toggleSkippedBtn').addEventListener('click', () => {
-      favSubTab = favSubTab === 'skipped' ? 'all' : 'skipped';
-      document.querySelectorAll('#favSubTabs .fav-tab').forEach((b) => b.classList.toggle('active', b.dataset.sub === favSubTab));
-      updateCounters();
-      renderList();
-    });
+    function exportMarkdown(savedList) {
+      if (!savedList.length) {
+        showToast('藏书还是空的');
+        return;
+      }
+      const lines = [
+        '---',
+        `created: ${todayKey()}`,
+        'tags: [拾源, GitHub灵感]',
+        '---',
+        '',
+        `# 拾源藏书（${todayKey()}）`,
+        ''
+      ];
+      savedList.forEach((r) => {
+        lines.push(`## ${r.name}`);
+        lines.push(`- 链接：${r.url}`);
+        lines.push(`- 来源：${primaryAuthor(r)} · ${r.scene || r.cat} · ★ ${r.stars}`);
+        lines.push(`- 要点：${cardSummary(r)}`);
+        const n = getNote(r);
+        if (n) lines.push(`- 认知触动：${n}`);
+        lines.push('');
+      });
+      copyText(lines.join('\n'), `已复制 ${savedList.length} 篇藏书 Markdown`);
+    }
 
-    document.getElementById('exportScopeTabs').addEventListener('click', (e) => {
-      const btn = e.target.closest('.fav-tab');
-      if (!btn) return;
-      exportScope = btn.dataset.scope;
-      document.querySelectorAll('#exportScopeTabs .fav-tab').forEach((b) => b.classList.toggle('active', b === btn));
-      renderExportPanel();
-    });
-
-    document.getElementById('copyExportBtn').addEventListener('click', () => {
-      const txt = elExportPreview.value;
-      if (!txt || txt.startsWith('当前筛选')) return showToast('还没有可导出的笔记');
-      copyText(txt, '已复制 Obsidian Markdown 知识卡片');
-    });
-
-    document.getElementById('downloadExportBtn').addEventListener('click', () => {
-      const txt = elExportPreview.value;
-      if (!txt || txt.startsWith('当前筛选')) return showToast('还没有可导出的笔记');
-      const blob = new Blob([txt], { type: 'text/markdown;charset=utf-8' });
+    function backupJson() {
+      const payload = JSON.stringify({ exported_at: new Date().toISOString(), states, notes }, null, 2);
+      const blob = new Blob([payload], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = `radar-notes-${todayStr()}.md`;
+      a.download = `picksource-backup-${todayKey()}.json`;
       a.click();
       URL.revokeObjectURL(a.href);
-      showToast('已下载 .md 知识卡片');
-    });
-
-    const elWebhook = document.getElementById('webhookInput');
-    elWebhook.value = localStorage.getItem(STORAGE_WEBHOOK) || '';
-    elWebhook.addEventListener('change', () => {
-      localStorage.setItem(STORAGE_WEBHOOK, elWebhook.value.trim());
-      showToast('Webhook 地址已保存在本地');
-    });
-
-    document.getElementById('tabAll').addEventListener('click', () => switchTab('all'));
-    document.getElementById('tabFav').addEventListener('click', () => switchTab('fav'));
-    document.getElementById('tabExport').addEventListener('click', () => switchTab('export'));
-    elBackdrop.addEventListener('click', closeDetail);
-
-    // Service Worker + Manual Refresh
-    let swReg = null;
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('/radar/sw.js').then((reg) => { swReg = reg; }).catch(() => {});
+      showToast('已下载本地 JSON 备份');
     }
 
-    async function loadData(forceFresh = false) {
-      const url = forceFresh ? `/radar/data.json?t=${Date.now()}` : '/radar/data.json?v=6';
-      const opts = forceFresh ? { cache: 'no-store' } : {};
-      const r = await fetch(url, opts);
-      const data = await r.json();
-      allItems = data.items || [];
-      allCreators = data.creators || [];
-      migrateLegacyFavs(allItems);
-      updateCounters();
-      renderCreators();
-      renderList();
-      return allItems.length;
-    }
-
-    document.getElementById('refreshBtn').addEventListener('click', async () => {
-      const btn = document.getElementById('refreshBtn');
-      btn.classList.add('spinning');
-      try {
-        if (swReg) {
-          await swReg.update().catch(() => {});
-          if (swReg.waiting) {
-            swReg.waiting.postMessage({ type: 'SKIP_WAITING' });
-            window.location.reload();
-            return;
+    document.getElementById('restoreFile').onchange = (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || '{}'));
+          if (parsed.states && typeof parsed.states === 'object') {
+            states = Object.assign({}, states, parsed.states);
+            saveStates();
           }
+          if (parsed.notes && typeof parsed.notes === 'object') {
+            notes = Object.assign({}, notes, parsed.notes);
+            saveNotes();
+          }
+          render();
+          showToast('备份已恢复');
+        } catch (_) {
+          showToast('备份文件格式不对');
         }
-        const total = await loadData(true);
-        showToast(`已刷新最新数据（共 ${total} 个项目）`);
-      } catch {
-        showToast('刷新失败，请检查网络连接');
-      } finally {
-        setTimeout(() => btn.classList.remove('spinning'), 350);
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    };
+
+    function buildGeminiPrompt(card, mode) {
+      const base = `项目名称：${card.name}\n仓库地址：${card.url}\n项目简介：${card.desc || cardSummary(card)}\n`;
+      if (mode === 'horiz') {
+        return `你是一位资深全栈产品架构师。请用「水平 1-2-3 速览框架」用通俗中文帮我拆解这个 GitHub 项目：\n${base}\n1. 【现象与痛点】它解决了谁在什么场景下的具体痛点？\n2. 【核心机制】输入 → 处理 → 输出链路中最巧妙的 1–2 个设计是什么？\n3. 【黑话翻译与迁移】挑 3 个关键英文术语讲人话，并给一条适合我（个人效率/内容创作）的极简借鉴点。`;
+      }
+      return `你是一位资深全栈产品架构师。请用「垂直剥洋葱深挖法」帮我彻底吃透这个 GitHub 项目：\n${base}\n1. 【表层定位】一句话向非技术人说清它存在的理由与增量价值。\n2. 【底层原理】剥开外壳，它最值得学习的工程/产品第一性原理是什么？\n3. 【认知改写】它挑战了什么常见的旧认知？如果我周末花半天做极简平替或写一篇深度长文，切入点在哪？`;
+    }
+
+    function openDetail(card) {
+      activeCard = card;
+      const isSaved = getState(card) === 'saved';
+      const saveBtn = document.getElementById('detailSaveBtn');
+      saveBtn.textContent = isSaved ? '已收藏' : '收藏';
+      saveBtn.className = `ghost-btn ${isSaved ? 'saved' : 'save'}`;
+
+      const noteVal = getNote(card);
+      const showNoteEditor = noteExpanded || Boolean(noteVal);
+      const highlights = (card.core_highlights && card.core_highlights.length)
+        ? card.core_highlights
+        : (card.bullets || []).slice(0, 3);
+      const hasGlossary = Array.isArray(card.glossary) && card.glossary.length > 0;
+      const pain = cardPain(card);
+
+      detailBody.innerHTML = `
+        <div class="eyebrow">
+          <span>${esc(primaryAuthor(card))} · ${esc(card.scene || card.cat)}</span>
+          <span>★ ${fmtStars(card.stars)}</span>
+        </div>
+        <h1 class="ed-title" style="font-size:24px;margin-bottom:6px;">${esc(card.name)}</h1>
+
+        ${card.is_english ? `
+          <div class="seg-bar" id="segBar">
+            <button data-m="zh" class="${langMode === 'zh' ? 'active' : ''}">中文人话</button>
+            <button data-m="bi" class="${langMode === 'bi' ? 'active' : ''}">中英对照${hasGlossary ? ' + 术语' : ''}</button>
+          </div>
+        ` : '<div style="height:10px;"></div>'}
+
+        ${pain ? `
+          <div class="d-block">
+            <div class="d-label">核心痛点</div>
+            <p class="d-text">${esc(pain)}</p>
+          </div>
+        ` : ''}
+
+        ${card.solution ? `
+          <div class="d-block">
+            <div class="d-label">解法</div>
+            <p class="d-text">${esc(card.solution)}</p>
+          </div>
+        ` : ''}
+
+        <div class="d-block">
+          <div class="d-label">${card.incremental_value ? '增量价值' : '一句话看懂'}</div>
+          <p class="val-line" style="margin:0;">${esc(cardSummary(card))}</p>
+        </div>
+
+        ${highlights.length ? `
+          <div class="d-block">
+            <div class="d-label">值得借鉴的巧思</div>
+            <ul class="d-list">
+              ${highlights.map((h) => `<li>${esc(h)}</li>`).join('')}
+            </ul>
+          </div>
+        ` : ''}
+
+        ${card.is_english && langMode === 'bi' ? `
+          <div class="d-block">
+            <div class="d-label">英文原版</div>
+            <p class="d-text" style="color:var(--ink-2);font-style:italic;">${esc(card.desc || card.lead || '')}</p>
+            ${hasGlossary ? `
+              <div class="glossary-box">
+                <div class="d-label" style="margin-bottom:8px;">行业英文词注释</div>
+                ${card.glossary.map((g) => `
+                  <div class="gloss-item"><span class="gloss-term">${esc(g.term)}</span>${esc(g.meaning)}</div>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
+        ` : ''}
+
+        <div class="note-box">
+          ${showNoteEditor ? `
+            <div class="d-label">我的认知触动</div>
+            <textarea class="note-area" id="noteInput" rows="2" placeholder="旧认知 → 新视角">${esc(noteVal)}</textarea>
+          ` : `
+            <button class="note-toggle" id="openNoteBtn">＋ 记一句认知触动（可选）</button>
+          `}
+        </div>
+
+        <div class="detail-quiet-bar">
+          <button class="quiet-link" id="copyGeminiHoriz">发给 Gemini · 水平速览</button>
+          <span>|</span>
+          <button class="quiet-link" id="copyGeminiVert">发给 Gemini · 垂直深挖</button>
+          <span>|</span>
+          <a class="quiet-link" href="${esc(card.url)}" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      `;
+
+      const segBar = document.getElementById('segBar');
+      if (segBar) {
+        segBar.onclick = (e) => {
+          const b = e.target.closest('button');
+          if (!b) return;
+          langMode = b.dataset.m;
+          openDetail(card);
+        };
+      }
+
+      const openNoteBtn = document.getElementById('openNoteBtn');
+      if (openNoteBtn) {
+        openNoteBtn.onclick = () => {
+          noteExpanded = true;
+          openDetail(card);
+          const ni = document.getElementById('noteInput');
+          if (ni) ni.focus();
+        };
+      }
+
+      const noteInput = document.getElementById('noteInput');
+      if (noteInput) {
+        noteInput.oninput = (e) => {
+          const val = e.target.value.trim();
+          setNote(card, val);
+          if (val && getState(card) !== 'saved') setState(card, 'saved');
+          render();
+        };
+      }
+
+      document.getElementById('copyGeminiHoriz').onclick = () => copyText(buildGeminiPrompt(card, 'horiz'), '已复制水平速览指令');
+      document.getElementById('copyGeminiVert').onclick = () => copyText(buildGeminiPrompt(card, 'vert'), '已复制垂直深挖指令');
+      detailOverlay.classList.add('open');
+    }
+
+    function render() {
+      renderHeader();
+      if (tab === 'today') renderToday();
+      else if (tab === 'explore') renderExplore();
+      else renderShelf();
+      mainBody.scrollTop = 0;
+    }
+
+    mainBody.addEventListener('click', (e) => {
+      const openPerson = e.target.closest('[data-open-person]');
+      if (openPerson) {
+        activePersonId = openPerson.dataset.openPerson;
+        selectedScene = '全部';
+        render();
+        return;
+      }
+      const sceneBtn = e.target.closest('[data-scene]');
+      if (sceneBtn) {
+        selectedScene = sceneBtn.dataset.scene;
+        renderExplore();
+        return;
+      }
+      const restoreBtn = e.target.closest('[data-restore]');
+      if (restoreBtn) {
+        e.stopPropagation();
+        const item = BY_ID.get(restoreBtn.dataset.restore);
+        if (item) {
+          setState(item, null);
+          showToast('已恢复未读');
+          render();
+        }
+        return;
+      }
+      const act = e.target.closest('[data-act]');
+      if (act) {
+        e.stopPropagation();
+        const item = BY_ID.get(act.dataset.id);
+        const cardEl = act.closest('.ed-card');
+        if (!item || !cardEl) return;
+        cardEl.classList.add('fading');
+        setTimeout(() => {
+          setState(item, act.dataset.act === 'save' ? 'saved' : 'skipped');
+          showToast(act.dataset.act === 'save' ? '已收入藏书' : '已略过');
+          render();
+        }, 200);
+        return;
+      }
+      const cardEl = e.target.closest('.ed-card, .compact-card');
+      if (cardEl) {
+        const item = BY_ID.get(cardEl.dataset.id);
+        if (item) {
+          langMode = 'zh';
+          noteExpanded = false;
+          openDetail(item);
+        }
       }
     });
 
-    // Boot
-    ensureDaily();
-    renderCats();
-    renderIntents();
+    document.getElementById('closeDetail').onclick = () => detailOverlay.classList.remove('open');
+    document.getElementById('detailSaveBtn').onclick = () => {
+      if (!activeCard) return;
+      const next = getState(activeCard) === 'saved' ? null : 'saved';
+      setState(activeCard, next);
+      openDetail(activeCard);
+      render();
+      showToast(next === 'saved' ? '已收入藏书' : '已移出藏书');
+    };
+
+    document.querySelectorAll('.tab').forEach((btn) => {
+      btn.onclick = () => {
+        tab = btn.dataset.tab;
+        if (tab === 'explore') {
+          activePersonId = null;
+          selectedScene = '全部';
+        }
+        shelfShowSkipped = false;
+        document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b === btn));
+        render();
+      };
+    });
+
+    async function loadData(silent = false) {
+      const resp = await fetch('/radar/data.json?t=' + Date.now(), { cache: 'no-cache' });
+      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      const json = await resp.json();
+      DATA = {
+        people: Array.isArray(json.people) ? json.people : [],
+        items: Array.isArray(json.items) ? json.items : []
+      };
+      BY_ID = new Map();
+      DATA.items.forEach((it) => {
+        BY_ID.set(it.id, it);
+        if (it.full_name) BY_ID.set(it.full_name, it);
+      });
+      if (!silent) {
+        pickBatch(false);
+        render();
+      }
+    }
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/radar/sw.js').catch(() => {});
+    }
+
+    loadAndMigrateStorage();
     loadData(false).catch(() => {
-      elList.innerHTML = '<div class="empty-state">加载数据失败，请点右上角 ↻ 重试</div>';
+      mainBody.innerHTML = `<div class="done-card"><div class="done-mark" style="font-size:18px;">加载失败</div><p class="done-sub">请检查网络后刷新重试。</p></div>`;
     });
   </script>
 </body>
