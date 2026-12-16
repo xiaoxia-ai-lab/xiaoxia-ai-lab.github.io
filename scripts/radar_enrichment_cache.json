@@ -2704,5 +2704,145 @@
     "is_english": true,
     "ai_summary_zh": "网络搜索、乔木写作风格和人工智能生成图像的内容创作技巧。当用户请求撰写具有特定风格的文章时使用",
     "translated_at": "2026-12-15T04:25:51Z"
+  },
+  "walidboulanouar/freefall": {
+    "is_english": true,
+    "ai_summary_zh": "OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "anshpay/simbox": {
+    "is_english": true,
+    "ai_summary_zh": "用于移动和 Apple 开发的开源执行结构：Linux x86sim/KVM/Android、出站 Mac/设备网格、策略路由、.simtrace/.simstate 和视觉扫描。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "covex-code/covex-neuron": {
+    "is_english": true,
+    "ai_summary_zh": "基于 vLLM 构建的性能设计生产 LLM 推理引擎和适用于 AWS Trainium 的 NKI 内核堆栈。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "ibelick/skills": {
+    "is_english": true,
+    "ai_summary_zh": "与代理一起做事。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/improve": {
+    "is_english": true,
+    "ai_summary_zh": "使用最有能力的模型来审核您的代码库并编写更便宜的模型执行计划。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/next-contentlayer": {
+    "is_english": true,
+    "ai_summary_zh": "具有 Next.js 13 应用程序目录、Contentlayer、Tailwind CSS 和深色模式的模板。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/app-tailwind-v4": {
+    "is_english": true,
+    "ai_summary_zh": "shadcn/ui + Tailwind v4",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/laravel-starter-kits": {
+    "is_english": true,
+    "ai_summary_zh": "Laravel PHP、Laravel Rust 和 Laravel Go 入门套件。适用于 React、Vue 和 Svelte。使用 UI SDK 构建。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/shadcn-electron-app": {
+    "is_english": true,
+    "ai_summary_zh": "Electron-vite + shadcn/ui",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/next-template-jsx": {
+    "is_english": true,
+    "ai_summary_zh": "Next.js 13 模板，用于使用 Radix UI 和 Tailiwnd CSS 构建应用程序。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/tree-to-image": {
+    "is_english": true,
+    "ai_summary_zh": "使用@vercel/og 的树到图像生成器",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/next-cms-wordpress": {
+    "is_english": true,
+    "ai_summary_zh": "根据 WordPress 数据构建的示例 Next.js 13 应用程序。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/vite-template-v3": {
+    "is_english": true,
+    "ai_summary_zh": "shadcn/ui + vite + tailwind v3 模板",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/vite-template": {
+    "is_english": true,
+    "ai_summary_zh": "使用 CodeSandbox 创建",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/shadcn-vite-geist": {
+    "is_english": true,
+    "ai_summary_zh": "使用 shadcn + vite + geist 的示例应用程序",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/crossbrowse": {
+    "is_english": true,
+    "ai_summary_zh": "用于跟踪跨客户端的元素位置的简单概念证明。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/next-app-tailwind-template": {
+    "is_english": true,
+    "ai_summary_zh": "带有应用程序目录和 Tailwind CSS 的（个人）入门模板。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/next-drupal-examples": {
+    "is_english": true,
+    "ai_summary_zh": "Drupal 的 Next.js 示例",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/simplytest-chrome": {
+    "is_english": true,
+    "ai_summary_zh": "simpletest.me 的 Google Chrome 扩展",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn/radix_bootswatch_themes": {
+    "is_english": true,
+    "ai_summary_zh": "Radix Bootswatch 主题的集合。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "vercel-labs/ui": {
+    "is_english": true,
+    "ai_summary_zh": "代理构建和驱动下一代用户界面的行为库。",
+    "translated_at": "2026-12-16T10:08:03Z"
+  },
+  "shadcn-ui/taxonomy": {
+    "is_english": true,
+    "ai_summary_zh": "使用新路由器、服务器组件和 Next.js 13 中的所有新功能构建的开源应用程序。",
+    "translated_at": "2026-12-16T10:08:04Z"
+  },
+  "eriklindernoren/ml-from-scratch": {
+    "is_english": true,
+    "ai_summary_zh": "从头开始机器学习。机器学习模型和算法的基本 NumPy 实现，重点关注可访问性。旨在涵盖从线性回归到深度学习的所有内容。",
+    "translated_at": "2026-12-16T10:08:04Z"
+  },
+  "rasbt/pattern_classification": {
+    "is_english": true,
+    "ai_summary_zh": "用于解决和理解机器学习和模式分类任务的教程和示例集合",
+    "translated_at": "2026-12-16T10:08:04Z"
+  },
+  "objcio/articles": {
+    "is_english": true,
+    "ai_summary_zh": "当前所有 objc.io 文章",
+    "translated_at": "2026-12-16T10:08:04Z"
+  },
+  "hashicorp/terraform": {
+    "is_english": true,
+    "ai_summary_zh": "Terraform 使您能够安全且可预测地创建、更改和改进基础设施。它是一个源可用的工具，可将 API 编码为声明性配置文件，这些文件可以在团队成员之间共享、视为代码、进行编辑、审查和版本控制。",
+    "translated_at": "2026-12-16T10:08:04Z"
+  },
+  "simonw/llm-gpt4all": {
+    "is_english": true,
+    "ai_summary_zh": "LLM 插件添加了对 GPT4All 模型集合的支持",
+    "translated_at": "2026-12-16T10:08:04Z"
+  },
+  "themackabu/ant": {
+    "is_english": true,
+    "ai_summary_zh": "🐜 的 javascript，一个小而雄心勃勃的运行时",
+    "translated_at": "2026-12-16T10:08:04Z"
   }
 }
