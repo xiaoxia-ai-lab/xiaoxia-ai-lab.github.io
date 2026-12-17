@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-16",
+  "last_unlock_date": "2026-12-17",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "ggerganov",
+      "name": "Georgi Gerganov",
+      "bio": "llama.cpp 与端侧本地大模型推理先锋",
+      "kind": "geek",
+      "added_at": "2026-12-17"
     },
     {
       "id": "shadcn",
@@ -71,12 +78,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "ggerganov",
-      "name": "Georgi Gerganov",
-      "bio": "llama.cpp 与端侧本地大模型推理先锋",
-      "kind": "geek"
-    },
     {
       "id": "danielmiessler",
       "name": "Daniel Miessler",
