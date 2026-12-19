@@ -2844,5 +2844,645 @@
     "is_english": true,
     "ai_summary_zh": "🐜 的 javascript，一个小而雄心勃勃的运行时",
     "translated_at": "2026-12-16T10:08:04Z"
+  },
+  "public-apis/public-apis": {
+    "is_english": true,
+    "ai_summary_zh": "免费 API 集合列表",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "mattpocock/skills": {
+    "is_english": true,
+    "ai_summary_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "deepseek-ai/deepseek-harness": {
+    "is_english": true,
+    "ai_summary_zh": "DeepSeek Harness：一切都是插件。",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "tauricresearch/tradingagents": {
+    "is_english": true,
+    "ai_summary_zh": "TradingAgents：迈向代理金融研究",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "neovim/neovim": {
+    "is_english": true,
+    "ai_summary_zh": "Vim-fork 专注于可扩展性和可用性",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "pingdotgg/t3code": {
+    "is_english": true,
+    "ai_summary_zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "danielmiessler/seclists": {
+    "is_english": true,
+    "ai_summary_zh": "SecLists 是安全测试人员的伴侣。它是安全评估期间使用的多种类型列表的集合，并收集在一个位置。列表类型包括用户名、密码、URL、敏感数据模式、模糊测试负载、Web shell 等等。",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "danielmiessler/fabric": {
+    "is_english": true,
+    "ai_summary_zh": "Fabric 是一个使用人工智能增强人类能力的开源框架。它提供了一个模块化系统，用于使用一组可在任何地方使用的众包人工智能提示来解决特定问题。",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "cjpais/handy": {
+    "is_english": true,
+    "ai_summary_zh": "一款免费、开源且可扩展的语音转文本应用程序，完全离线工作。",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "lutzroeder/netron": {
+    "is_english": true,
+    "ai_summary_zh": "用于神经网络、深度学习和机器学习模型的可视化工具",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "manaflow-ai/cmux": {
+    "is_english": true,
+    "ai_summary_zh": "基于 Ghostty 的开源 macOS 终端，带有垂直选项卡和 AI 编码代理通知。专为多任务处理、组织和可编程性而构建。",
+    "translated_at": "2026-12-19T01:57:20Z"
+  },
+  "danielmiessler/lifeos": {
+    "is_english": true,
+    "ai_summary_zh": "⛰️ LifeOS — 人工智能驱动的生活操作系统，可帮助您爬上任何您要去的地方。",
+    "translated_at": "2026-12-19T01:57:21Z"
+  },
+  "gastownhall/gastown": {
+    "is_english": true,
+    "ai_summary_zh": "Gas Town - 多代理工作区管理器",
+    "translated_at": "2026-12-19T01:57:21Z"
+  },
+  "sindresorhus/pageres": {
+    "is_english": true,
+    "ai_summary_zh": "捕获网站屏幕截图",
+    "translated_at": "2026-12-19T01:57:21Z"
+  },
+  "ggerganov/kbd-audio": {
+    "is_english": true,
+    "ai_summary_zh": "🎤⌨️ 原声键盘窃听",
+    "translated_at": "2026-12-19T01:57:21Z"
+  },
+  "ggerganov/ggwave": {
+    "is_english": true,
+    "ai_summary_zh": "小型声音数据库",
+    "translated_at": "2026-12-19T01:57:21Z"
+  },
+  "elder-plinius/t3mp3st": {
+    "is_english": true,
+    "ai_summary_zh": "自主红队平台；多代理攻击安全元工具",
+    "translated_at": "2026-12-19T01:57:21Z"
+  },
+  "arahim3/digup": {
+    "is_english": true,
+    "ai_summary_zh": "通过文件中的内容搜索您的计算机：照片、PDF、文档、录音、视频和代码。 Mac、Windows 和 Linux 设备上，基于 Google DeepMind 的 EmbeddingGemma 2 构建。",
+    "translated_at": "2026-12-19T01:57:21Z"
+  },
+  "sindresorhus/fkill-cli": {
+    "is_english": true,
+    "ai_summary_zh": "出色地杀死进程。跨平台。",
+    "translated_at": "2026-12-19T01:57:21Z"
+  },
+  "frigadehq/yogurt": {
+    "is_english": true,
+    "ai_summary_zh": "私人人工智能会议记录保留在您的计算机上。没有会议机器人。适用于 Mac、Windows 和 Linux 的免费开源软件。格兰诺拉麦片、水獭和萤火虫的替代品。",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "saadkamal/opensky": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "sindresorhus/file-type": {
+    "is_english": true,
+    "ai_summary_zh": "检测文件、流或数据的文件类型",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "sindresorhus/p-queue": {
+    "is_english": true,
+    "ai_summary_zh": "具有并发控制的 Promise 队列",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "sindresorhus/plash": {
+    "is_english": true,
+    "ai_summary_zh": "💦 将任何网站设为您的 Mac 桌面壁纸",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "ace-music/ace-music-v1-flash": {
+    "is_english": true,
+    "ai_summary_zh": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "ggerganov/imtui": {
+    "is_english": true,
+    "ai_summary_zh": "ImTui：立即模式基于文本的用户界面 C++ 库",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "mrnote-ai/mrnote": {
+    "is_english": true,
+    "ai_summary_zh": "不仅仅是 Notion、Miro 和 Microsoft Office。 MRNote 是下一代 AI 工作区，它将写作、绘图、规划以及真正的 Word、Excel、PowerPoint 和 PDF 编辑结合在一起。基于开源编辑器构建，具有协作性且随时可用。 MRNote 源自 MR Office（GitHub 上有超过 5000 颗星）。",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "ggerganov/wave-share": {
+    "is_english": true,
+    "ai_summary_zh": "通过声音进行无服务器、点对点、本地文件共享",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "handy-computer/transcribe.cpp": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 16 多个模型系列的 ggml 语音到文本推理",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "withcatai/node-llama-cpp": {
+    "is_english": true,
+    "ai_summary_zh": "使用 llama.cpp 的 node.js 绑定在计算机上本地运行 AI 模型。在生成级别的模型输出上强制执行 JSON 架构",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "openclaw/clawsweeper": {
+    "is_english": true,
+    "ai_summary_zh": "ClawSweeper 会扫描所有问题和 PR，并建议我们可以关闭哪些内容以及原因。每个 PR/Issue 每周运行一次。",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "danielmiessler/telos": {
+    "is_english": true,
+    "ai_summary_zh": "Telos 是一个开源框架，用于创建有关人类重要事物的深层上下文。",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "danielmiessler/robotsdisallowed": {
+    "is_english": true,
+    "ai_summary_zh": "最常见和最有趣的 robots.txt 禁止目录的精选列表。",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "made-in-common/img-auto-parallax": {
+    "is_english": true,
+    "ai_summary_zh": "一个 <img> 嵌入式 WebComponent，可以在设备上使任何照片栩栩如生，具有深度和视差效果。",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "danielmiessler/substrate": {
+    "is_english": true,
+    "ai_summary_zh": "人类理解、意义和进步的开源框架。",
+    "translated_at": "2026-12-19T01:57:22Z"
+  },
+  "huggingface/hf-mount": {
+    "is_english": true,
+    "ai_summary_zh": "将 Hugging Face Buckets 和存储库安装为本地文件系统。无需下载，无需复制，无需等待。",
+    "translated_at": "2026-12-19T01:57:23Z"
+  },
+  "hacker-valley-media/interceptor": {
+    "is_english": true,
+    "ai_summary_zh": "人工智能代理的浏览器自动化和计算机使用。一台 CLI 和 MCP 服务器，适用于您登录的浏览器、本机 macOS 应用程序和真正的 iPhone。",
+    "translated_at": "2026-12-19T01:57:23Z"
+  },
+  "mudler/locate-anything.cpp": {
+    "is_english": true,
+    "ai_summary_zh": "ggml 上的 Nvidia LocateAnything-3B 端口",
+    "translated_at": "2026-12-19T01:57:23Z"
+  },
+  "antfu/vscode-browse-lite": {
+    "is_english": true,
+    "ai_summary_zh": "🚀 VS Code 中的嵌入式浏览器",
+    "translated_at": "2026-12-19T01:57:23Z"
+  },
+  "arcanum-sec/sec-context": {
+    "is_english": true,
+    "ai_summary_zh": "从 150 多个来源中提取的 AI 代码安全反模式可帮助法学硕士生成更安全的代码。",
+    "translated_at": "2026-12-19T01:57:23Z"
+  },
+  "ggerganov/dot-to-ascii": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Graph::Easy 的 Graphviz 到 ASCII 转换器",
+    "translated_at": "2026-12-19T01:57:23Z"
+  },
+  "ggerganov/imgui-ws": {
+    "is_english": true,
+    "ai_summary_zh": "亲爱的 ImGui 通过 WebSockets",
+    "translated_at": "2026-12-19T01:57:23Z"
+  },
+  "serveurpersocom/acestep.cpp": {
+    "is_english": true,
+    "ai_summary_zh": "使用 GGML 的 ACE-Step 1.5 AI 音乐生成器的可移植 C++17 实现。文本 + 歌词输入，立体声 48kHz MP3 或 WAV 输出。在 CPU、CUDA、ROCm、Metal、Vulkan 上运行。",
+    "translated_at": "2026-12-19T01:57:23Z"
+  },
+  "made-in-common/sketch-svg-match": {
+    "is_english": true,
+    "ai_summary_zh": "SVG 图标的手绘草图和视觉相似度匹配引擎",
+    "translated_at": "2026-12-19T01:57:23Z"
+  },
+  "pabannier/sam3.cpp": {
+    "is_english": true,
+    "ai_summary_zh": "使用便携式 C/C++ 进行快速、最先进的图像和视频分割",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "patrikfehrenbach/h1-brain": {
+    "is_english": true,
+    "ai_summary_zh": "MCP 服务器将 AI 助手连接到 HackerOne 以进行错误赏金狩猎",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "ggerganov/hnterm": {
+    "is_english": true,
+    "ai_summary_zh": ":page_with_curl: 终端中的黑客新闻",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "ggerganov/ggmorse": {
+    "is_english": true,
+    "ai_summary_zh": "摩尔斯电码解码库",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "ggerganov/ggweb": {
+    "is_english": true,
+    "ai_summary_zh": "可在浏览器中运行的 C++ GUI 应用程序模板",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "danielmiessler/daemon": {
+    "is_english": true,
+    "ai_summary_zh": "一个开源的个人API框架。",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "danielmiessler/ladder": {
+    "is_english": true,
+    "ai_summary_zh": "自主创建和优化的系统。",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "ggerganov/whisper.spm": {
+    "is_english": true,
+    "ai_summary_zh": "Swift 包管理器的 tweet.cpp 包",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "hendrikmuhs/ccache-action": {
+    "is_english": true,
+    "ai_summary_zh": "使用 ccache 加速构建的 github 操作",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "danielmiessler/thealgorithm": {
+    "is_english": true,
+    "ai_summary_zh": "通过可验证的理想状态标准实现欣快惊喜的通用问题解决算法",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "danielmiessler/source2url": {
+    "is_english": true,
+    "ai_summary_zh": "解析源代码目录并输出 URL 列表，然后通过代理发送这些 URL。",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "danielmiessler/extractwisdom": {
+    "is_english": true,
+    "ai_summary_zh": "一个人工智能提示项目，使用人工智能从各种文本中提取智慧，从播客记录、对话、演讲、讲座、论文、文章、博客文章、论文、演示文稿或任何可以以文本形式获取的内容。",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "made-in-common/gpu-icons-search": {
+    "is_english": true,
+    "ai_summary_zh": "用于预测搜索查询的相关图标词的微型 WebGPU 模型",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "danielmiessler/yt": {
+    "is_english": true,
+    "ai_summary_zh": "yt 命令代表 YouTube Transcript，从 YouTube 中提取脚本。",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "danielmiessler/caparser": {
+    "is_english": true,
+    "ai_summary_zh": "一个快速而肮脏的 PCAP 解析器，可帮助您识别应用程序在未加密的情况下向谁发送敏感数据。",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "ggerganov/wave-gui": {
+    "is_english": true,
+    "ai_summary_zh": "另一种声音数据工具",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "danielmiessler/nginx": {
+    "is_english": true,
+    "ai_summary_zh": "我的 Nginx 配置文件，供大家使用和改进。",
+    "translated_at": "2026-12-19T01:57:24Z"
+  },
+  "danielmiessler/honeycrediptracker": {
+    "is_english": true,
+    "ai_summary_zh": "用于收集 Honey 侦听器的传入凭据和 IP 统计信息的快速脚本。",
+    "translated_at": "2026-12-19T01:57:25Z"
+  },
+  "danielmiessler/egression": {
+    "is_english": true,
+    "ai_summary_zh": "以不同级别的成功和失败来测试网络的出口控制。",
+    "translated_at": "2026-12-19T01:57:25Z"
+  },
+  "danielmiessler/securitytools": {
+    "is_english": true,
+    "ai_summary_zh": "用于收集和组织各种类型的安全工具的存储库。当新产品出现时，它们就会被添加到列表中。",
+    "translated_at": "2026-12-19T01:57:25Z"
+  },
+  "ggerganov/incppect": {
+    "is_english": true,
+    "ai_summary_zh": "在浏览器中检查 C++ 内存",
+    "translated_at": "2026-12-19T01:57:25Z"
+  },
+  "ggerganov/wtf-tui": {
+    "is_english": true,
+    "ai_summary_zh": "用于配置 WTF 终端仪表板的基于文本的 UI 工具",
+    "translated_at": "2026-12-19T01:57:25Z"
+  },
+  "nova-hunting/nova-tracer": {
+    "is_english": true,
+    "ai_summary_zh": "NOVA - 克劳德代码保护系统，防止即时注入攻击",
+    "translated_at": "2026-12-19T01:57:25Z"
+  },
+  "ggerganov/tweet2doom": {
+    "is_english": true,
+    "ai_summary_zh": "发推文玩《毁灭战士》",
+    "translated_at": "2026-12-19T01:57:25Z"
+  },
+  "danielmiessler/dnsharvester": {
+    "is_english": true,
+    "ai_summary_zh": "该工具将从给定域中获取有效的 DNS 子域。",
+    "translated_at": "2026-12-19T01:57:25Z"
+  },
+  "ggerganov/ggterm": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Vim 进行 C++ 开发的终端配置",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "monatis/ggmlc": {
+    "is_english": true,
+    "ai_summary_zh": "多框架神经网络编译器，将 PyTorch、JAX、Flax 和 Keras 模型降低为可移植的高性能 GGML 执行",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "danielmiessler/iptables": {
+    "is_english": true,
+    "ai_summary_zh": "iptables 防火墙配置模板。",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "danielmiessler/athi": {
+    "is_english": true,
+    "ai_summary_zh": "ATHI——面向政策制定者的人工智能威胁建模框架",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "ggerganov/ggwave-arduino": {
+    "is_english": true,
+    "ai_summary_zh": "Arduino 库管理器中使用的 ggwave 镜像",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "danielmiessler/techstack": {
+    "is_english": true,
+    "ai_summary_zh": "该项目作为付费服务的免费（且透明）替代方案存在，向您展示给定网站上正在运行哪些技术。",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "danielmiessler/geoharvest": {
+    "is_english": true,
+    "ai_summary_zh": "用于将 IP 地址转换为地理位置的简单脚本",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "danielmiessler/ctfsolutiontypes": {
+    "is_english": true,
+    "ai_summary_zh": "CTF 解决方案类型的集合，即不是特定 CTF 挑战的解决方案，而是这些解决方案所属的一般类别。包括针对 Web、二进制、网络、加密等的 CTF 解决方案类别。请贡献！",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "pwilkin/thinksound.cpp": {
+    "is_english": true,
+    "ai_summary_zh": "用于 ThinkSound 文本->声音效果生成的独立 C++/GGML 运行时",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "ggerganov/wordle-bg": {
+    "is_english": true,
+    "ai_summary_zh": "🇧🇬 保加利亚语 Wordle 克隆",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "ggerganov/diff-challenge": {
+    "is_english": true,
+    "ai_summary_zh": "这可能吗？",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "tarruda/neoagent": {
+    "is_english": true,
+    "ai_summary_zh": "在 Neovim 中运行的一个很好的代理工具",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "ggerganov/ggwave-java": {
+    "is_english": true,
+    "ai_summary_zh": "使用 ggwave 的 Android 最小 Java 应用程序",
+    "translated_at": "2026-12-19T01:57:26Z"
+  },
+  "yhirose/cpp-llamalib": {
+    "is_english": true,
+    "ai_summary_zh": "llama.cpp 的 C++17 单文件仅标头包装器",
+    "translated_at": "2026-12-19T01:57:27Z"
+  },
+  "ggerganov/wave-em": {
+    "is_english": true,
+    "ai_summary_zh": "浏览器中的数据通过声音传输",
+    "translated_at": "2026-12-19T01:57:27Z"
+  },
+  "ggerganov/typing-battles": {
+    "is_english": true,
+    "ai_summary_zh": "多人打字游戏（服务器：C++/WebSockets，客户端：JS）",
+    "translated_at": "2026-12-19T01:57:27Z"
+  },
+  "ggerganov/imtui-template": {
+    "is_english": true,
+    "ai_summary_zh": "简单 ImTui 应用程序的模板存储库",
+    "translated_at": "2026-12-19T01:57:27Z"
+  },
+  "ggerganov/hnreplies": {
+    "is_english": true,
+    "ai_summary_zh": "抓取黑客新闻回复",
+    "translated_at": "2026-12-19T01:57:27Z"
+  },
+  "ggerganov/intervals": {
+    "is_english": true,
+    "ai_summary_zh": "对间隔数组进行下采样",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "malteristo/magic": {
+    "is_english": true,
+    "ai_summary_zh": "将事物思考为存在的实践",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "ggerganov/morse-meme": {
+    "is_english": true,
+    "ai_summary_zh": "Bash 中的 Meme 生成器",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "stokfredrik/argus": {
+    "is_english": true,
+    "ai_summary_zh": "用于 AI 编码代理的默认取证 OSX 沙箱。",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "ogukei/virtgpu-container": {
+    "is_english": true,
+    "ai_summary_zh": "macOS 上容器中的 GPU：llama.cpp (GGML)，速度接近本机。",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "slaren/dsh-llm-llamacpp": {
+    "is_english": true,
+    "ai_summary_zh": "DeepSeek Harness 的 llama.cpp 提供程序",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "doorlessai/explainer-video": {
+    "is_english": true,
+    "ai_summary_zh": "使用纯 Three.js 和 Canvas 代码重新创建 100 多个热门 YouTube 3D 和动画频道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的视觉风格 — AI 视频成本为 0 美元。克劳德密码、法典、反重力和光标的技能。",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "rauchg/slackin": {
+    "is_english": true,
+    "ai_summary_zh": "Public Slack 组织变得简单",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "rauchg/wifi-password": {
+    "is_english": true,
+    "ai_summary_zh": "获取您所连接的 wifi 的密码 (bash)",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "rauchg/spot": {
+    "is_english": true,
+    "ai_summary_zh": "小型文件搜索实用程序 (bash)",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "rauchg/how-is-this-not-illegal": {
+    "is_english": true,
+    "ai_summary_zh": "合法使用 RSC 和 Vercel Postgres 的演示",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "rauchg/weplay": {
+    "is_english": true,
+    "ai_summary_zh": "100% 由 JavaScript 提供支持的协作 Gameboy 仿真",
+    "translated_at": "2026-12-19T01:57:28Z"
+  },
+  "rauchg/clif": {
+    "is_english": true,
+    "ai_summary_zh": "来自终端的简单终端 GIF。",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/node.websocket.js": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Node.JS 实现的与 WebSocket 兼容的实时 HTTP 服务器",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/react-postgres-components": {
+    "is_english": true,
+    "ai_summary_zh": "使用 v8 部署在 Postgres 内部运行的远程功能的实验",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/wingpt": {
+    "is_english": true,
+    "ai_summary_zh": "Win95风格的AI聊天机器人",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/vinyl": {
+    "is_english": true,
+    "ai_summary_zh": "从凹槽向上模拟的电唱机",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/xeet": {
+    "is_english": true,
+    "ai_summary_zh": "X 在安全的 Rust 和 WebAssembly 中发布渲染为 PNG 的文章，无需浏览器。",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/node.dbslayer.js": {
+    "is_english": true,
+    "ai_summary_zh": "DBSlayer (MySQL) 对 Node.JS 的支持",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/chrome-spdy-indicator": {
+    "is_english": true,
+    "ai_summary_zh": "Chrome 扩展程序可在地址栏中看到 SPDY 支持的指示符。",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/smashingnode": {
+    "is_english": true,
+    "ai_summary_zh": "我的书“Smashing Node”的存储库",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/textboxlist": {
+    "is_english": true,
+    "ai_summary_zh": "MooTools 分词器",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "rauchg/emoji-todo": {
+    "is_english": true,
+    "ai_summary_zh": "一个简单的应用程序，用于演示使用 Next.js App Router、RSC 和服务器操作轻松获取和更改数据。",
+    "translated_at": "2026-12-19T01:57:29Z"
+  },
+  "mail-0/zero": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Mail0 以您想要的方式体验电子邮件 - 第一个将您的隐私和安全放在首位的开源电子邮件应用程序。加入不和谐：https://mail0.link/discord",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "zaidmukaddam/scira": {
+    "is_english": true,
+    "ai_summary_zh": "Scira（以前称为 MiniPerplx）是一款简约的人工智能搜索引擎，可帮助您在互联网上查找信息并引用它。由 Vercel AI SDK 提供支持！",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "ethanniser/nextfaster": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Next.js 的高性能电子商务模板",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "rerun-io/rerun": {
+    "is_english": true,
+    "ai_summary_zh": "机器人数据的接口。   Rerun SDK 是一个用于机器人数据收集、训练和部署的开源工具包。它包括重新运行查看器和重新运行数据库本地来检查和查询您的数据。",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "vercel/ai": {
+    "is_english": true,
+    "ai_summary_zh": "TypeScript 的 AI 工具包。 AI SDK 由 Next.js 的创建者打造，是一个免费的开源库，用于构建人工智能驱动的应用程序和代理",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "vercel/chatbot": {
+    "is_english": true,
+    "ai_summary_zh": "由 Vercel 构建的功能齐全、可破解的 Next.js AI 聊天机器人",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "pingdotgg/uploadthing": {
+    "is_english": true,
+    "ai_summary_zh": "现代网络开发人员的文件上传",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "getezy/ezy": {
+    "is_english": true,
+    "ai_summary_zh": "🔥 gRPC/gRPC-Web 的 GUI 客户端",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "vercel/satori": {
+    "is_english": true,
+    "ai_summary_zh": "将 HTML 和 CSS 转换为 SVG 的 Enlightened 库",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "dip/cmdk": {
+    "is_english": true,
+    "ai_summary_zh": "快速、无样式的命令菜单 React 组件。",
+    "translated_at": "2026-12-19T01:57:30Z"
+  },
+  "sofn-xyz/mailing": {
+    "is_english": true,
+    "ai_summary_zh": "使用 React 构建、测试、发送电子邮件",
+    "translated_at": "2026-12-19T01:57:31Z"
+  },
+  "neondatabase/neon": {
+    "is_english": true,
+    "ai_summary_zh": "Neon：无服务器 Postgres。我们将存储和计算分开，以提供自动扩展、类似代码的数据库分支以及扩展到零。",
+    "translated_at": "2026-12-19T01:57:31Z"
+  },
+  "nvchad/nvchad": {
+    "is_english": true,
+    "ai_summary_zh": "速度极快的 Neovim 框架提供可靠的默认设置和漂亮的 UI，增强您的 Neovim 体验。",
+    "translated_at": "2026-12-19T01:57:31Z"
+  },
+  "vercel/turborepo": {
+    "is_english": true,
+    "ai_summary_zh": "编码代理的构建系统。",
+    "translated_at": "2026-12-19T01:57:31Z"
+  },
+  "schniz/fnm": {
+    "is_english": true,
+    "ai_summary_zh": "🚀 快速简单的 Node.js 版本管理器，用 Rust 构建",
+    "translated_at": "2026-12-19T01:57:31Z"
+  },
+  "modelfoxdotdev/modelfox": {
+    "is_english": true,
+    "ai_summary_zh": "ModelFox 可以轻松训练、部署和监控机器学习模型。",
+    "translated_at": "2026-12-19T01:57:31Z"
+  },
+  "authzed/spicedb": {
+    "is_english": true,
+    "ai_summary_zh": "受 Google Zanzibar 启发的开源数据库，用于可扩展地存储和查询细粒度授权数据",
+    "translated_at": "2026-12-19T01:57:31Z"
+  },
+  "simonw/s3-credentials": {
+    "is_english": true,
+    "ai_summary_zh": "用于创建访问 S3 存储桶的凭据的工具",
+    "translated_at": "2026-12-19T01:57:31Z"
   }
 }

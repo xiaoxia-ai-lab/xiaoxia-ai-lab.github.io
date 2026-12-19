@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-18",
+  "last_unlock_date": "2026-12-19",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "rauchg",
+      "name": "Guillermo Rauch",
+      "bio": "Vercel 创始人，Web 与 AI 交互前沿",
+      "kind": "geek",
+      "added_at": "2026-12-19"
     },
     {
       "id": "danielmiessler",
@@ -85,12 +92,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "rauchg",
-      "name": "Guillermo Rauch",
-      "bio": "Vercel 创始人，Web 与 AI 交互前沿",
-      "kind": "geek"
-    },
     {
       "id": "rasbt",
       "name": "Sebastian Raschka",
