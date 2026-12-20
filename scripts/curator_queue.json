@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-19",
+  "last_unlock_date": "2026-12-20",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "rasbt",
+      "name": "Sebastian Raschka",
+      "bio": "从零手写大模型与最清晰 AI 工程教材",
+      "kind": "geek",
+      "added_at": "2026-12-20"
     },
     {
       "id": "rauchg",
@@ -92,12 +99,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "rasbt",
-      "name": "Sebastian Raschka",
-      "bio": "从零手写大模型与最清晰 AI 工程教材",
-      "kind": "geek"
-    },
     {
       "id": "mitchellh",
       "name": "Mitchell Hashimoto",

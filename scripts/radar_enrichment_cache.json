@@ -3484,5 +3484,240 @@
     "is_english": true,
     "ai_summary_zh": "用于创建访问 S3 存储桶的凭据的工具",
     "translated_at": "2026-12-19T01:57:31Z"
+  },
+  "jonathanmuller/nomodem": {
+    "is_english": true,
+    "ai_summary_zh": "5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。 Wi-Fi 无线电成为一款软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收细胞扫描仪。",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "azakhary/humanoit": {
+    "is_english": true,
+    "ai_summary_zh": "开源 3D 角色编辑器，用于身体和面部雕塑、基于发丝的头发修饰、服装设计和动画。",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "lymvista/deskdive": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 开源约 10-14 MB Rust 替代方案。 <6 毫秒捕获，DeepSeek / Gemini Live / Ollama / 任何型号 + stdio MCP。",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "freecodecamp/devdocs": {
+    "is_english": true,
+    "ai_summary_zh": "API文档浏览器",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/llms-from-scratch": {
+    "is_english": true,
+    "ai_summary_zh": "在 PyTorch 中从头开始一步步实现类似 ChatGPT 的 LLM",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/deeplearning-models": {
+    "is_english": true,
+    "ai_summary_zh": "各种深度学习架构、模型和技巧的集合",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/python-machine-learning-book": {
+    "is_english": true,
+    "ai_summary_zh": "《Python机器学习（第1版）》图书代码库和信息资源",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/python-machine-learning-book-2nd-edition": {
+    "is_english": true,
+    "ai_summary_zh": "《Python机器学习（第2版）》图书代码库和信息资源",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/reasoning-from-scratch": {
+    "is_english": true,
+    "ai_summary_zh": "从头开始，一步步在 PyTorch 中实现推理 LLM",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/machine-learning-book": {
+    "is_english": true,
+    "ai_summary_zh": "使用 PyTorch 和 Scikit-Learn 进行机器学习的代码存储库",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/mlxtend": {
+    "is_english": true,
+    "ai_summary_zh": "用于 Python 数据分析和机器学习库的扩展和帮助模块库。",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/python-machine-learning-book-3rd-edition": {
+    "is_english": true,
+    "ai_summary_zh": "《Python机器学习（第3版）》书籍代码库",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/python_reference": {
+    "is_english": true,
+    "ai_summary_zh": "有用的函数、教程和其他与 Python 相关的东西",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/deep-learning-book": {
+    "is_english": true,
+    "ai_summary_zh": "“人工神经网络和深度学习简介：Python 应用实用指南”存储库",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/llm-architecture-gallery": {
+    "is_english": true,
+    "ai_summary_zh": "LLM建筑画廊源数据",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/mini-coding-agent": {
+    "is_english": true,
+    "ai_summary_zh": "最小且可读的编码代理利用 Python 实现来解释编码代理的核心组件。",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/matplotlib-gallery": {
+    "is_english": true,
+    "ai_summary_zh": "matplotlib 代码和绘图示例",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/llm-workshop-2024": {
+    "is_english": true,
+    "ai_summary_zh": "4 小时的编码研讨会，了解如何实施和使用法学硕士",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/machinelearning-qandai-book": {
+    "is_english": true,
+    "ai_summary_zh": "机器学习 Q 和 AI 书籍",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/watermark": {
+    "is_english": true,
+    "ai_summary_zh": "用于打印日期和时间戳、版本号和硬件信息的 IPython 神奇扩展",
+    "translated_at": "2026-12-20T01:44:55Z"
+  },
+  "rasbt/machine-learning-notes": {
+    "is_english": true,
+    "ai_summary_zh": "有用的机器学习代码和片段的集合（最初供我个人使用）",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "rasbt/stat479-machine-learning-fs19": {
+    "is_english": true,
+    "ai_summary_zh": "STAT 479 的课程材料：机器学习 (FS 2019)，由 Sebastian Raschka 在威斯康星大学麦迪逊分校教授",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "rasbt/stat453-deep-learning-ss20": {
+    "is_english": true,
+    "ai_summary_zh": "STAT 453：深度学习简介 @ 威斯康星大学麦迪逊分校（2020 年春季）",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "rasbt/stat453-deep-learning-ss21": {
+    "is_english": true,
+    "ai_summary_zh": "STAT 453：深度学习简介 @ 威斯康星大学麦迪逊分校（2021 年春季）",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "rasbt/stat479-deep-learning-ss19": {
+    "is_english": true,
+    "ai_summary_zh": "威斯康星大学麦迪逊分校 STAT 479：深度学习（SS 2019）课程材料",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "rasbt/pyprind": {
+    "is_english": true,
+    "ai_summary_zh": "PyPrind - Python 进度指示器实用程序",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "rasbt/algorithms_in_ipython_notebooks": {
+    "is_english": true,
+    "ai_summary_zh": "包含用 Python 实现的算法的 IPython 笔记本的存储库。",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "vectifyai/pageindex": {
+    "is_english": true,
+    "ai_summary_zh": "📑 PageIndex：无向量、基于推理的 RAG 的文档索引",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "allenai/olmo-core": {
+    "is_english": true,
+    "ai_summary_zh": "OLMo 生态系统的 PyTorch 构建块",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "qwenlm/qwen-code": {
+    "is_english": true,
+    "ai_summary_zh": "适用于终端、IDE、桌面、浏览器和聊天的开源 AI 编码代理 — MCP、子代理、技能、多模型（OpenAI/Anthropic/Gemini/Qwen）和 SDK。",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "algorithmicsuperintelligence/optillm": {
+    "is_english": true,
+    "ai_summary_zh": "优化 LLM 的推理代理",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "prefecthq/fastmcp": {
+    "is_english": true,
+    "ai_summary_zh": "🚀 构建 MCP 服务器和客户端的快速、Python 方式。",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "microsoft/kblam": {
+    "is_english": true,
+    "ai_summary_zh": "“KBLaM：知识库增强语言模型”正式实施",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "magedsaeed/generate-sequences": {
+    "is_english": true,
+    "ai_summary_zh": "一个 python 包，用于从 Pytorch（不一定是 HF 变压器）模型生成序列（贪婪和波束搜索）。",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "chocoford/excalidrawz": {
+    "is_english": true,
+    "ai_summary_zh": "【非官方】Mac 版 Excalidraw 应用程序。由纯 SwiftUI 提供支持。",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "bohdandenysenko/llm_from_scratch": {
+    "is_english": true,
+    "ai_summary_zh": "跟随 S. Raschka 的书从头开始构建法学硕士",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "d-kleine/ner_decoder": {
+    "is_english": true,
+    "ai_summary_zh": "使用 HuggingFace 通过仅解码器（自回归）LLM 进行命名实体识别",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "citation-file-format/cffconvert": {
+    "is_english": true,
+    "ai_summary_zh": "用于验证和转换 CITATION.cff 文件的命令行程序。",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "bghira/simpletuner": {
+    "is_english": true,
+    "ai_summary_zh": "适用于图像/视频/音频扩散模型的通用微调套件。",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "actuallymentor/battery": {
+    "is_english": true,
+    "ai_summary_zh": "用于管理 Apple 芯片（M1、M2、M3）Mac 电池充电状态的 CLI/GUI",
+    "translated_at": "2026-12-20T01:44:56Z"
+  },
+  "hesamsheikh/ml-retreat": {
+    "is_english": true,
+    "ai_summary_zh": "中级到高级主题的机器学习期刊。",
+    "translated_at": "2026-12-20T01:44:57Z"
+  },
+  "lightning-ai/litgpt": {
+    "is_english": true,
+    "ai_summary_zh": "20 多个高性能法学硕士，提供大规模预训练、微调和部署的方法。",
+    "translated_at": "2026-12-20T01:44:57Z"
+  },
+  "babaniyi/llms-for-recsys": {
+    "is_english": true,
+    "ai_summary_zh": "微调预训练的 GPT-2 模型，根据产品评论和元数据为用户生成个性化产品推荐",
+    "translated_at": "2026-12-20T01:44:57Z"
+  },
+  "simonw/llm-anthropic": {
+    "is_english": true,
+    "ai_summary_zh": "法学硕士可以访问 Anthropic 的模型，包括 Claude 系列",
+    "translated_at": "2026-12-20T01:44:57Z"
+  },
+  "simonw/pelican-bicycle": {
+    "is_english": true,
+    "ai_summary_zh": "LLM 基准：生成鹈鹕骑自行车的 SVG",
+    "translated_at": "2026-12-20T01:44:57Z"
+  },
+  "aidenybai/tla-ts": {
+    "is_english": true,
+    "ai_summary_zh": "经过正式验证的 TypeScript",
+    "translated_at": "2026-12-20T01:44:57Z"
+  },
+  "sindresorhus/open": {
+    "is_english": true,
+    "ai_summary_zh": "打开 URL、文件、可执行文件等内容。跨平台。",
+    "translated_at": "2026-12-20T01:44:57Z"
   }
 }
