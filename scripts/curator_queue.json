@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-20",
+  "last_unlock_date": "2026-12-21",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "mitchellh",
+      "name": "Mitchell Hashimoto",
+      "bio": "Ghostty 终端与极致工程品味代表",
+      "kind": "geek",
+      "added_at": "2026-12-21"
     },
     {
       "id": "rasbt",
@@ -99,12 +106,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "mitchellh",
-      "name": "Mitchell Hashimoto",
-      "bio": "Ghostty 终端与极致工程品味代表",
-      "kind": "geek"
-    },
     {
       "id": "hamelsmu",
       "name": "Hamel Husain",
