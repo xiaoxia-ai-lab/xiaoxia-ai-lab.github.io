@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-22",
+  "last_unlock_date": "2026-12-23",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "swyx",
+      "name": "swyx",
+      "bio": "AI Engineer 生态观察与学习方法论",
+      "kind": "geek",
+      "added_at": "2026-12-23"
     },
     {
       "id": "hamelsmu",
@@ -113,12 +120,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "swyx",
-      "name": "swyx",
-      "bio": "AI Engineer 生态观察与学习方法论",
-      "kind": "geek"
-    },
     {
       "id": "charliermarsh",
       "name": "Charlie Marsh",
