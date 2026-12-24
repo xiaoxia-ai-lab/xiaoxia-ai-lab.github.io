@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-23",
+  "last_unlock_date": "2026-12-24",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "charliermarsh",
+      "name": "Charlie Marsh",
+      "bio": "Ruff / uv 极速开发者工具链缔造者",
+      "kind": "geek",
+      "added_at": "2026-12-24"
     },
     {
       "id": "swyx",
@@ -120,12 +127,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "charliermarsh",
-      "name": "Charlie Marsh",
-      "bio": "Ruff / uv 极速开发者工具链缔造者",
-      "kind": "geek"
-    },
     {
       "id": "tiangolo",
       "name": "Sebastián Ramírez",
