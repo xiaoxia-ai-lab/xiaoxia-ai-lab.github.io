@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-24",
+  "last_unlock_date": "2026-12-25",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "tiangolo",
+      "name": "Sebastián Ramírez",
+      "bio": "FastAPI 与极致开发者体验设计者",
+      "kind": "geek",
+      "added_at": "2026-12-25"
     },
     {
       "id": "charliermarsh",
@@ -127,12 +134,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "tiangolo",
-      "name": "Sebastián Ramírez",
-      "bio": "FastAPI 与极致开发者体验设计者",
-      "kind": "geek"
-    },
     {
       "id": "jlowin",
       "name": "Jeremiah Lowin",

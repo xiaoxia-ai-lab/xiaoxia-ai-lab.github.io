@@ -3719,5 +3719,785 @@
     "is_english": true,
     "ai_summary_zh": "打开 URL、文件、可执行文件等内容。跨平台。",
     "translated_at": "2026-12-20T01:44:57Z"
+  },
+  "vllm-project/vllm": {
+    "is_english": true,
+    "ai_summary_zh": "适用于法学硕士的高吞吐量和内存高效推理和服务引擎",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "ghostty-org/ghostty": {
+    "is_english": true,
+    "ai_summary_zh": "👻 Ghostty 是一款快速、功能丰富的跨平台终端模拟器，它使用平台本机 UI 和 GPU 加速。",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "aaif-goose/goose": {
+    "is_english": true,
+    "ai_summary_zh": "开源、可扩展的 AI 代理，超越代码建议 - 使用任何 LLM 安装、执行、编辑和测试",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "lapce/lapce": {
+    "is_english": true,
+    "ai_summary_zh": "用 Rust 编写的闪电般快速且强大的代码编辑器",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "continuedev/continue": {
+    "is_english": true,
+    "ai_summary_zh": "开源编码代理",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "hashicorp/vault": {
+    "is_english": true,
+    "ai_summary_zh": "用于秘密管理、加密即服务和特权访问管理的工具",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "the-shop/mitnc": {
+    "is_english": true,
+    "ai_summary_zh": "MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC 之外的所有人",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "astral-sh/ty": {
+    "is_english": true,
+    "ai_summary_zh": "一个非常快的 Python 类型检查器和语言服务器，用 Rust 编写。",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "hashicorp/nomad": {
+    "is_english": true,
+    "ai_summary_zh": "Nomad 是一种易于使用、灵活且高性能的工作负载编排器，可以部署微服务、批处理、容器化和非容器化应用程序的组合。 Nomad 易于操作和扩展，并具有原生 Consul 和 Vault 集成。",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "arize-ai/phoenix": {
+    "is_english": true,
+    "ai_summary_zh": "人工智能可观测性和评估",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "j178/prek": {
+    "is_english": true,
+    "ai_summary_zh": "⚡ 一个用 Rust 编写的快速 Git 挂钩管理器，经过重新设计，被设计为预提交的直接替代方案。",
+    "translated_at": "2026-12-25T02:56:18Z"
+  },
+  "kelseyhightower/confd": {
+    "is_english": true,
+    "ai_summary_zh": "使用来自 etcd 或 consul 的模板和数据管理本地应用程序配置文件",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "anomalyco/blood": {
+    "is_english": true,
+    "ai_summary_zh": "一种用于构建任何东西的快速语言。",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "google/flax": {
+    "is_english": true,
+    "ai_summary_zh": "Flax 是 JAX 的神经网络库，专为灵活性而设计。",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "cloudflare/agents": {
+    "is_english": true,
+    "ai_summary_zh": "在 Cloudflare 上构建和部署 AI 代理",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "hashicorp/go-plugin": {
+    "is_english": true,
+    "ai_summary_zh": "基于 RPC 的 Golang 插件系统。",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "sai2fast/zword": {
+    "is_english": true,
+    "ai_summary_zh": "为人工智能代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都有原始字节支持。",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "mitchellh/vouch": {
+    "is_english": true,
+    "ai_summary_zh": "基于显式参与凭证的社区信任管理系统。",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "hashicorp/consul-template": {
+    "is_english": true,
+    "ai_summary_zh": "@HashiCorp Consul 和 Vault 数据的模板渲染、通知程序和主管。",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "wild-linker/wild": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 Linux 和 WebAssembly 的非常快速的链接器",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "answerdotai/ragatouille": {
+    "is_english": true,
+    "ai_summary_zh": "在任何 RAG 管道中轻松使用和训练最先进的后期交互检索方法 (ColBERT)。专为模块化和易用性而设计，并有研究支持。",
+    "translated_at": "2026-12-25T02:56:19Z"
+  },
+  "trymirai/uzu": {
+    "is_english": true,
+    "ai_summary_zh": "用于人工智能模型的高性能推理引擎",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "21ar/open-ui": {
+    "is_english": true,
+    "ai_summary_zh": "为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "mitchellh/libxev": {
+    "is_english": true,
+    "ai_summary_zh": "libxev 是一个跨平台的高性能事件循环，为非阻塞 IO、计时器、事件等提供抽象，并可在 Linux（io_uring 或 epoll）、macOS（kqueue）和 Wasm + WASI 上运行。可用作 Zig 和 C API。",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "hashicorp/go-memdb": {
+    "is_english": true,
+    "ai_summary_zh": "基于不可变基数树构建的 Golang 内存数据库",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "xikhar/pixelcore": {
+    "is_english": true,
+    "ai_summary_zh": "制作像素艺术游戏和动画的特工技能",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "mitchellh/nixos-config": {
+    "is_english": true,
+    "ai_summary_zh": "我的 NixOS 配置。",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "intellectronica/ruler": {
+    "is_english": true,
+    "ai_summary_zh": "Ruler — 对所有编码代理应用相同的规则",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "hashicorp/go-multierror": {
+    "is_english": true,
+    "ai_summary_zh": "用于将错误列表表示为单个错误的 Go (golang) 包。",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "uptrain-ai/uptrain": {
+    "is_english": true,
+    "ai_summary_zh": "UpTrain 是一个用于评估和改进生成式 AI 应用程序的开源统一平台。我们提供 20 多个预配置检查的评分（涵盖语言、代码、嵌入用例），对失败案例进行根本原因分析，并提供有关如何解决这些问题的见解。",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "ggml-org/llama.vim": {
+    "is_english": true,
+    "ai_summary_zh": "用于 LLM 辅助代码/文本完成的 Vim 插件",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "hashicorp/go-getter": {
+    "is_english": true,
+    "ai_summary_zh": "用于使用各种协议从字符串 URL 下载内容的包。",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "cloudflare/partykit": {
+    "is_english": true,
+    "ai_summary_zh": "PartyKit，为工人而设",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "agentworkforce/relay": {
+    "is_english": true,
+    "ai_summary_zh": "编码代理的基础设施",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "osprey-oss/migrate-to-uv": {
+    "is_english": true,
+    "ai_summary_zh": "将项目从 Poetry/Pipenv/pip-tools/pip 迁移到 uv 包管理器",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "vercel-labs/webreel": {
+    "is_english": true,
+    "ai_summary_zh": "将脚本化浏览器演示录制为视频",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "georgebrock/1pass": {
+    "is_english": true,
+    "ai_summary_zh": "1Password 的命令行界面",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "astral-sh/setup-uv": {
+    "is_english": true,
+    "ai_summary_zh": "使用特定版本的 https://docs.astral.sh/uv/ 设置 GitHub Actions 工作流程",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "parkmycar/compact_str": {
+    "is_english": true,
+    "ai_summary_zh": "一种内存高效的字符串类型，最多可在堆栈上存储 24* 字节",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "burntsushi/bttf": {
+    "is_english": true,
+    "ai_summary_zh": "用于日期时间算术、解析、格式化等的命令行工具。",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "hamelsmu/claude-review-loop": {
+    "is_english": true,
+    "ai_summary_zh": "Claude Code 插件：使用 Codex 进行自动代码审查循环",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "antfu/pulls.review": {
+    "is_english": true,
+    "ai_summary_zh": "审查 GitHub Pull 请求的更好方法",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "mitchellh/zig-overlay": {
+    "is_english": true,
+    "ai_summary_zh": "Zig 编译器的 Nix flake。",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "ibraheemdev/matchit": {
+    "is_english": true,
+    "ai_summary_zh": "高性能、零复制 URL 路由器。",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "hamelsmu/code_search": {
+    "is_english": true,
+    "ai_summary_zh": "中型文章的代码：“如何通过深度学习创建任意对象的自然语言语义搜索”",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "mitchellh/advent-2021-sql": {
+    "is_english": true,
+    "ai_summary_zh": "使用 SQL 的 Code 2021 来临（PostgreSQL 风格）",
+    "translated_at": "2026-12-25T02:56:20Z"
+  },
+  "answerdotai/shell_sage": {
+    "is_english": true,
+    "ai_summary_zh": "ShellSage 通过快速解决 shell 脚本混乱问题来拯救系统管理员的理智",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "hashicorp/hil": {
+    "is_english": true,
+    "ai_summary_zh": "HIL 是一种用于字符串插值的小型嵌入式语言。",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "mitchellh/zig-objc": {
+    "is_english": true,
+    "ai_summary_zh": "Zig 的 Objective-C 运行时绑定（Zig 调用 ObjC）。",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "haizelabs/verdict": {
+    "is_english": true,
+    "ai_summary_zh": "法学硕士作为法官的推理时间缩放。",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "mitchellh/vagrant-google": {
+    "is_english": true,
+    "ai_summary_zh": "GCE 的 Vagrant 提供者。",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "mitchellh/go-glint": {
+    "is_english": true,
+    "ai_summary_zh": "用于命令行工具的基于组件的 UI 框架。使用共享的、易于测试的组件轻松创建高度动态的 CLI 界面。",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "mitchellh/zig-js": {
+    "is_english": true,
+    "ai_summary_zh": "访问从 Zig 编译到 WebAssembly 的 JS 主机环境。",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "inngest/inngest-py": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 Inngest 的 Python SDK：Python 中的耐用函数和工作流程，可在任何地方托管",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "mitchellh/zig-libgc": {
+    "is_english": true,
+    "ai_summary_zh": "用于与 libgc (bdwgc) 连接的 Zig 友好库——Boehm-Demers-Weiser 保守垃圾收集器",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "hamelsmu/ktext": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Keras 预处理文本以进行深度学习的实用程序",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "mitchellh/protostructure": {
+    "is_english": true,
+    "ai_summary_zh": "通过协议缓冲区对 Go (golang) 结构类型进行编码和解码。",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "mitchellh/consulstructure": {
+    "is_english": true,
+    "ai_summary_zh": "将 Consul 数据解码为 Go (Golang) 结构并监视更新",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "charliermarsh/whisper.cpp-cli": {
+    "is_english": true,
+    "ai_summary_zh": "将 tweet.cpp 打包到预构建的、可 pip 安装的 Wheel 中，适用于 macOS 和 Linux。",
+    "translated_at": "2026-12-25T02:56:21Z"
+  },
+  "mitchellh/go-libghostty": {
+    "is_english": true,
+    "ai_summary_zh": "[镜像] libghostty-vt 的 Go 绑定。事实来源：https://tangled.org/mitchellh.com/go-libghostty",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "hamelsmu/docker_tutorial": {
+    "is_english": true,
+    "ai_summary_zh": "Medium 上文章“Docker 如何帮助您成为更高效的数据科学家”的代码和帮助程序脚本",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "mitchellh/libflightplan": {
+    "is_english": true,
+    "ai_summary_zh": "用于读取和编写各种格式的飞行计划的库。可作为 C 和 Zig 库使用。",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "mitchellh/multistep": {
+    "is_english": true,
+    "ai_summary_zh": "multistep 是一个 Go 库，用于使用离散步骤构建复杂的操作。",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "hamelsmu/seq2seq_tutorial": {
+    "is_english": true,
+    "ai_summary_zh": "中型文章“如何使用序列到序列模型创建神奇的数据产品”的代码",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "mitchellh/vim-misc": {
+    "is_english": true,
+    "ai_summary_zh": "我的 Vim 配置文件。",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "astral-experiments/ohm": {
+    "is_english": true,
+    "ai_summary_zh": "Rust 工具链的实验性分支，专为快速、高度并行的本地开发而设计。",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "mitchellh/go-wordwrap": {
+    "is_english": true,
+    "ai_summary_zh": "用于将单词包装在字符串中的 Go (golang) 库。",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "charliermarsh/script": {
+    "is_english": true,
+    "ai_summary_zh": "Script 的 JavaScript 实现，比特币的脚本语言。",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "mitchellh/zig-graph": {
+    "is_english": true,
+    "ai_summary_zh": "Zig 的有向图数据结构",
+    "translated_at": "2026-12-25T02:56:22Z"
+  },
+  "mitchellh/zig-quickjs-ng": {
+    "is_english": true,
+    "ai_summary_zh": "Quickjs-ng 的 Zig 构建和绑定",
+    "translated_at": "2026-12-25T02:56:23Z"
+  },
+  "hamelsmu/oauth-tutorial": {
+    "is_english": true,
+    "ai_summary_zh": "与 GitHub Pages 类似，但您可以选择谁可以在没有用户名和密码的情况下查看它。",
+    "translated_at": "2026-12-25T02:56:23Z"
+  },
+  "hamelsmu/nbsanity": {
+    "is_english": true,
+    "ai_summary_zh": "像 nbviewer 一样渲染笔记本，但使用 Quarto 作为渲染器",
+    "translated_at": "2026-12-25T02:56:23Z"
+  },
+  "hamelsmu/llama-inference": {
+    "is_english": true,
+    "ai_summary_zh": "美洲驼推理实验",
+    "translated_at": "2026-12-25T02:56:23Z"
+  },
+  "mitchellh/tree-sitter-hcl": {
+    "is_english": true,
+    "ai_summary_zh": "HCL（HashiCorp 配置语言）的树守护者语法，由 Terraform 等项目使用。",
+    "translated_at": "2026-12-25T02:56:23Z"
+  },
+  "hamelsmu/claudesave": {
+    "is_english": true,
+    "ai_summary_zh": "一个 Chrome 扩展程序，可将与 Claude 的对话保存到 GitHubGists 或剪贴板。",
+    "translated_at": "2026-12-25T02:56:23Z"
+  },
+  "mitchellh/go-fs": {
+    "is_english": true,
+    "ai_summary_zh": "Go 的文件系统库，到目前为止实现了 FAT 文件系统。",
+    "translated_at": "2026-12-25T02:56:23Z"
+  },
+  "mitchellh/zig-mquickjs": {
+    "is_english": true,
+    "ai_summary_zh": "Micro QuickJS 的 Zig 构建和绑定",
+    "translated_at": "2026-12-25T02:56:23Z"
+  },
+  "astral-sh/astral-codec": {
+    "is_english": true,
+    "ai_summary_zh": "Rust 的快速异步格式编码器/解码器",
+    "translated_at": "2026-12-25T02:56:23Z"
+  },
+  "mitchellh/go-grpc-net-conn": {
+    "is_english": true,
+    "ai_summary_zh": "将任何 gRPC 流转换为 Go `net.Conn` 实现。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "mitchellh/zig-libxml2": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Zig 构建系统构建的 libxml2",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "charliermarsh/semantic": {
+    "is_english": true,
+    "ai_summary_zh": "用于从文本中提取语义信息（例如日期和数字）的 Python 库。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "hamelsmu/design-research": {
+    "is_english": true,
+    "ai_summary_zh": "使用浏览器自动化代理团队进行综合网站设计研究的克劳德代码技能",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "mitchellh/tree-sitter-proto": {
+    "is_english": true,
+    "ai_summary_zh": "协议缓冲区文件 (proto3) 的树保护语法。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "charliermarsh/autobot": {
+    "is_english": true,
+    "ai_summary_zh": "GitHub Copilot，适用于您现有的代码库。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "charliermarsh/point-location": {
+    "is_english": true,
+    "ai_summary_zh": "平面细分中 Log(n) 点位置的柯克帕特里克算法。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "charliermarsh/online_boosting": {
+    "is_english": true,
+    "ai_summary_zh": "一套用于在线学习设置的增强算法。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "crate-ci/cargo-fixit": {
+    "is_english": true,
+    "ai_summary_zh": "建议的货物修复命令",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "charliermarsh/java-ml": {
+    "is_english": true,
+    "ai_summary_zh": "多种机器学习分类算法的 Java 实现。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "mitchellh/go-bnet": {
+    "is_english": true,
+    "ai_summary_zh": "Battle.net API 的 Go (golang) 客户端",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "charliermarsh/trellis": {
+    "is_english": true,
+    "ai_summary_zh": "使用 TypeScript 编写 Dockerfile 和 CI 管道。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "charliermarsh/uv-cloudflare-containers-example": {
+    "is_english": true,
+    "ai_summary_zh": "使用 uv 将 FastAPI 应用程序部署到 Cloudflare 容器。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "nekomeowww/rc": {
+    "is_english": true,
+    "ai_summary_zh": "☁️💻 可扩展的软件工厂最快的构建块。忘记代理沙箱吧，它们不是持久的、可扩展的，也不是高性能的，它们为您的代理提供计算资源，在任何地方运行任何工作负载，包括 GPU、iOS，并将它们网格在一起。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "hamelsmu/ft-drift": {
+    "is_english": true,
+    "ai_summary_zh": "检查两个 OpenAI 多轮聊天 jsonl 文件之间的数据漂移。",
+    "translated_at": "2026-12-25T02:56:24Z"
+  },
+  "charliermarsh/android-lite": {
+    "is_english": true,
+    "ai_summary_zh": "Khan Android 应用程序的 26 KB。",
+    "translated_at": "2026-12-25T02:56:25Z"
+  },
+  "charliermarsh/ocaml-sat-solvers": {
+    "is_english": true,
+    "ai_summary_zh": "用于求解 SAT 实例的 DPLL 算法的 OCaml 实现。不使用 OCaml List 库之外的任何内容。",
+    "translated_at": "2026-12-25T02:56:25Z"
+  },
+  "hamelsmu/get-lambda": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Actions 获取那些珍贵的 lambda GPU",
+    "translated_at": "2026-12-25T02:56:25Z"
+  },
+  "hamelsmu/wandb-modal-webhook": {
+    "is_english": true,
+    "ai_summary_zh": "将 W&B 模型注册表与 Modal Labs 集成的 Webhook",
+    "translated_at": "2026-12-25T02:56:25Z"
+  },
+  "hamelsmu/reverse-eng-site-skill": {
+    "is_english": true,
+    "ai_summary_zh": "一种可重用的代理技能，用于通过检测的浏览器流量和直接 HTTP 重放来发现和验证网站内部 API。",
+    "translated_at": "2026-12-25T02:56:25Z"
+  },
+  "hamelsmu/website-to-api": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Chrome 浏览器自动化对网站 API 进行逆向工程的 Claude Code 插件",
+    "translated_at": "2026-12-25T02:56:25Z"
+  },
+  "hamelsmu/wandbtocsv": {
+    "is_english": true,
+    "ai_summary_zh": "用于将 W&B 指标导出到 csv 文件的 CLI 工具。",
+    "translated_at": "2026-12-25T02:56:25Z"
+  },
+  "hamelsmu/docker-gpu": {
+    "is_english": true,
+    "ai_summary_zh": "用于 GPU 上深度学习的 Dockerfile",
+    "translated_at": "2026-12-25T02:56:25Z"
+  },
+  "charliermarsh/altcoin-analysis": {
+    "is_english": true,
+    "ai_summary_zh": "山寨币或“比特币替代品”的定量分析。",
+    "translated_at": "2026-12-25T02:56:25Z"
+  },
+  "charliermarsh/ocaml-futures": {
+    "is_english": true,
+    "ai_summary_zh": "使用 UNIX 进程和管道的真正 OCaml 未来。",
+    "translated_at": "2026-12-25T02:56:26Z"
+  },
+  "hamelsmu/notes": {
+    "is_english": true,
+    "ai_summary_zh": "哈梅尔的随机笔记",
+    "translated_at": "2026-12-25T02:56:26Z"
+  },
+  "hamelsmu/posit-python-quarto": {
+    "is_english": true,
+    "ai_summary_zh": "Posit conf::2023 Quarto for python 开发者研讨会",
+    "translated_at": "2026-12-25T02:56:26Z"
+  },
+  "charliermarsh/graph-matching": {
+    "is_english": true,
+    "ai_summary_zh": "“闭眼匹配”算法的实现，用于以在线方式生成非二分图的随机匹配。",
+    "translated_at": "2026-12-25T02:56:26Z"
+  },
+  "goodeye-labs/truesight-mcp-skills": {
+    "is_english": true,
+    "ai_summary_zh": "Truesight MCP 的代理技能。用于对输入进行评分、构建实时评估、错误分析和审核循环的分步工作流程手册。适用于 Claude Code、Cursor、ChatGPT、VS Code、Windsurf 以及任何支持代理技能标准的客户端。",
+    "translated_at": "2026-12-25T02:56:26Z"
+  },
+  "charliermarsh/mongoose-proptypes": {
+    "is_english": true,
+    "ai_summary_zh": "为您的 Mongoose 模式生成 React PropTypes。",
+    "translated_at": "2026-12-25T02:56:26Z"
+  },
+  "charliermarsh/es6-npm-boilerplate": {
+    "is_english": true,
+    "ai_summary_zh": "用于在 ES6 中创作并在 ES5 中发布的样板。",
+    "translated_at": "2026-12-25T02:56:26Z"
+  },
+  "aronchick/gloss": {
+    "is_english": true,
+    "ai_summary_zh": "生成的 PowerPoint 文件的开放基准测试看起来正确且构建正确。",
+    "translated_at": "2026-12-25T02:56:26Z"
+  },
+  "hamelsmu/stfu": {
+    "is_english": true,
+    "ai_summary_zh": "找到发出噪音的应用程序或浏览器选项卡并将其设置为 STFU。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "muellerzr/gated-discord-bot": {
+    "is_english": true,
+    "ai_summary_zh": "为 Maven 课程创建门控课程不一致",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "charliermarsh/notes": {
+    "is_english": true,
+    "ai_summary_zh": "来自各种普林斯顿计算机科学课程的 LaTeX 笔记。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "muellerzr/timesheet-writer": {
+    "is_english": true,
+    "ai_summary_zh": "API 更新我的谷歌表格以从 CLI 记录我的时间",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "charliermarsh/valid-media-queries": {
+    "is_english": true,
+    "ai_summary_zh": "验证 CSS 媒体查询。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "charliermarsh/sweet-rcss": {
+    "is_english": true,
+    "ai_summary_zh": "一个让 JavaScript 与 RCSS 结合使用的快速实验。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "charliermarsh/ios-elements": {
+    "is_english": true,
+    "ai_summary_zh": "一些 iOS 模块和 UI 元素在不同的项目中整合在一起。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "future-agi/omega": {
+    "is_english": true,
+    "ai_summary_zh": "用于长期运行、自我改进的自主 AI 代理和代理团队的下一代开源框架 (Apache-2.0)",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "wshobson/agents": {
+    "is_english": true,
+    "ai_summary_zh": "Claude Code、Codex、Cursor、OpenCode、Antigravity、GitHub Copilot 和 Pi 的插件、代理、技能和命令的市场，用 Markdown 编写一次，并由生成器通过验证和评估适应每个工具。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/uwsgi-nginx-flask-docker": {
+    "is_english": true,
+    "ai_summary_zh": "带有 uWSGI 和 Nginx 的 Docker 镜像，用于在单个容器中运行的 Python 中的 Flask 应用程序。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/uvicorn-gunicorn-fastapi-docker": {
+    "is_english": true,
+    "ai_summary_zh": "由 Gunicorn 管理的 Uvicorn 的 Docker 镜像，用于 Python 中的高性能 FastAPI Web 应用程序，并具有性能自动调整功能。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/pydantic-sqlalchemy": {
+    "is_english": true,
+    "ai_summary_zh": "将 SQLAlchemy 模型转换为 Pydantic 模型的工具",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/nginx-rtmp-docker": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Nginx 的 Docker 映像，使用 nginx-rtmp-module 模块进行实时多媒体（视频）流传输。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/dockerswarm.rocks": {
+    "is_english": true,
+    "ai_summary_zh": "Docker Swarm 模式太棒了！想法、工具和食谱。只需几分钟（而不是几周）即可获得生产就绪、分布式、HTTPS 服务的集群。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/library-skills": {
+    "is_english": true,
+    "ai_summary_zh": "图书馆代理技能",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/uwsgi-nginx-docker": {
+    "is_english": true,
+    "ai_summary_zh": "带有 uWSGI 和 Nginx 的 Docker 镜像，用于单个容器中的 Python 应用程序（如 Flask）。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/uvicorn-gunicorn-docker": {
+    "is_english": true,
+    "ai_summary_zh": "由 Gunicorn 管理的 Uvicorn 的 Docker 镜像，用于 Python 中的高性能 Web 应用程序，并具有性能自动调整功能。",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/blog-posts": {
+    "is_english": true,
+    "ai_summary_zh": "Sebastián Ramírez (@tiangolo) 的博客文章和相关代码",
+    "translated_at": "2026-12-25T02:56:27Z"
+  },
+  "tiangolo/latest-changes": {
+    "is_english": true,
+    "ai_summary_zh": "在每个 PR 自动合并后添加最新更改的 GitHub Action",
+    "translated_at": "2026-12-25T02:56:28Z"
+  },
+  "tiangolo/uvicorn-gunicorn-starlette-docker": {
+    "is_english": true,
+    "ai_summary_zh": "由 Gunicorn 管理的 Uvicorn 的 Docker 镜像，用于 Python 中的高性能 Starlette Web 应用程序，并具有性能自动调整功能。",
+    "translated_at": "2026-12-25T02:56:28Z"
+  },
+  "tiangolo/issue-manager": {
+    "is_english": true,
+    "ai_summary_zh": "如果没有人回复，在自定义延迟后自动关闭带有标签的问题。",
+    "translated_at": "2026-12-25T02:56:28Z"
+  },
+  "tiangolo/depende": {
+    "is_english": true,
+    "ai_summary_zh": "Python 框架和工具的依赖声明",
+    "translated_at": "2026-12-25T02:56:28Z"
+  },
+  "tiangolo/sandbox": {
+    "is_english": true,
+    "ai_summary_zh": "对你没用。它只是一个沙盒 GitHub 存储库，供我尝试和开发 GitHub Actions。",
+    "translated_at": "2026-12-25T02:56:29Z"
+  },
+  "tiangolo/markdown-include-variants": {
+    "is_english": true,
+    "ai_summary_zh": "Markdown 扩展用于扩展指令以包括源示例文件，还包括其变体。只对tiangolo的项目有用。不要使用它。 😅",
+    "translated_at": "2026-12-25T02:56:29Z"
+  },
+  "tiangolo/pr-push": {
+    "is_english": true,
+    "ai_summary_zh": "用于更新拉取请求分支的工作流的短期、存储库范围的令牌。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "tiangolo/latest-changes-app": {
+    "is_english": true,
+    "ai_summary_zh": "一个 GitHub 应用程序，当拉取请求合并到存储库的默认分支时更新发行说明。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "tiangolo/pr-submit": {
+    "is_english": true,
+    "ai_summary_zh": "用于创建分支和拉取请求的工作流的短期、存储库范围的令牌。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "tiangolo/artifact-viewer": {
+    "is_english": true,
+    "ai_summary_zh": "浏览已发布的 GitHub Actions 工件并将拉取请求链接到覆盖率报告。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "doctorjohn/fastar": {
+    "is_english": true,
+    "ai_summary_zh": "Rust tar 箱的高级绑定。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "tombi-toml/tombi": {
+    "is_english": true,
+    "ai_summary_zh": "TOML 格式化程序/Linter/语言服务器",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "patrick91/rich-toolkit": {
+    "is_english": true,
+    "ai_summary_zh": "Rich 的意见组件",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "pydantic/pydantic-ai": {
+    "is_english": true,
+    "ai_summary_zh": "Python 如何实现人工智能。代理、实时语音、图像生成、嵌入。每个模型，每个界面，都是端到端键入的。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "emanuelef/daily-stars-explorer": {
+    "is_english": true,
+    "ai_summary_zh": "更深入地了解您最喜欢的开源 GitHub 存储库。探索显示每日统计数据的明星趋势。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "cloudflare/wrangler-action": {
+    "is_english": true,
+    "ai_summary_zh": "🧙‍​​♀️ 使用 wrangler 和 github actions 轻松部署 cloudflare Workers 应用程序",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "tj-actions/changed-files": {
+    "is_english": true,
+    "ai_summary_zh": ":octocat：Github 操作，用于检索所有（添加、复制、修改、删除、重命名、类型更改、未合并、未知）文件和目录。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "agilepathway/label-checker": {
+    "is_english": true,
+    "ai_summary_zh": "检查拉取请求是否存在指定标签",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "actions/labeler": {
+    "is_english": true,
+    "ai_summary_zh": "自动标记拉取请求的操作",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "lucasresck/gnome-shell-extension-alt-tab-scroll-workaround": {
+    "is_english": true,
+    "ai_summary_zh": "快速修复使用 Alt+Tab（例如 VS Code 和 Chrome）在一个应用程序中切换时在另一个应用程序中重复滚动的错误",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "pydantic/logfire": {
+    "is_english": true,
+    "ai_summary_zh": "用于生产法学硕士和代理系统的人工智能可观察平台。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "15r10nk/inline-snapshot": {
+    "is_english": true,
+    "ai_summary_zh": "inline-snapshot 通过生成具有预期值的代码来提高编写测试时的效率，并使用 pytest 简化快照测试。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "hey-api/hey-api": {
+    "is_english": true,
+    "ai_summary_zh": "👨‍🚀 将 API 规范转化为生产就绪的 SDK、验证器、模拟等。 20+ 插件。每周有数百万次 npm 下载。由 Vercel、OpenCode、PayPal、AWS、Autodesk 等使用。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "fralau/mkdocs-macros-plugin": {
+    "is_english": true,
+    "ai_summary_zh": "通过在 Markdown 代码中使用变量和宏调用，在 MkDocs 中创建更丰富、更美观的页面。",
+    "translated_at": "2026-12-25T02:56:30Z"
+  },
+  "felipeftn/emoji-copy": {
+    "is_english": true,
+    "ai_summary_zh": "😄 表情符号复制是一个多功能扩展，旨在简化表情符号选择和剪贴板管理。",
+    "translated_at": "2026-12-25T02:56:31Z"
+  },
+  "zimfw/zimfw": {
+    "is_english": true,
+    "ai_summary_zh": "Zim 框架：Zsh 配置框架，具有超快的速度和模块化扩展。",
+    "translated_at": "2026-12-25T02:56:31Z"
+  },
+  "bloomberg/memray": {
+    "is_english": true,
+    "ai_summary_zh": "Memray 是 Python 的内存分析器",
+    "translated_at": "2026-12-25T02:56:31Z"
+  },
+  "astral-sh/uv": {
+    "is_english": true,
+    "ai_summary_zh": "一个非常快的 Python 包和项目管理器，用 Rust 编写。",
+    "translated_at": "2026-12-25T02:56:31Z"
   }
 }
