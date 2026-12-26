@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-25",
+  "last_unlock_date": "2026-12-26",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "jlowin",
+      "name": "Jeremiah Lowin",
+      "bio": "FastMCP 与 Agent 工具协议生态实践者",
+      "kind": "geek",
+      "added_at": "2026-12-26"
     },
     {
       "id": "tiangolo",
@@ -134,12 +141,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "jlowin",
-      "name": "Jeremiah Lowin",
-      "bio": "FastMCP 与 Agent 工具协议生态实践者",
-      "kind": "geek"
-    },
     {
       "id": "jxnl",
       "name": "Jason Liu",

@@ -4499,5 +4499,115 @@
     "is_english": true,
     "ai_summary_zh": "一个非常快的 Python 包和项目管理器，用 Rust 编写。",
     "translated_at": "2026-12-25T02:56:31Z"
+  },
+  "yetone/alma": {
+    "is_english": true,
+    "ai_summary_zh": "AI 代理工具和适用于 macOS、Windows、Linux、iPhone 和 Android 上的 herdr 的 GUI 客户端",
+    "translated_at": "2026-12-26T02:49:52Z"
+  },
+  "bndrwe/bob": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 AI 代理的 3D 建模、照明和渲染引擎。一个小文件，没有依赖关系。",
+    "translated_at": "2026-12-26T02:49:52Z"
+  },
+  "jlowin/aimages": {
+    "is_english": true,
+    "ai_summary_zh": "生成带有隐藏文本的图像",
+    "translated_at": "2026-12-26T02:49:52Z"
+  },
+  "jlowin/copychat": {
+    "is_english": true,
+    "ai_summary_zh": "📋💬 简单的代码到上下文实用程序",
+    "translated_at": "2026-12-26T02:49:52Z"
+  },
+  "jlowin/vibecheck": {
+    "is_english": true,
+    "ai_summary_zh": "✨✅ 您的代码将做出的最简单的决定。",
+    "translated_at": "2026-12-26T02:49:52Z"
+  },
+  "jlowin/claude-wt": {
+    "is_english": true,
+    "ai_summary_zh": "🌴 用于管理并行 Claude Code 实例的简单实用程序",
+    "translated_at": "2026-12-26T02:49:52Z"
+  },
+  "jlowin/git-sync": {
+    "is_english": true,
+    "ai_summary_zh": "定期同步 git 存储库的命令",
+    "translated_at": "2026-12-26T02:49:52Z"
+  },
+  "pyckamil/skyfall": {
+    "is_english": true,
+    "ai_summary_zh": "由 Gemma 和 Apple Core AI 提供支持的本地优先 macOS 计算机使用代理。它可以理解您的屏幕并提出操作建议，而无需将数据发送到云端。",
+    "translated_at": "2026-12-26T02:49:52Z"
+  },
+  "vorssaint/vorssaint-utils": {
+    "is_english": true,
+    "ai_summary_zh": "免费开源 macOS 菜单栏工具包。",
+    "translated_at": "2026-12-26T02:49:52Z"
+  },
+  "hkshoonya/nvidia-broadcast-linux": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 Linux 和 macOS 的开源 AI 摄像头和麦克风效果：背景效果、自动取景、降噪、录音和本地会议转录。",
+    "translated_at": "2026-12-26T02:49:53Z"
+  },
+  "dagster-io/dagster": {
+    "is_english": true,
+    "ai_summary_zh": "用于开发、生产和观察数据资产的编排平台。",
+    "translated_at": "2026-12-26T02:49:53Z"
+  },
+  "block/buzz": {
+    "is_english": true,
+    "ai_summary_zh": "蜂巢思维交流平台",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "kar2phi/devindex": {
+    "is_english": true,
+    "ai_summary_zh": "人工智能开发工具的索引按类别分类，将公共信号与编辑判断混合在一起。",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "sin2akshay/pokelab-mcp-gen-ui": {
+    "is_english": true,
+    "ai_summary_zh": "用于 Pokémon 卡的视觉优先 MCP 服务器 - 直接在 AI 聊天中搜索、收集和设计。",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "prefectlabs/burner-redis": {
+    "is_english": true,
+    "ai_summary_zh": "当你在逃亡时使用的 Redis",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "mrkai77/loop": {
+    "is_english": true,
+    "ai_summary_zh": "窗口管理变得优雅。",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "xdevplatform/xmcp": {
+    "is_english": true,
+    "ai_summary_zh": "X API 的 MCP 服务器",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "stephaneberle9/fastmcp-keycloak-local": {
+    "is_english": true,
+    "ai_summary_zh": "FastMCP 的本地 Keycloak 伴侣 — 使用 Keycloak OAuth 在本地开发和测试 FastMCP 服务器",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "openai/codex": {
+    "is_english": true,
+    "ai_summary_zh": "在您的终端中运行的编码代理",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "lennysnewsletter/lennys-newsletterpodcastdata": {
+    "is_english": true,
+    "ai_summary_zh": "Lenny 的播客成绩单和 Lenny 的时事通讯帖子的公共免费入门包，采用人工智能友好的降价格式。",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "blader/humanizer": {
+    "is_english": true,
+    "ai_summary_zh": "代理技能可消除文本中人工智能生成的书写痕迹",
+    "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "kuudoai/amazon-ads-mcp": {
+    "is_english": true,
+    "ai_summary_zh": "Amazon Ads MCP - Amazon Advertising API 的模型上下文协议服务器",
+    "translated_at": "2026-12-26T02:49:54Z"
   }
 }
