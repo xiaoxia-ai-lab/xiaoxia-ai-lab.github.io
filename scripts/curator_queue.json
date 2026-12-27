@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-26",
+  "last_unlock_date": "2026-12-27",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "jxnl",
+      "name": "Jason Liu",
+      "bio": "结构化输出 Instructor 与实用 AI 工程",
+      "kind": "geek",
+      "added_at": "2026-12-27"
     },
     {
       "id": "jlowin",
@@ -141,12 +148,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "jxnl",
-      "name": "Jason Liu",
-      "bio": "结构化输出 Instructor 与实用 AI 工程",
-      "kind": "geek"
-    },
     {
       "id": "mrdoob",
       "name": "Ricardo Cabello",
