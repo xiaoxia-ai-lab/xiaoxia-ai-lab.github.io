@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-27",
+  "last_unlock_date": "2026-12-28",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "mrdoob",
+      "name": "Ricardo Cabello",
+      "bio": "Three.js 之父，Web 3D 与创意图形艺术",
+      "kind": "geek",
+      "added_at": "2026-12-28"
     },
     {
       "id": "jxnl",
@@ -148,12 +155,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "mrdoob",
-      "name": "Ricardo Cabello",
-      "bio": "Three.js 之父，Web 3D 与创意图形艺术",
-      "kind": "geek"
-    },
     {
       "id": "fchollet",
       "name": "François Chollet",
