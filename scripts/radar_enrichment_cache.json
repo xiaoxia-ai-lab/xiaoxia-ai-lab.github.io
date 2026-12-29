@@ -4609,5 +4609,465 @@
     "is_english": true,
     "ai_summary_zh": "Amazon Ads MCP - Amazon Advertising API 的模型上下文协议服务器",
     "translated_at": "2026-12-26T02:49:54Z"
+  },
+  "mrdoob/three.js": {
+    "is_english": true,
+    "ai_summary_zh": "JavaScript 3D 库。",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "slidevjs/slidev": {
+    "is_english": true,
+    "ai_summary_zh": "面向开发人员的演示幻灯片",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "chroma-core/chroma": {
+    "is_english": true,
+    "ai_summary_zh": "搜索人工智能基础设施",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "robbietilton/compositor": {
+    "is_english": true,
+    "ai_summary_zh": "适用于 Mac 的 Photoshop 替代品",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "567-labs/instructor": {
+    "is_english": true,
+    "ai_summary_zh": "LLMS 的结构化输出",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "pydantic/monty": {
+    "is_english": true,
+    "ai_summary_zh": "一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "mrdoob/stats.js": {
+    "is_english": true,
+    "ai_summary_zh": "JavaScript 性能监视器",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "fursonek/smooth": {
+    "is_english": true,
+    "ai_summary_zh": "用于 Windows 11 的栏、主面板、开始和窗口切换器，用 Rust 编写",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "petergriffinjin/search-r1": {
+    "is_english": true,
+    "ai_summary_zh": "Search-R1：一种高效、可扩展的 RL 训练框架，用于基于 veRL 的推理和搜索引擎调用交错法学硕士",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "anomalyco/bloodshot": {
+    "is_english": true,
+    "ai_summary_zh": "用 Blood 编写的代码优先电影工作室",
+    "translated_at": "2026-12-29T04:36:07Z"
+  },
+  "biomejs/gritql": {
+    "is_english": true,
+    "ai_summary_zh": "GritQL 是一种用于搜索、检查和修改代码的查询语言。",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "descentdevelopers/descent3": {
+    "is_english": true,
+    "ai_summary_zh": "Outrage Entertainment 的《血统 3》",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/texgen.js": {
+    "is_english": true,
+    "ai_summary_zh": "JavaScript 纹理生成器",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/glsl-sandbox": {
+    "is_english": true,
+    "ai_summary_zh": "着色器编辑器和画廊。",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/frame.js": {
+    "is_english": true,
+    "ai_summary_zh": "JavaScript 序列编辑器",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "braffolk/fable5-world-demo": {
+    "is_english": true,
+    "ai_summary_zh": "Laas：Claude Fable 5 构建的 3D 世界，使用 Three.js 测试其功能",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/htmleditor": {
+    "is_english": true,
+    "ai_summary_zh": "简单的编辑器，适合乱搞。",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "claudio-silva/claude-artifact-runner": {
+    "is_english": true,
+    "ai_summary_zh": "从 Claude Artifact 到可部署的 React 应用程序——只需几秒钟！",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "jxnl/kura": {
+    "is_english": true,
+    "ai_summary_zh": "Kura 是 CLIO 论文的简单复制，它使用语言模型来标记用户行为，然后基于嵌入递归地对用户行为进行聚类。这有助于我们在不牺牲 PII 的情况下更深入地了解用户行为。",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/starter-kit-racing": {
+    "is_english": true,
+    "ai_summary_zh": "赛车游戏的基本模板。",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/three-quake": {
+    "is_english": true,
+    "ai_summary_zh": "Quake 到 Three.js 的端口。",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/eventdispatcher.js": {
+    "is_english": true,
+    "ai_summary_zh": "自定义对象的 JavaScript 事件",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "cognesy/instructor-php": {
+    "is_english": true,
+    "ai_summary_zh": "统一的 LLM API、LLM 的结构化数据输出和代理 SDK - 采用 PHP",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "stagas/hallucinate": {
+    "is_english": true,
+    "ai_summary_zh": "大型多人在线狂欢",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/harmony": {
+    "is_english": true,
+    "ai_summary_zh": "程序绘图工具",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "jxnl/instructor-go": {
+    "is_english": true,
+    "ai_summary_zh": "LLMS 的结构化输出",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "texel-org/windfoil-algorithm": {
+    "is_english": true,
+    "ai_summary_zh": "计算 2D 矢量形状的缠绕和抗锯齿的算法",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/draco.js": {
+    "is_english": true,
+    "ai_summary_zh": "用于 Three.js 的小型、嵌入式、纯 JavaScript Draco 网格加载器。",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/codevember-2026": {
+    "is_english": true,
+    "ai_summary_zh": "2026 年 11 月每日创意代理编码实验。",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "villagecomputing/superopenai": {
+    "is_english": true,
+    "ai_summary_zh": "openai sdk 的日志记录和缓存超能力",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "mrdoob/three-descent": {
+    "is_english": true,
+    "ai_summary_zh": "Descent 到 Three.js 的端口。",
+    "translated_at": "2026-12-29T04:36:08Z"
+  },
+  "jxnl/instructor-rb": {
+    "is_english": true,
+    "ai_summary_zh": "法学硕士的结构化输出",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "mrdoob/reframe": {
+    "is_english": true,
+    "ai_summary_zh": "用于构建视频剪辑并导出 MP4 的 Web 应用程序。",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "jxnl/youtubechapters-backend": {
+    "is_english": true,
+    "ai_summary_zh": "用于接收视频 URL 并流式传输脚本或令牌的应用程序。",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "isaac-mason/compilecat": {
+    "is_english": true,
+    "ai_summary_zh": "Typescript 性能编译器",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "mrdoob/timer.js": {
+    "is_english": true,
+    "ai_summary_zh": "JavaScript 计时器替代音频",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "mrdoob/sequencer.js": {
+    "is_english": true,
+    "ai_summary_zh": "JavaScript 排序器",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "mrdoob/omggif-example": {
+    "is_english": true,
+    "ai_summary_zh": "动画 GIF 生成器示例。",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "mrdoob/netex": {
+    "is_english": true,
+    "ai_summary_zh": "带有内置开发工具面板的最小 Android 浏览器。",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "mrdoob/ui.js": {
+    "is_english": true,
+    "ai_summary_zh": "JavaScript UI 库",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "instructor-ai/cloud": {
+    "is_english": true,
+    "ai_summary_zh": "宣布推出教练云",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "parlance-labs/applied-llms": {
+    "is_english": true,
+    "ai_summary_zh": "应用法学硕士工作网站",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "jxnl/llamatry": {
+    "is_english": true,
+    "ai_summary_zh": "使用 LLM 工具的应用程序的遥测。",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "jxnl/fbms": {
+    "is_english": true,
+    "ai_summary_zh": "Mark Sweep 是一系列支持 Facebook 自动审核的服务",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "jxnl/dirichlet-vae": {
+    "is_english": true,
+    "ai_summary_zh": "研究使用具有多项潜在变量的变分自动编码器来处理无监督数据。",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "adamkeher/peekaboo": {
+    "is_english": true,
+    "ai_summary_zh": "Peekaboo - Amiga 模拟器、调试器和磁盘工具",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "jxnl/multi-agent-researcher": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Instructor 进行结构化 LLM 输出和 Exa.ai 进行神经搜索的多智能体研究系统",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "jxnl/pycon2016-datatalks": {
+    "is_english": true,
+    "ai_summary_zh": "我想我的朋友们会对 pycon2016 的一些演讲感兴趣。",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "stanchak/secondreality1993": {
+    "is_english": true,
+    "ai_summary_zh": "Second Reality（Future Crew，1993），重建为在原始来源的浏览器中运行。不是视频，不是模拟器。",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "jxnl/ai-engineering-summit": {
+    "is_english": true,
+    "ai_summary_zh": "这是一个包含人工智能工程峰会研讨会代码的存储库",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "jxnl/vercel-telegram-gpt": {
+    "is_english": true,
+    "ai_summary_zh": "通过 Vercel 部署 Flask 应用程序以通过 GPT 响应消息",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "jxnl/say11": {
+    "is_english": true,
+    "ai_summary_zh": "在命令行中使用 11 个实验室的流传输的实用程序",
+    "translated_at": "2026-12-29T04:36:09Z"
+  },
+  "greggman/world-flights": {
+    "is_english": true,
+    "ai_summary_zh": "24 秒空中交通的可视化",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "jasper2-0/bomb_state-of-mind": {
+    "is_english": true,
+    "ai_summary_zh": "State of Mind by Bomb (The Party 1998) — 一个从头开始的 JavaScript 移植",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "jasper2-0/lost-vegas-webgl": {
+    "is_english": true,
+    "ai_summary_zh": "Threestate 失去的维加斯 (Ambience 2000, 64k) — JavaScript/WebGL 恢复",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "jasper2-0/ptct-webgl": {
+    "is_english": true,
+    "ai_summary_zh": "请使用 Aardbei 的 cookie (Ambience 2000, 64k) — JavaScript/WebGL 恢复",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "hard2forgetme/netex-ios": {
+    "is_english": true,
+    "ai_summary_zh": "Netex 的非官方 iOS 伴侣，使用 Swift 和 WKWebView 构建",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "alexfry/shinkaviz": {
+    "is_english": true,
+    "ai_summary_zh": "新干线展示台",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "jasper2-0/threestate_nowhere": {
+    "is_english": true,
+    "ai_summary_zh": "Threestate 无处可去 (Takeover 2000) — 一个从头开始的 JavaScript/WebGL2 移植",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "jasper2-0/ixalance-js": {
+    "is_english": true,
+    "ai_summary_zh": "Black Lotus 的 JavaScript 中的 iXalance 加载器，运行原始的 1997 386 二进制文件",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "prefectlabs/dagster-ai": {
+    "is_english": true,
+    "ai_summary_zh": "用于数据管道的小型人工智能操作的标准库。",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "jlowin/croncierge": {
+    "is_english": true,
+    "ai_summary_zh": "给代理商敲响了警钟。",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "context-dot-dev/blood-browser": {
+    "is_english": true,
+    "ai_summary_zh": "一款用 Blood 从头开始​​编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 在一个文件中",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "guangyiding/oppo-pad-mini-macos-release": {
+    "is_english": true,
+    "ai_summary_zh": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）上的原生 macOS 27.3，具有 iPadOS 级触摸 UX、启动图像和双启动指南",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "fchollet/deep-learning-with-python-notebooks": {
+    "is_english": true,
+    "ai_summary_zh": "《使用 Python 进行深度学习》一书的代码示例的 Jupyter 笔记本",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "fchollet/deep-learning-models": {
+    "is_english": true,
+    "ai_summary_zh": "适用于流行深度学习模型的 Keras 代码和权重文件。",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "fchollet/arc-agi": {
+    "is_english": true,
+    "ai_summary_zh": "抽象与推理语料库",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "fchollet/keras-resources": {
+    "is_english": true,
+    "ai_summary_zh": "用于使用 Keras（Python 深度学习库）的教程和开源代码存储库目录",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "fchollet/hualos": {
+    "is_english": true,
+    "ai_summary_zh": "Keras 全面可视化项目",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "fchollet/keras-blog": {
+    "is_english": true,
+    "ai_summary_zh": "包含 Keras 新闻、教程和演示的博客。",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "fchollet/nelder-mead": {
+    "is_english": true,
+    "ai_summary_zh": "Nelder-Mead 算法的纯 Python/Numpy 实现。",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "fchollet/namex": {
+    "is_english": true,
+    "ai_summary_zh": "清理你的包的公共命名空间！",
+    "translated_at": "2026-12-29T04:36:10Z"
+  },
+  "keras-team/kinetic": {
+    "is_english": true,
+    "ai_summary_zh": "使用单个 Python 装饰器在云 TPU 和 GPU 上无缝运行 ML 工作负载。无需基础设施管理。",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "aryagm/blockdl": {
+    "is_english": true,
+    "ai_summary_zh": "直观地设计神经网络",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "tue-bmd/zea": {
+    "is_english": true,
+    "ai_summary_zh": "zea：认知超声成像工具箱",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "bayesflow-org/bayesflow": {
+    "is_english": true,
+    "ai_summary_zh": "用于基于模拟的深度学习推理的 Python 库",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "stanislavpetrovv/minecraft": {
+    "is_english": true,
+    "ai_summary_zh": "Python 和 OpenGL 中的体素引擎（如 Minecraft）",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "synalinks/synalinks-skills": {
+    "is_english": true,
+    "ai_summary_zh": "Synalinks OSS 的编码代理技能",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "keras-team/keras-rs": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Keras 3 的多后端推荐系统",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "divamgupta/stable-diffusion-tensorflow": {
+    "is_english": true,
+    "ai_summary_zh": "TensorFlow / Keras 中的稳定扩散",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "keras-team/keras-hub": {
+    "is_english": true,
+    "ai_summary_zh": "Keras 3 的预训练模型中心。",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "keras-team/keras-cv": {
+    "is_english": true,
+    "ai_summary_zh": "Keras 的行业实力计算机视觉工作流程",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "keras-team/keras-tuner": {
+    "is_english": true,
+    "ai_summary_zh": "Keras 的超参数调优库",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "keras-team/keras-io": {
+    "is_english": true,
+    "ai_summary_zh": "Keras 文档，实时托管于 keras.io",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "mathiasgruber/pconv-keras": {
+    "is_english": true,
+    "ai_summary_zh": "“使用部分卷积对不规则孔进行图像修复”的非官方实现。尝试：www.fixmyphoto.ai",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "keras-team/autokeras": {
+    "is_english": true,
+    "ai_summary_zh": "用于深度学习的 AutoML 库",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "bendangnuksung/image-outpainting": {
+    "is_english": true,
+    "ai_summary_zh": "🏖 Keras 开箱即用的绘画实现",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "lvapeab/nmt-keras": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Keras 进行神经机器翻译",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "luanfujun/deep-painterly-harmonization": {
+    "is_english": true,
+    "ai_summary_zh": "论文《Deep Painterly Harmonization》的代码和数据：https://arxiv.org/abs/1804.03189",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "hyperparticle/one-pixel-attack-keras": {
+    "is_english": true,
+    "ai_summary_zh": "Keras 在 Cifar10 和 ImageNet 上使用差分进化实现“欺骗深度神经网络的单像素攻击”",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "shadcn/datamaps-custom-marker": {
+    "is_english": true,
+    "ai_summary_zh": "用于自定义地图标记的数据地图插件",
+    "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "norio/tokyo-platform": {
+    "is_english": true,
+    "ai_summary_zh": "步行穿过 2026 年和 2126 年的东京高圆寺站。第一人称 Three.js 体验。",
+    "translated_at": "2026-12-29T04:36:11Z"
   }
 }

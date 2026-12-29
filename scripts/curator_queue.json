@@ -1,5 +1,5 @@
 {
-  "last_unlock_date": "2026-12-28",
+  "last_unlock_date": "2026-12-29",
   "active_curators": [
     {
       "id": "trending",
@@ -7,6 +7,13 @@
       "bio": "",
       "kind": "trending",
       "live": true
+    },
+    {
+      "id": "fchollet",
+      "name": "François Chollet",
+      "bio": "Keras 创始人与 ARC 通用智能推理研究",
+      "kind": "geek",
+      "added_at": "2026-12-29"
     },
     {
       "id": "mrdoob",
@@ -155,12 +162,6 @@
     }
   ],
   "queue": [
-    {
-      "id": "fchollet",
-      "name": "François Chollet",
-      "bio": "Keras 创始人与 ARC 通用智能推理研究",
-      "kind": "geek"
-    },
     {
       "id": "leeerob",
       "name": "Lee Robinson",
