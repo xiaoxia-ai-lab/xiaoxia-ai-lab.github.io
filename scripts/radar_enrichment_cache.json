@@ -5069,5 +5069,20 @@
     "is_english": true,
     "ai_summary_zh": "步行穿过 2026 年和 2126 年的东京高圆寺站。第一人称 Three.js 体验。",
     "translated_at": "2026-12-29T04:36:11Z"
+  },
+  "jasersandi/ai-girlfriend-photo-video-generator": {
+    "is_english": true,
+    "ai_summary_zh": "AI女友照片和视频生成器：创建您自己的AI女友或男朋友，聊天，并索要自定义照片和短视频。现实或动漫，未经审查，适合 18 岁以上人士。免费开始：https://dchai.in/g/github.com/sn",
+    "translated_at": "2026-12-30T03:20:50Z"
+  },
+  "ritonchain/awesome-free-ai-apis": {
+    "is_english": true,
+    "ai_summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
+    "translated_at": "2026-12-30T03:20:50Z"
+  },
+  "antfu/vgpu-fluted-glass": {
+    "is_english": true,
+    "ai_summary_zh": "使用 Vercel vgpu 和 DialKit 构建的交互式 WebGPU 凹槽式、锤击式、金字塔式和 Apple 风格的液体玻璃折射游乐场",
+    "translated_at": "2026-12-30T03:20:50Z"
   }
 }
