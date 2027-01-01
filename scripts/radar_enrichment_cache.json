@@ -5084,5 +5084,45 @@
     "is_english": true,
     "ai_summary_zh": "使用 Vercel vgpu 和 DialKit 构建的交互式 WebGPU 凹槽式、锤击式、金字塔式和 Apple 风格的液体玻璃折射游乐场",
     "translated_at": "2026-12-30T03:20:50Z"
+  },
+  "zhinea/tinydroid": {
+    "is_english": true,
+    "ai_summary_zh": "50 MB RAM 中的完整 Android 模拟器。在 Windows、Linux 和浏览器中在一个进程中运行 Android 11 应用程序，无需虚拟机。",
+    "translated_at": "2027-01-01T03:38:54Z"
+  },
+  "everettjf/pocketnt": {
+    "is_english": true,
+    "ai_summary_zh": "无需虚拟机即可在 Android 上运行 Windows 程序：原生 ARM64、x64 和带有 Windows 自己的转换器的 32 位 x86。用户模式 ​​NT 内核。",
+    "translated_at": "2027-01-01T03:38:54Z"
+  },
+  "taichu-ai/zdtaichu5.1-4b": {
+    "is_english": true,
+    "ai_summary_zh": "ZDTaichu5.1-4B：物理世界理解和长期具体行动的多模态基础模型",
+    "translated_at": "2027-01-01T03:38:54Z"
+  },
+  "joeseesun/linyan-sip-plugins": {
+    "is_english": true,
+    "ai_summary_zh": "Sip 独立社区插件 (sip-plugin/v2) by linyan-dev",
+    "translated_at": "2027-01-01T03:38:54Z"
+  },
+  "deadinternetstudios/wet-pixels": {
+    "is_english": true,
+    "ai_summary_zh": "像素艺术，解决了。具有动态照明。适用于任何游戏引擎的 AI 代理技能和 Python 工具包，具有 Godot 中的实时 3D 光照和天气。",
+    "translated_at": "2027-01-01T03:38:54Z"
+  },
+  "exoharness/firecracker-macos": {
+    "is_english": true,
+    "ai_summary_zh": "Firecracker 作为 Apple Silicon 上的原生 macOS 进程，用于开发",
+    "translated_at": "2027-01-01T03:38:54Z"
+  },
+  "njannasch/unkernel-rs": {
+    "is_english": true,
+    "ai_summary_zh": "用于 AI 代理、Python 和 Rust 的嵌入式 Linux 微虚拟机沙箱 — 零 Docker、零 KVM、零 root（Wasmtime + unkernel）",
+    "translated_at": "2027-01-01T03:38:54Z"
+  },
+  "pithings/unkernel": {
+    "is_english": true,
+    "ai_summary_zh": "一个真正的 Linux 内核，编译为 WebAssembly。它在不到一秒的时间内启动到 shell。",
+    "translated_at": "2027-01-01T03:38:54Z"
   }
 }
