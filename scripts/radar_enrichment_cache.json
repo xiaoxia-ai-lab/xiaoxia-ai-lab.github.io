@@ -5124,5 +5124,75 @@
     "is_english": true,
     "ai_summary_zh": "一个真正的 Linux 内核，编译为 WebAssembly。它在不到一秒的时间内启动到 shell。",
     "translated_at": "2027-01-01T03:38:54Z"
+  },
+  "naryuki/droidmony": {
+    "is_english": true,
+    "ai_summary_zh": "HarmonyOS作为arm64 Android手机上的普通应用程序：无需VM，无需root",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "herdrdev/herdr": {
+    "is_english": true,
+    "ai_summary_zh": "你的编码代理所在的运行时",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "simonw/shot-scraper-template": {
+    "is_english": true,
+    "ai_summary_zh": "用于设置 shot-scraper 的模板存储库",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/speed-test": {
+    "is_english": true,
+    "ai_summary_zh": "从 CLI 中使用 speedtest.net 测试您的互联网连接速度和 ping",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/globby": {
+    "is_english": true,
+    "ai_summary_zh": "用户友好的全局匹配",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/trash": {
+    "is_english": true,
+    "ai_summary_zh": "将文件和目录移至垃圾箱",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/boxen": {
+    "is_english": true,
+    "ai_summary_zh": "在终端中创建框",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/p-map": {
+    "is_english": true,
+    "ai_summary_zh": "同时映射 Promise",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/pify": {
+    "is_english": true,
+    "ai_summary_zh": "Promise 回调风格的函数",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/conf": {
+    "is_english": true,
+    "ai_summary_zh": "为您的应用程序或模块进行简单的配置处理",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/is-online": {
+    "is_english": true,
+    "ai_summary_zh": "检查互联网连接是否正常",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/del": {
+    "is_english": true,
+    "ai_summary_zh": "删除文件和目录",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/pretty-bytes": {
+    "is_english": true,
+    "ai_summary_zh": "将字节转换为人类可读的字符串：1337 → 1.34 kB",
+    "translated_at": "2027-01-02T03:13:10Z"
+  },
+  "sindresorhus/pretty-ms": {
+    "is_english": true,
+    "ai_summary_zh": "将毫秒转换为人类可读的字符串： `1337000000` → `15d 11h 23m 20s`",
+    "translated_at": "2027-01-02T03:13:10Z"
   }
 }
